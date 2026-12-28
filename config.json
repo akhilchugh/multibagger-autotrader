@@ -1,0 +1,19 @@
+{
+  "seed_capital": 10000000,
+  "positions": 15,
+  "min_traded_value_cr": 1.5,
+  "min_price": 20,
+  "max_below_52w_high": 0.25,
+  "max_volatility": 0.6,
+  "stop_loss": 0.15,
+  "trailing_stop": 0.2,
+  "sell_below_rank": 0.7,
+  "cooldown_days": 28,
+  "slippage": 0.003,
+  "max_share_of_daily_volume": 0.05,
+  "never_buy": [],
+  "alert_top_rank": 15,
+  "alert_quiet_days": 175,
+  "signup_url": "",
+  "dashboard_url": ""
+}
