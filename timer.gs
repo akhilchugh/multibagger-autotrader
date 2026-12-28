@@ -7,7 +7,7 @@ const REPO = 'akhilchugh/multibagger-autotrader';
 const SLOTS = [ // India time: planned start, last useful start
   { name: 'morning', from: '09:37', to: '11:20' },
   { name: 'midday', from: '12:07', to: '13:50' },
-  { name: 'afternoon', from: '14:37', to: '15:22' },
+  { name: 'afternoon', from: '14:37', to: '15:29' },
   { name: 'close', from: '16:07', to: '20:00' }
 ];
 const TRIES = 3, WAIT_MIN = 12; // tries per slot, and minutes to let a run finish before trying again
