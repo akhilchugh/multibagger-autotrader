@@ -11,11 +11,11 @@
    "cost": 666078.26,
    "date": "2026-12-28",
    "peak": 931.5999755859375,
-   "last": 895.0499877929688,
+   "last": 844.5,
    "prev": 938.2999877929688,
    "why": "Rank 100%, 6 months +92%, 3% below high",
    "ca": "2026-12-28",
-   "at": "14:05",
+   "at": "15:15",
    "blurb": "Kept when the rules changed on 28 Dec. Ranked 1 of the 391 stocks that passed every buy rule. Up 92% in 6 months and 184% in a year: fast growth, but not yet doubled in 6 months. It is 3% below its 52-week high and above its 200-day average. Industry: Marine Shipping. Quarter to September 2026: profit ₹37 crore, down 14% on a year earlier."
   },
   "SBC": {
@@ -25,11 +25,11 @@
    "cost": 666533.19,
    "date": "2026-12-28",
    "peak": 77.6500015258789,
-   "last": 77.52999877929688,
+   "last": 77.19999694824219,
    "prev": 79.33999633789062,
    "why": "Rank 100%, 6 months +91%, 9% below high",
    "ca": "2026-12-28",
-   "at": "14:05",
+   "at": "15:15",
    "blurb": "Kept when the rules changed on 28 Dec. Ranked 6 of the 391 stocks that passed every buy rule. Up 91% in 6 months and 179% in a year: fast growth, but not yet doubled in 6 months. It is 9% below its 52-week high and above its 200-day average. Industry: Apparel Manufacturing. Quarter to September 2026: sales ₹164 crore, up 94% on a year earlier; profit ₹11 crore, up 37% on a year earlier."
   },
   "GCSL": {
@@ -39,12 +39,12 @@
    "cost": 666286.93,
    "date": "2026-12-28",
    "peak": 834.5999755859375,
-   "last": 762.5999755859375,
+   "last": 703.0499877929688,
    "prev": 878.7999877929688,
    "why": "Rank 100%, 6 months +108%, 5% below high",
    "ca": "2026-12-28",
-   "at": "14:05",
-   "exit": "Rule change: not on the new top list"
+   "at": "15:15",
+   "exit": "Stop loss: -16.0% from buy price"
   },
   "LAURUSLABS": {
    "name": "Laurus Labs Limited",
@@ -53,11 +53,11 @@
    "cost": 663807.22,
    "date": "2026-12-28",
    "peak": 2849.300048828125,
-   "last": 2835.10009765625,
+   "last": 2821.60009765625,
    "prev": 2916.0,
    "why": "Rank 99%, 6 months +97%, 1% below high",
    "ca": "2026-12-28",
-   "at": "14:05",
+   "at": "15:15",
    "blurb": "Kept when the rules changed on 28 Dec. Ranked 3 of the 391 stocks that passed every buy rule. Up 97% in 6 months and 192% in a year: fast growth, but not yet doubled in 6 months. It is 1% below its 52-week high and above its 200-day average. Industry: Drug Manufacturers—Specialty & Generic. Quarter to September 2026: sales ₹2,206 crore, up 33% on a year earlier."
   },
   "SANSERA": {
@@ -67,11 +67,11 @@
    "cost": 664771.94,
    "date": "2026-12-28",
    "peak": 5382.10009765625,
-   "last": 5367.7998046875,
+   "last": 5341.2001953125,
    "prev": 5393.2001953125,
    "why": "Rank 99%, 6 months +73%, 2% below high",
    "ca": "2026-12-28",
-   "at": "14:05",
+   "at": "15:15",
    "blurb": "Kept when the rules changed on 28 Dec. Ranked 4 of the 391 stocks that passed every buy rule. Up 73% in 6 months and 217% in a year: fast growth, but not yet doubled in 6 months. It is 2% below its 52-week high and above its 200-day average. Industry: Auto Parts. Quarter to September 2026: sales ₹1,091 crore, up 32% on a year earlier; profit ₹108 crore, up 51% on a year earlier."
   },
   "MBAPL": {
@@ -81,11 +81,11 @@
    "cost": 666515.55,
    "date": "2026-12-28",
    "peak": 191.72000122070312,
-   "last": 193.61000061035156,
+   "last": 193.72000122070312,
    "prev": 192.27999877929688,
    "why": "Rank 99%, 6 months +75%, 8% below high",
    "ca": "2026-12-28",
-   "at": "14:05",
+   "at": "15:15",
    "blurb": "Kept when the rules changed on 28 Dec. Ranked 7 of the 391 stocks that passed every buy rule. Up 75% in 6 months and 137% in a year: fast growth, but not yet doubled in 6 months. It is 8% below its 52-week high and above its 200-day average. Industry: Agricultural Inputs. Quarter to September 2026: sales ₹715 crore, up 59% on a year earlier."
   },
   "KRISHANA": {
@@ -95,11 +95,11 @@
    "cost": 666348.22,
    "date": "2026-12-28",
    "peak": 247.60000610351562,
-   "last": 247.0,
+   "last": 250.9499969482422,
    "prev": 247.22000122070312,
    "why": "Rank 99%, 6 months +82%, 4% below high",
    "ca": "2026-12-28",
-   "at": "14:05",
+   "at": "15:15",
    "blurb": "Kept when the rules changed on 28 Dec. Ranked 8 of the 391 stocks that passed every buy rule. Up 82% in 6 months and 130% in a year: fast growth, but not yet doubled in 6 months. It is 4% below its 52-week high and above its 200-day average. Industry: Agricultural Inputs. Quarter to September 2026: sales ₹703 crore, up 16% on a year earlier."
   },
   "SAILIFE": {
@@ -109,11 +109,11 @@
    "cost": 666516.04,
    "date": "2026-12-28",
    "peak": 2205.10009765625,
-   "last": 2211.800048828125,
+   "last": 2204.300048828125,
    "prev": 2250.60009765625,
    "why": "Rank 98%, 6 months +85%, 0% below high",
    "ca": "2026-12-28",
-   "at": "14:05",
+   "at": "15:15",
    "blurb": "Kept when the rules changed on 28 Dec. Ranked 14 of the 391 stocks that passed every buy rule. Up 85% in 6 months and 150% in a year: fast growth, but not yet doubled in 6 months. It is at its 52-week high and above its 200-day average. Industry: Diagnostics & Research. Quarter to September 2026: sales ₹659 crore, up 23% on a year earlier."
   },
   "DIACABS": {
@@ -123,11 +123,11 @@
    "cost": 666329.13,
    "date": "2026-12-28",
    "peak": 394.5,
-   "last": 391.5,
+   "last": 401.75,
    "prev": 397.8999938964844,
    "why": "Rank 98%, 6 months +97%, 8% below high",
    "ca": "2026-12-28",
-   "at": "14:05",
+   "at": "15:15",
    "blurb": "Kept when the rules changed on 28 Dec. Ranked 2 of the 391 stocks that passed every buy rule. Up 97% in 6 months and 184% in a year: fast growth, but not yet doubled in 6 months. It is 8% below its 52-week high and above its 200-day average. Industry: Specialty Industrial Machinery. Quarter to September 2026: sales ₹1,032 crore, up 135% on a year earlier; profit ₹108 crore, up 349% on a year earlier."
   },
   "SKYGOLD": {
@@ -138,9 +138,10 @@
    "cost": 657085.35,
    "date": "2026-12-28",
    "peak": 901.2999877929688,
-   "last": 901.2999877929688,
+   "last": 900.3499755859375,
    "prev": 897.85,
-   "why": "No. 5 on the buy list, +80% in 6 months, 17% below high"
+   "why": "No. 5 on the buy list, +80% in 6 months, 17% below high",
+   "at": "15:15"
   },
   "FILATEX": {
    "blurb": "Ranked 9 of the 391 stocks that passed every buy rule. Up 93% in 6 months and 97% in a year: fast growth, but not yet doubled in 6 months. It is 16% below its 52-week high and above its 200-day average. Industry: Textile Manufacturing. Quarter to September 2026: sales ₹1,304 crore, up 21% on a year earlier; profit ₹52 crore, up 10% on a year earlier.",
@@ -150,9 +151,10 @@
    "cost": 657396.84,
    "date": "2026-12-28",
    "peak": 109.19999694824219,
-   "last": 109.19999694824219,
+   "last": 108.19000244140625,
    "prev": 102.96,
-   "why": "No. 9 on the buy list, +93% in 6 months, 16% below high"
+   "why": "No. 9 on the buy list, +93% in 6 months, 16% below high",
+   "at": "15:15"
   },
   "WELCORP": {
    "blurb": "Ranked 10 of the 391 stocks that passed every buy rule. Up 62% in 6 months and 185% in a year: fast growth, but not yet doubled in 6 months. It is 21% below its 52-week high and above its 200-day average. Industry: Steel. Quarter to September 2026: sales ₹4,644 crore, up 6% on a year earlier.",
@@ -162,9 +164,10 @@
    "cost": 655631.49,
    "date": "2026-12-28",
    "peak": 2267.0,
-   "last": 2267.0,
+   "last": 2289.800048828125,
    "prev": 2286.8,
-   "why": "No. 10 on the buy list, +62% in 6 months, 21% below high"
+   "why": "No. 10 on the buy list, +62% in 6 months, 21% below high",
+   "at": "15:15"
   },
   "SHILPAMED": {
    "blurb": "Ranked 11 of the 391 stocks that passed every buy rule. Up 62% in 6 months and 194% in a year: fast growth, but not yet doubled in 6 months. It is 13% below its 52-week high and above its 200-day average. Industry: Drug Manufacturers—Specialty & Generic. Quarter to September 2026: sales ₹529 crore, up 43% on a year earlier; profit ₹79 crore, up 80% on a year earlier.",
@@ -174,9 +177,10 @@
    "cost": 656453.93,
    "date": "2026-12-28",
    "peak": 995.0,
-   "last": 995.0,
+   "last": 987.5999755859375,
    "prev": 955.25,
-   "why": "No. 11 on the buy list, +62% in 6 months, 13% below high"
+   "why": "No. 11 on the buy list, +62% in 6 months, 13% below high",
+   "at": "15:15"
   },
   "AVADHSUGAR": {
    "blurb": "Ranked 12 of the 391 stocks that passed every buy rule. Up 83% in 6 months and 112% in a year: fast growth, but not yet doubled in 6 months. It is 20% below its 52-week high and above its 200-day average. Industry: Confectioners. Quarter to September 2026: sales ₹652 crore, down 2% on a year earlier; profit ₹10 crore, after a loss a year earlier.",
@@ -186,9 +190,10 @@
    "cost": 657108.94,
    "date": "2026-12-28",
    "peak": 795.0999755859375,
-   "last": 795.0999755859375,
+   "last": 797.0,
    "prev": 815.95,
-   "why": "No. 12 on the buy list, +83% in 6 months, 20% below high"
+   "why": "No. 12 on the buy list, +83% in 6 months, 20% below high",
+   "at": "15:10"
   },
   "ROSSTECH": {
    "blurb": "Ranked 13 of the 391 stocks that passed every buy rule. Up 78% in 6 months and 155% in a year: fast growth, but not yet doubled in 6 months. It is 7% below its 52-week high and above its 200-day average. Industry: Aerospace & Defense. Quarter to September 2026: sales ₹186 crore, up 48% on a year earlier; profit ₹10 crore, up 70% on a year earlier.",
@@ -198,9 +203,10 @@
    "cost": 655904.41,
    "date": "2026-12-28",
    "peak": 1577.699951171875,
-   "last": 1577.699951171875,
+   "last": 1601.800048828125,
    "prev": 1672.4,
-   "why": "No. 13 on the buy list, +78% in 6 months, 7% below high"
+   "why": "No. 13 on the buy list, +78% in 6 months, 7% below high",
+   "at": "15:15"
   }
  },
  "trades": [
@@ -517,6 +523,12 @@
    "kind": "WAIT",
    "text": "Gretex Corporate Services Limited: wants to sell but is near its lower circuit, will retry",
    "sym": "GCSL"
+  },
+  {
+   "t": "2026-12-28T15:15+05:30",
+   "kind": "WAIT",
+   "text": "Gretex Corporate Services Limited: wants to sell but is near its lower circuit, will retry",
+   "sym": "GCSL"
   }
  ],
  "sold": {
@@ -537,6 +549,11 @@
    "t": "2026-12-28T14:07+05:30",
    "v": 9846309.95,
    "idx": 23673.55
+  },
+  {
+   "t": "2026-12-28T15:15+05:30",
+   "v": 9786202.46,
+   "idx": 23694.85
   }
  ],
  "signals": {
@@ -1480,9 +1497,15 @@
    "slot": "rebuild",
    "at": "14:07",
    "trades": 12
+  },
+  {
+   "date": "2026-12-28",
+   "slot": "afternoon",
+   "at": "15:15",
+   "trades": 0
   }
  ],
- "updated": "2026-12-28T14:07+05:30",
+ "updated": "2026-12-28T15:15+05:30",
  "rules": {
   "seed_capital": 10000000,
   "positions": 15,
