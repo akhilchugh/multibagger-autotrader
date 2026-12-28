@@ -205,6 +205,7 @@ def buy(S, p, q, amount, now):
 def sell(S, sym, q, why, now):
     p = S["positions"][sym]
     if q["p"] <= p["prev"] * 0.955 and q["p"] <= q["lo"] * 1.0005:
+        p["exit"] = why  # a sale that could not happen is retried at the next run
         return note(S, now, "WAIT", f"{p['name']}: wants to sell but is near its lower circuit, will retry", sym)
     px = q["p"] * (1 - C["slippage"])
     fee = charges(p["qty"] * px, "SELL")
@@ -327,6 +328,7 @@ def run(now=None, rebuild=False):
             why = f"Lost strength: rank fell to {h['score']:.0%}"
         if rebuild and not why and sym not in keep:
             why = "Rule change: not on the new top list"
+        why = why or p.get("exit")
         if why:
             sell(S, sym, q, why, now)
 
