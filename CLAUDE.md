@@ -16,3 +16,5 @@ Rules for changes
 - The rule levels came from a backtest. Say so before changing them; one new number is not an improvement without a test.
 
 Check with `python -m py_compile engine.py mailer.py`. To check a deployment, open the latest run in Actions, then https://akhilchugh.github.io/multibagger-autotrader/.
+
+Selection rule since 28 Dec 2026: skip stocks up 100% or more in 3 or 6 months (`max_gain_3m`, `max_gain_6m`, new buys only), then rank by raw 6- and 12-month gain. In tests, lower caps gave fewer doublers and unstable returns. `python engine.py --rebuild` re-selects the whole portfolio after a rule change; it trades, so run it only when asked.
