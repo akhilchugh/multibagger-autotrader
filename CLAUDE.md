@@ -6,6 +6,7 @@ Paper trading of ₹1 crore of virtual money in NSE stocks. No broker is connect
 - `mailer.py`: daily newsletter, new-stock alert, daily trade update.
 - `config.json`: rule levels, `never_buy`, `signup_url`, `dashboard_url`.
 - `signup.gs`: Google Apps Script for sign-ups. It runs in the owner's private Google Sheet, not here.
+- `timer.gs`: the main timer, in the owner's Google account. It starts `trade.yml` for each slot, checks `data/state.json` for the record, and retries. The cron lines are the backup.
 - `index.html`: dashboard, reads `data/state.json`, `data/backtest.json` and `config.json`.
 - `.github/workflows/trade.yml`: the schedule, in UTC. The root `trade.yml` is only a copy for reference.
 

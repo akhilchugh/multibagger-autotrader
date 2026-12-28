@@ -1,10 +1,20 @@
 name: Autotrader
 on:
-  schedule:            # UTC. In India: 9:37 am, 12:07 pm, 2:37 pm for trades, 4:07 pm for the daily emails
-    - cron: '7 4 * * 1-5'
-    - cron: '37 6 * * 1-5'
-    - cron: '7 9 * * 1-5'
-    - cron: '37 10 * * 1-5'
+  # Backup schedule, in UTC. The main timer is timer.gs. GitHub can start late or skip a run, so each slot has
+  # three chances. The engine records each slot once a day, so extra runs never trade twice.
+  schedule:
+    - cron: '7 4 * * 1-5'     # 9:37 am India time
+    - cron: '37 4 * * 1-5'    # 10:07 am
+    - cron: '22 5 * * 1-5'    # 10:52 am
+    - cron: '37 6 * * 1-5'    # 12:07 pm
+    - cron: '7 7 * * 1-5'     # 12:37 pm
+    - cron: '52 7 * * 1-5'    # 1:22 pm
+    - cron: '7 9 * * 1-5'     # 2:37 pm
+    - cron: '22 9 * * 1-5'    # 2:52 pm
+    - cron: '37 9 * * 1-5'    # 3:07 pm
+    - cron: '37 10 * * 1-5'   # 4:07 pm, closing prices and emails
+    - cron: '22 11 * * 1-5'   # 4:52 pm
+    - cron: '37 12 * * 1-5'   # 6:07 pm
   workflow_dispatch:
     inputs:
       test_email:
