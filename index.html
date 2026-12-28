@@ -31,9 +31,10 @@ svg{width:100%;height:260px;display:block}svg text{font:13px Inter,sans-serif;fi
 @media(max-width:600px){section{padding:18px 14px}table{font-size:14px}.scroll td:first-child,.scroll th:first-child{position:sticky;left:0;background:var(--panel);width:34vw;min-width:120px}}
 form{display:grid;gap:14px;max-width:620px}label{display:flex;gap:10px;align-items:flex-start}label input{width:20px;height:20px;margin:3px 0 0;flex:none;accent-color:var(--red)}
 .go{display:flex;gap:8px;flex-wrap:wrap}.go input{flex:1 1 220px;font:16px Inter,sans-serif;padding:0 12px;height:46px;border:1px solid var(--dim);background:var(--bg);color:var(--ink)}button{font:600 16px Inter,sans-serif;height:46px;padding:0 20px;border:0;background:var(--ink);color:var(--panel);cursor:pointer}button:disabled,input:disabled{opacity:.5;cursor:default}:focus-visible{outline:3px solid var(--red);outline-offset:2px}.hp{position:absolute;left:-9999px}
+#run:not(:empty)::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:8px;background:#b3bcc3}#run.ok::before{background:#4fcf8d}#run.bad::before{background:#ff6a5f}#run a{color:inherit}
 </style></head><body><div class="wrap">
 <div id="msg" hidden></div>
-<div class="top"><div class="slab"><h1>Multibagger autotrader</h1><div><div class="big" id="val">…</div><div id="pl"></div></div><div><div id="last"></div><div class="dim" id="upd"></div></div></div><div class="strips" id="strips"></div></div>
+<div class="top"><div class="slab"><h1>Multibagger autotrader</h1><div><div class="big" id="val">…</div><div id="pl"></div></div><div><div id="last"></div><div id="nxt"></div><div id="run"></div><div class="dim" id="upd"></div></div></div><div class="strips" id="strips"></div></div>
 <section><h2>Holdings</h2><p class="dim">The bar runs from the price where the app sells to the highest price since purchase. The black mark is what it paid.</p><div class="scroll"><table id="pos"></table></div></section>
 <section><h2>Value since the start</h2><p class="dim">Your portfolio against the same money in the Nifty 500.</p><div id="live"></div></section>
 <div class="two"><section><h2>New multibagger candidates</h2><p class="dim">Stocks that newly entered the top 15 while passing every buy rule. On past prices, about 17 in 100 doubled within a year, against 9 in 100 of all eligible stocks.</p><ul id="new"></ul></section>
@@ -73,6 +74,19 @@ let url='';const say=m=>$('fm').textContent=m;
 get('config.json').then(c=>{url=String(c.signup_url||'')}).catch(()=>{}).then(()=>{if(!url.startsWith('https://')){for(const e of $('f').elements)e.disabled=true;say('Sign-up opens once the sign-up sheet is connected (part E of the setup).')}});
 $('f').addEventListener('submit',async e=>{e.preventDefault();const topics=['daily','alerts','trades'].filter(t=>$('t-'+t).checked).join(',');if(!topics)return say('Pick at least one email.');$('go').disabled=true;say('Sending…');
  try{const r=await(await fetch(url,{method:'POST',body:new URLSearchParams({action:'signup',email:$('mail').value,topics,website:$('website').value})})).json();if(r.ok){$('f').reset();say('Check your inbox and press the button in the email to confirm.')}else say(r.error||'That did not work. Please try again.')}catch{say('Could not reach the sign-up service. Please try again later.')}$('go').disabled=false});
+// Trading checks in minutes after midnight IST: planned time, and the end of the window in which a late run still counts
+const slots=[['morning',577,690],['midday',727,840],['afternoon',877,931]];let cfg={},st=null;
+function next(now=new Date()){const i=new Date(now.getTime()+198e5),iso=d=>d.toISOString().slice(0,10),mins=i.getUTCHours()*60+i.getUTCMinutes(),hol=new Set(cfg.holidays||[]);
+ for(let k=0;k<15;k++){const d=new Date(i.getTime()+k*864e5),day=iso(d);if([0,6].includes(d.getUTCDay())||hol.has(day))continue;
+  for(const[n,at,end]of slots){if(!k&&(mins>=end||st.runs.some(r=>r.date==day&&r.slot==n)))continue;
+   const t=`${(at/60|0)%12||12}:${String(at%60).padStart(2,'0')} ${at<720?'am':'pm'} IST`,w=k==0?'today':k==1?'tomorrow':d.toLocaleDateString('en-IN',{weekday:'short',day:'numeric',month:'short',timeZone:'UTC'});
+   return !k&&mins>=at?`Next trade check: was due ${t}, waiting for GitHub to start it`:`Next trade check: ${w}, ${t}`}}return''}
+function status(){const el=$('run'),put=(c,t,u)=>{el.className=c;el.textContent=t;if(u&&u.startsWith('https://github.com/')){const a=document.createElement('a');a.href=u;a.textContent='View run';el.append(' ',a)}};
+ const saved=()=>{const x=st.runs.at(-1);put('',x?`Last recorded run: ${when(x.date+'T'+x.at+':00+05:30')} IST`:'No runs recorded yet')};
+ if(!/^[\w.-]+\/[\w.-]+$/.test(cfg.repo||''))return saved();
+ fetch(`https://api.github.com/repos/${cfg.repo}/actions/workflows/trade.yml/runs?per_page=1`).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{const x=d.workflow_runs[0];if(!x)return saved();const t=when(x.run_started_at||x.created_at)+' IST';
+  x.status!='completed'?put('',`Workflow running now, started ${t}`,x.html_url):x.conclusion=='success'?put('ok',`Last workflow run succeeded, ${t}`,x.html_url):put('bad',`Last workflow run ${x.conclusion=='cancelled'?'was cancelled':'failed'}, ${t}`,x.html_url)}).catch(saved)}
+Promise.all([get('data/state.json'),get('config.json').catch(()=>({}))]).then(([S,c])=>{st=S;cfg=c;const tick=()=>$('nxt').textContent=next();tick();status();setInterval(tick,3e4);setInterval(status,3e5)}).catch(()=>{});
 get('data/state.json').then(show).catch(e=>fail('Could not load the portfolio ('+e.message+'). Reload in a minute.'));
 get('data/backtest.json').then(B=>{lines($('bt'),B.months,[{n:'These rules',c:'var(--ink)',d:B.app},{n:'Nifty 500',c:'var(--red)',d:B.idx}],v=>'₹'+n(v)+' lakh');
  $('yrs').innerHTML='<tr><th>Return %</th>'+B.years.map(y=>`<th>${y}${y==2018?' (Jun on)':''}</th>`).join('')+'</tr>'+[['These rules',B.app_y],['Nifty 500',B.idx_y]].map(r=>`<tr><td>${r[0]}</td>${r[1].map(v=>`<td class="${cl(v)}">${v>0?'+':''}${v.toFixed(1)}</td>`).join('')}</tr>`).join('')}).catch(()=>{$('bt').textContent='Backtest file missing.'});
