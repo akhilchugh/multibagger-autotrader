@@ -5,6 +5,8 @@
   "min_price": 20,
   "max_below_52w_high": 0.25,
   "max_volatility": 0.6,
+  "max_gain_6m": 1.0,
+  "max_gain_3m": 1.0,
   "stop_loss": 0.15,
   "trailing_stop": 0.2,
   "sell_below_rank": 0.7,

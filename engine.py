@@ -2,6 +2,7 @@
 
 python engine.py            run now (the first run of a day also refreshes the rankings)
 python engine.py --reset    start again from the seed capital
+python engine.py --rebuild  after a rule change: sell what is outside the new top list and buy that list
 python engine.py --test-email   send all three emails to RECIPIENT_EMAIL only
 
 Rules live in config.json. Everything the engine knows is in data/state.json.
@@ -93,13 +94,13 @@ def rank_market(today):
     tv = (close * vol / 1e7).fillna(0).tail(60).median()
     vola = r.tail(120).std() * math.sqrt(252)
     m12 = F.iloc[-22] / F.iloc[-253] - 1
-    m6 = last / F.iloc[-127] - 1
+    m6, m3, y1 = last / F.iloc[-127] - 1, last / F.iloc[-64] - 1, last / F.iloc[-253] - 1
     ma50, ma200 = F.tail(50).mean(), F.tail(200).mean()
     below = last / H.tail(250).max() - 1
     price = close.ffill().iloc[-1]
     ok = (hist >= 250) & (tv >= C["min_traded_value_cr"]) & (price >= C["min_price"]) & adj.iloc[-1].notna()
-    score = ((m6 / vola).where(ok).rank(pct=True) + (m12 / vola).where(ok).rank(pct=True)) / 2
-    t = pd.DataFrame(dict(name=names, score=score, price=price, m6=m6, m12=m12, below=below, vol=vola, tv=tv,
+    score = (m6.where(ok).rank(pct=True) + m12.where(ok).rank(pct=True)).rank(pct=True)
+    t = pd.DataFrame(dict(name=names, score=score, price=price, m3=m3, m6=m6, m12=m12, y1=y1, below=below, vol=vola, tv=tv,
                           up=(last > ma200) & (ma50 > ma200), above200=last > ma200, ok=ok))
     t = t[t.ok].sort_values("score", ascending=False)
     idx = yf.download(INDEX, period="2y", progress=False, auto_adjust=True)["Close"].iloc[:, 0].dropna()
@@ -107,7 +108,8 @@ def rank_market(today):
     if len(idx) < 200 or (today - idx.index[-1].date()).days > 7:
         raise RuntimeError("Nifty 500 history is stale")
     gap = float(idx.iloc[-1] / idx.tail(200).mean() - 1)
-    t["buy"] = t.up & (t.below > -C["max_below_52w_high"]) & (t.vol < C["max_volatility"]) & ~t.index.isin(C["never_buy"])
+    t["buy"] = t.up & (t.below > -C["max_below_52w_high"]) & (t.vol < C["max_volatility"]) \
+        & (t.m6 < C["max_gain_6m"]) & (t.m3 < C["max_gain_3m"]) & ~t.index.isin(C["never_buy"])
     return t, gap, dict(listed=len(names), priced=int(adj.shape[1]), eligible=len(t), buyable=int(t.buy.sum()),
                         asof=str(adj.index[-1].date()), closes=close.ffill().iloc[-1])
 
@@ -143,7 +145,46 @@ def value(S):
     return S["cash"] + sum(p["qty"] * p["last"] for p in S["positions"].values())
 
 
-def buy(S, sym, name, q, prev, amount, why, now):
+def company_facts(sym):
+    """Industry and latest quarter against the same quarter a year earlier. Context only: no rule uses these."""
+    out, cr, pc = [], lambda x: f"₹{x / 1e7:,.0f} crore", lambda x: f"{'up' if x >= 0 else 'down'} {abs(x):.0%}"
+    try:
+        hit = [x for x in yf.Search(sym + ".NS", max_results=3, news_count=0).quotes if x.get("symbol") == sym + ".NS"]
+        if hit and hit[0].get("industry"):
+            out.append(f"Industry: {hit[0]['industry']}.")
+    except Exception as e:
+        print("no industry for", sym, type(e).__name__)
+    try:
+        q = yf.Ticker(sym + ".NS").quarterly_income_stmt
+        now = q.columns[0]
+        old = next((c for c in q.columns if 350 <= (now - c).days <= 380), None)
+        bits = []
+        for label, row in (("sales", "Total Revenue"), ("profit", "Net Income")):
+            if old is None or row not in q.index or pd.isna(q.loc[row, now]) or pd.isna(q.loc[row, old]):
+                continue
+            n, o = float(q.loc[row, now]), float(q.loc[row, old])
+            if n < 0:
+                bits.append(f"{label} was a loss of {cr(-n)}")
+            elif o <= 0:
+                bits.append(f"{label} {cr(n)}, after a loss a year earlier")
+            else:
+                bits.append(f"{label} {cr(n)}, {pc(n / o - 1)} on a year earlier")
+        if bits:
+            out.append(f"Quarter to {now:%B %Y}: {'; '.join(bits)}.")
+    except Exception as e:
+        print("no quarterly results for", sym, type(e).__name__)
+    return " ".join(out)
+
+
+def blurb(p, G):
+    high = "at its 52-week high" if p["below"] > -0.005 else f"{-p['below']:.0%} below its 52-week high"
+    return (f"Ranked {p['pos']} of the {G['buyable']} stocks that passed every buy rule. Up {p['m6']:.0%} in 6 months and {p['y1']:.0%} in a year: "
+            f"fast growth, but not yet doubled in 6 months. It is {high} and above its 200-day average. " + company_facts(p["sym"])).strip()
+
+
+def buy(S, p, q, amount, now):
+    sym, name, prev, G = p["sym"], p["name"], p["price"], S["signals"]
+    why = f"No. {p['pos']} on the buy list, {p['m6']:+.0%} in 6 months, {abs(p['below']):.0%} below high"
     px = q["p"] * (1 + C["slippage"])
     if q["p"] >= prev * 1.045 and q["p"] >= q["hi"] * 0.9995:
         return note(S, now, "SKIP", f"{name}: near its upper circuit, no sellers likely", sym)
@@ -153,10 +194,11 @@ def buy(S, sym, name, q, prev, amount, why, now):
     fee = charges(qty * px, "BUY")
     S["cash"] -= qty * px + fee
     S["fees"] += fee
-    S["positions"][sym] = dict(name=name, qty=qty, buy=round(px, 2), cost=round(qty * px + fee, 2), date=str(now.date()),
+    text = blurb(p, G)
+    S["positions"][sym] = dict(blurb=text, name=name, qty=qty, buy=round(px, 2), cost=round(qty * px + fee, 2), date=str(now.date()),
                                peak=q["p"], last=q["p"], prev=prev, why=why)
     S["trades"].append(dict(t=now.isoformat(timespec="minutes"), side="BUY", sym=sym, name=name, qty=qty,
-                            price=round(px, 2), fee=round(fee, 2), why=why))
+                            price=round(px, 2), fee=round(fee, 2), why=why, blurb=text))
     print("BUY ", sym, qty, round(px, 2), why)
 
 
@@ -214,7 +256,7 @@ def new_state(now):
                 trades=[], log=[], sold={}, equity=[], signals=None, runs=[])
 
 
-def run(now=None):
+def run(now=None, rebuild=False):
     now = now or datetime.now(IST)
     today = now.date()
     S = json.loads(STATE.read_text()) if STATE.exists() else new_state(now)
@@ -222,17 +264,21 @@ def run(now=None):
         print("Market closed, nothing to do")
         return S, []
     slot = "morning" if now.hour * 60 + now.minute < 690 else "midday" if now.hour * 60 + now.minute < 840 else "afternoon" if now.hour * 60 + now.minute <= 930 else "close"
-    if any(r["date"] == str(today) and r["slot"] == slot for r in S["runs"]):
+    if not rebuild and any(r["date"] == str(today) and r["slot"] == slot for r in S["runs"]):
         print("Already ran the", slot, "slot today")
         return S, []
     iq = quotes([INDEX], today).get(INDEX)
     if not iq:
         print("No index trades today: holiday or feed down")
         return S, []
+    if rebuild:
+        if slot == "close" or not S["positions"]:
+            raise SystemExit("Rebuild works only while the market is open and stocks are held")
+        slot = "rebuild"
     if slot == "close":
         close_day(S, now, iq["p"])
         return S, []
-    first = not S["signals"] or S["signals"]["date"] != str(today)
+    first = rebuild or not S["signals"] or S["signals"]["date"] != str(today)
     n0 = len(S["trades"])
     if first:
         t, gap, info = rank_market(today)
@@ -244,14 +290,18 @@ def run(now=None):
                 p["peak"] = max(p["peak"], p["prev"]) if p["date"] < str(today) else p["peak"]
         num = lambda x: None if pd.isna(x) else round(float(x), 4)
         S["signals"] = dict(date=str(today), gap=round(gap, 4), healthy=gap > 0, **info,
-                            picks=[dict(sym=s, name=r["name"], **{k: num(r[k]) for k in ("score", "price", "m6", "m12", "below", "vol", "tv")})
-                                   for s, r in t[t.buy].head(60).iterrows()],
+                            picks=[dict(sym=s, name=r["name"], pos=i, **{k: num(r[k]) for k in ("score", "price", "m3", "m6", "m12", "y1", "below", "vol", "tv")})
+                                   for i, (s, r) in enumerate(t[t.buy].head(60).iterrows(), 1)],
                             held={s: dict(score=num(t.score.get(s)), above200=bool(t.above200.get(s, False)), seen=s in t.index)
                                   for s in S["positions"]})
         note(S, now, "SCAN", f"{info['listed']} NSE stocks checked, {info['eligible']} tradeable, {info['buyable']} pass every buy rule")
     G = S["signals"]
     if first or "seen" not in S:
         find_alerts(S, now)
+    keep = {p["sym"] for p in G["picks"][:C["positions"]]}
+    if rebuild:
+        S["seen"] = {s: str(today) for s in list(keep) + list(S.get("seen", {}))}  # a rule change is not a new discovery
+        S["alerts"] = [a for a in S["alerts"] if a["mailed"]]
     picks = [p for p in G["picks"] if p["sym"] not in S["positions"]]
     Q = quotes(list(S["positions"]) + [p["sym"] for p in picks[:35]], today)
 
@@ -275,6 +325,8 @@ def run(now=None):
             why = "Trend broken: below its 200-day average"
         elif h["score"] is not None and h["score"] < C["sell_below_rank"]:
             why = f"Lost strength: rank fell to {h['score']:.0%}"
+        if rebuild and not why and sym not in keep:
+            why = "Rule change: not on the new top list"
         if why:
             sell(S, sym, q, why, now)
 
@@ -290,10 +342,14 @@ def run(now=None):
             if abs(q["p"] / p["price"] - 1) > 0.21:
                 note(S, now, "SKIP", f"{p['name']}: price moved over 21% since yesterday, likely a split or bad data", p["sym"])
                 continue
-            buy(S, p["sym"], p["name"], q, p["price"], min(size, p["tv"] * 1e7 * C["max_share_of_daily_volume"]),
-                f"Rank {p['score']:.0%}, 6 months {p['m6']:+.0%}, {abs(p['below']):.0%} below high", now)
+            buy(S, p, q, min(size, p["tv"] * 1e7 * C["max_share_of_daily_volume"]), now)
     elif first:
         note(S, now, "CASH", "Nifty 500 is below its 200-day average, so no new buys")
+
+    for p in G["picks"]:  # holdings bought before notes existed
+        h = S["positions"].get(p["sym"])
+        if h and not h.get("blurb"):
+            h["blurb"] = f"Kept when the rules changed on {now.day} {now:%b}. " + blurb(p, G)
 
     # 3. record
     find_doubles(S, now)
@@ -359,7 +415,7 @@ if __name__ == "__main__":
     elif "--test-email" in sys.argv:
         mailer.test(json.loads(STATE.read_text()))
     else:
-        S, new = run()
+        S, new = run(rebuild="--rebuild" in sys.argv)
         if mailer.send_due(S, datetime.now(IST)):
             save(S)
         print(f"Value ₹{value(S):,.0f} | cash ₹{S['cash']:,.0f} | {len(S['positions'])} positions | {len(new)} trades")

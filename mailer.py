@@ -154,7 +154,7 @@ def trade_update(S, day):
     if not ts:
         m.p("No holding hit a sell rule, and no slot opened for a new stock.")
     for t in ts:
-        m.p(f"{'Bought' if t['side'] == 'BUY' else 'Sold'} {indian(t['qty'])} {t['name']} ({t['sym']}) at ₹{t['price']:,.2f}, {t['t'][11:16]}. {t['why']}."
+        m.p(f"{'Bought' if t['side'] == 'BUY' else 'Sold'} {indian(t['qty'])} {t['name']} ({t['sym']}) at ₹{t['price']:,.2f}, {t['t'][11:16]}. {t['blurb'] if t.get('blurb') else t['why'] + '.'}"
             + (f" Result {rs(t['pnl'])} ({t['pct']:+.1f}%) after {t['days']} days." if "pnl" in t else ""))
     m.p(f"Portfolio {rs(value(S))}, cash {rs(S['cash'])}.")
     return m
@@ -165,10 +165,10 @@ def alert(S, items):
     names = ", ".join(a["name"].replace(" Limited", "") for a in (new or dbl)[:2]) + (f" and {len(new or dbl) - 2} more" if len(new or dbl) > 2 else "")
     m = Mail(f"New multibagger candidate: {names}" if new else f"Doubled: {names}", "New multibagger candidate" + ("s" if len(new) > 1 else "") if new else "A holding has doubled")
     for a in new:
-        m.p(f"{a['name']} ({a['sym']}) closed at ₹{a['price']:,.2f}. It is {pc(a['m6'], 0)} over 6 months, {pc(a['m12'], 0)} over 12, and {abs(a['below']) * 100:.0f}% below its 52-week high."
+        m.p(f"{a['name']} ({a['sym']}) closed at ₹{a['price']:,.2f}. It is {pc(a['m6'], 0)} over 6 months, {pc(a.get('y1', a['m12']), 0)} over 12, and {abs(a['below']) * 100:.0f}% below its 52-week high."
             + (" The app holds it." if a["sym"] in S["positions"] else " The app does not hold it yet."))
     if new:
-        m.p("A candidate has newly entered the top 15 while passing every buy rule. On past prices from 2018, about 17 in 100 such stocks had doubled a year later, against 9 in 100 of all eligible stocks. About 14 in 100 lost more than 30%.")
+        m.p("A candidate has newly entered the top 15 while passing every buy rule. On past prices from 2018, about 16 in 100 such stocks had doubled a year later, against 9 in 100 of all eligible stocks. About 14 in 100 lost more than 30%.")
     for a in dbl:
         m.p(f"{a['name']} ({a['sym']}) is at ₹{a['price']:,.2f}, twice the ₹{a['buy']:,.2f} the app paid on {a['since']}.")
     return m

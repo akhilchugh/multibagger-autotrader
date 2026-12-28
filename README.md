@@ -67,7 +67,7 @@ SEBI requires registration as a research analyst for services that include buy, 
 | Email | When |
 |---|---|
 | Daily newsletter | After the close, about 4:07 pm. Value, Nifty 500, trades, movers, stocks closest to being sold. Fridays add the week |
-| New stock alert | Straight after the run that finds it, usually about 9:40 am. About 6 a month on past prices. Also sent when a holding doubles |
+| New stock alert | Straight after the run that finds it, usually about 9:40 am. About 9 a month on past prices. Also sent when a holding doubles |
 | Daily trade update | After the close, every trading day, with the reason for each trade |
 
 - You get all three. A subscriber who picks both the newsletter and the trade update gets only the newsletter, because it lists the trades.
