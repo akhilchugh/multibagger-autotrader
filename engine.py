@@ -17,6 +17,7 @@ import pandas as pd
 import yfinance as yf
 
 import mailer
+from agents import Manager
 
 logging.getLogger("yfinance").setLevel(logging.CRITICAL)
 HERE = Path(__file__).parent
@@ -72,7 +73,7 @@ def clean(adj):
     return r.mask(r > 0.45, 0.0)
 
 
-def rank_market(today):
+def rank_market(today, keep=()):
     """Score every eligible stock on closes up to yesterday."""
     names = universe()
     tick = [s + ".NS" for s in names.index]
@@ -110,7 +111,10 @@ def rank_market(today):
     gap = float(idx.iloc[-1] / idx.tail(200).mean() - 1)
     t["buy"] = t.up & (t.below > -C["max_below_52w_high"]) & (t.vol < C["max_volatility"]) \
         & (t.m6 < C["max_gain_6m"]) & (t.m3 < C["max_gain_3m"]) & ~t.index.isin(C["never_buy"])
-    return t, gap, dict(listed=len(names), priced=int(adj.shape[1]), eligible=len(t), buyable=int(t.buy.sum()),
+    near = [x for x in dict.fromkeys(list(t[t.buy].head(60).index) + list(keep)) if x in r.columns]
+    cor = r[near].tail(120).corr(min_periods=61)
+    alike = {x: [y for y in near if y != x and cor.at[x, y] > C["hedger_lookalike_correlation"]] for x in near}
+    return t, gap, dict(breadth=round(float(t.above200.mean()), 4), alike=alike, listed=len(names), priced=int(adj.shape[1]), eligible=len(t), buyable=int(t.buy.sum()),
                         asof=str(adj.index[-1].date()), closes=close.ffill().iloc[-1])
 
 
@@ -221,6 +225,35 @@ def sell(S, sym, q, why, now):
     print("SELL", sym, round(px, 2), why, round(pnl))
 
 
+def trim(S, sym, q, share, why, now):
+    """Sell part of a holding and keep the rest."""
+    p = S["positions"][sym]
+    qty = int(p["qty"] * share)
+    px = q["p"] * (1 - C["slippage"])
+    if qty * px < 20000 or (q["p"] <= p["prev"] * 0.955 and q["p"] <= q["lo"] * 1.0005):
+        return
+    part = qty / p["qty"]
+    fee, cost, div = charges(qty * px, "SELL"), p["cost"] * part, p.get("div", 0) * part
+    pnl = qty * px - fee + div - cost
+    S["cash"] += qty * px - fee
+    S["fees"] += fee
+    p["qty"], p["cost"] = p["qty"] - qty, round(p["cost"] - cost, 2)
+    if div:
+        p["div"] -= div
+    S["trades"].append(dict(t=now.isoformat(timespec="minutes"), side="SELL", sym=sym, name=p["name"], qty=qty, part=True, price=round(px, 2),
+                            fee=round(fee, 2), why=why, pnl=round(pnl, 2), pct=round(pnl / cost * 100, 2),
+                            days=(now.date() - datetime.fromisoformat(p["date"]).date()).days))
+    print("TRIM", sym, qty, round(px, 2), why)
+
+
+def record(S, now, d):
+    """Keep the agents' arguments, once a day for the same stock and ruling."""
+    D = S.setdefault("desk", [])
+    if not any(x["t"][:10] == str(now.date()) and x["sym"] == d["sym"] and x["manager"] == d["manager"] for x in D):
+        D.append(dict(t=now.isoformat(timespec="minutes"), **d))
+    S["desk"] = D[-120:]
+
+
 def note(S, now, kind, text, sym=None):
     S["log"].append(dict(t=now.isoformat(timespec="minutes"), kind=kind, text=text, sym=sym))
     print(kind, text)
@@ -279,11 +312,11 @@ def run(now=None, rebuild=False):
     if slot == "close":
         close_day(S, now, iq["p"])
         return S, []
-    first = rebuild or not S["signals"] or S["signals"]["date"] != str(today)
+    first = rebuild or not S["signals"] or "breadth" not in S["signals"] or S["signals"]["date"] != str(today)
     n0 = len(S["trades"])
     if first:
-        t, gap, info = rank_market(today)
-        closes = info.pop("closes")
+        t, gap, info = rank_market(today, list(S["positions"]))
+        closes, alike = info.pop("closes"), info.pop("alike")
         corporate_actions(S, now)
         for sym, p in S["positions"].items():
             if sym in closes.index and pd.notna(closes[sym]):
@@ -291,7 +324,7 @@ def run(now=None, rebuild=False):
                 p["peak"] = max(p["peak"], p["prev"]) if p["date"] < str(today) else p["peak"]
         num = lambda x: None if pd.isna(x) else round(float(x), 4)
         S["signals"] = dict(date=str(today), gap=round(gap, 4), healthy=gap > 0, **info,
-                            picks=[dict(sym=s, name=r["name"], pos=i, **{k: num(r[k]) for k in ("score", "price", "m3", "m6", "m12", "y1", "below", "vol", "tv")})
+                            picks=[dict(sym=s, name=r["name"], pos=i, moves_with=alike.get(s, []), **{k: num(r[k]) for k in ("score", "price", "m3", "m6", "m12", "y1", "below", "vol", "tv")})
                                    for i, (s, r) in enumerate(t[t.buy].head(60).iterrows(), 1)],
                             held={s: dict(score=num(t.score.get(s)), above200=bool(t.above200.get(s, False)), seen=s in t.index)
                                   for s in S["positions"]})
@@ -332,19 +365,57 @@ def run(now=None, rebuild=False):
         if why:
             sell(S, sym, q, why, now)
 
-    # 2. entries
+    # 2. the three agents
+    total = value(S)
+    if first or "peak_value" not in S:
+        S["peak_value"] = max(S.get("peak_value", max([S["seed"]] + [e["v"] for e in S["equity"]])) * 0.9996, total)
+    boss = Manager(C)
+    mood = S["mood"] = boss.mood(S, total)
+    cooling = lambda sym: sym in S["sold"] and (today - datetime.fromisoformat(S["sold"][sym]).date()).days < C["cooldown_days"]
+    if first and G["healthy"] and not rebuild:
+        for sym, (share, w) in boss.hedger.trims(S, total).items():
+            if sym in Q:
+                name = S["positions"][sym]["name"]
+                trim(S, sym, Q[sym], share, f"Hedger trim: it had grown to {w:.0%} of the portfolio", now)
+                record(S, now, dict(sym=sym, name=name, scout="Keep it all. It is still a winner.", hedger=f"Trim it. It is {w:.0%} of the portfolio.",
+                                    manager="Trimmed. One stock should not carry the portfolio.", winner="Hedger"))
+        sw = boss.hedger.switch(S, [p for p in picks if p["sym"] in Q and not cooling(p["sym"])], today)
+        if sw and sw[0] in Q:
+            weak, rank, better = sw
+            name = S["positions"][weak]["name"]
+            sell(S, weak, Q[weak], f"Hedger switch: rank slipped to {rank:.0%}, money moved to a stronger stock", now)
+            if weak not in S["positions"]:
+                S["last_switch"] = str(today)
+                record(S, now, dict(sym=weak, name=name, scout=f"Free up money for {better['name']}, No. {better['pos']} on the list.",
+                                    hedger=f"Sell this one. Its rank slipped to {rank:.0%}.", manager="Approved. Money moves from the weakest holding to a stronger one.", winner="Agreed"))
+    refused = 0
     if G["healthy"]:
-        size = value(S) / C["positions"]
         for p in picks:
             if len(S["positions"]) >= C["positions"]:
                 break
-            q, sold = Q.get(p["sym"]), S["sold"].get(p["sym"])
-            if not q or (sold and (today - datetime.fromisoformat(sold).date()).days < C["cooldown_days"]):
+            q = Q.get(p["sym"])
+            if not q or cooling(p["sym"]):
                 continue
             if abs(q["p"] / p["price"] - 1) > 0.21:
                 note(S, now, "SKIP", f"{p['name']}: price moved over 21% since yesterday, likely a split or bad data", p["sym"])
                 continue
-            buy(S, p, q, min(size, p["tv"] * 1e7 * C["max_share_of_daily_volume"]), now)
+            if S["cash"] < 25000:
+                break
+            size, d = boss.rule(p, S, total, mood)
+            n = len(S["trades"])
+            if size:
+                buy(S, p, q, min(size * total, p["tv"] * 1e7 * C["max_share_of_daily_volume"]), now)
+            if len(S["trades"]) > n:
+                spent = S["trades"][-1]["qty"] * S["trades"][-1]["price"] / total
+                if spent < size * 0.93:
+                    d["manager"] += f" Only {spent:.1%} went in, all that cash or the stock's trading volume allowed."
+                record(S, now, d)
+            elif not size:
+                refused += 1
+                if refused <= 3:  # enough to show why, without filling the page
+                    record(S, now, d)
+                if "Cash" in d["manager"]:
+                    break
     elif first:
         note(S, now, "CASH", "Nifty 500 is below its 200-day average, so no new buys")
 

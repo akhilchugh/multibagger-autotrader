@@ -127,6 +127,11 @@ def newsletter(S, day):
     ts = trades_on(S, day)
     m.h("Trades today")
     m.t(("Trade", "Shares", "Price", "Result"), trade_rows(ts)) if ts else m.p("None.")
+    desk = [d for d in S.get("desk", []) if d["t"][:10] == day and d["winner"] != "Agreed"]
+    if desk:
+        m.h("Where the agents disagreed")
+        for d in desk[:6]:
+            m.p(f"{d['name']}. Scout: {d['scout']} Hedger: {d['hedger']} Manager: {d['manager']}")
     new = [a for a in S.get("alerts", []) if a["date"] == day and a["kind"] == "new"]
     if new:
         m.h("New multibagger candidates")
