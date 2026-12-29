@@ -124,6 +124,13 @@ def newsletter(S, day):
     if datetime.fromisoformat(day).weekday() == 4:
         w = change(S, str(datetime.fromisoformat(day).date() - timedelta(days=4)))
         m.p(f"This week: {pc(w[0])}, against {pc(w[1])} for the Nifty 500.")
+    N = S.get("news") or {}
+    if N.get("date") == day:
+        m.h("What the Manager read this morning")
+        m.p(N["summary"])
+        for k, v in list(N["stocks"].items()):
+            if v["call"] in ("avoid", "sell"):
+                m.p(f"{k}: {v['call']}. {v['why']}")
     ts = trades_on(S, day)
     m.h("Trades today")
     m.t(("Trade", "Shares", "Price", "Result"), trade_rows(ts)) if ts else m.p("None.")

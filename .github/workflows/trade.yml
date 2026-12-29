@@ -15,6 +15,10 @@ on:
     - cron: '37 10 * * 1-5'   # 4:07 pm, closing prices and emails
     - cron: '22 11 * * 1-5'   # 4:52 pm
     - cron: '37 12 * * 1-5'   # 6:07 pm
+  # The morning news review pushes this file just before the first check, which starts that check on time.
+  push:
+    branches: [main]
+    paths: ['data/news.json']
   workflow_dispatch:
     inputs:
       test_email:

@@ -17,6 +17,7 @@ import pandas as pd
 import yfinance as yf
 
 import mailer
+import news
 from agents import Manager
 
 logging.getLogger("yfinance").setLevel(logging.CRITICAL)
@@ -339,6 +340,11 @@ def run(now=None, rebuild=False):
     picks = [p for p in G["picks"] if p["sym"] not in S["positions"]]
     Q = quotes(list(S["positions"]) + [p["sym"] for p in picks[:35]], today)
 
+    N = news.load(today, S["positions"])
+    if N and S.get("news", {}).get("date") != N["date"]:
+        note(S, now, "NEWS", N["summary"] or "Morning news reviewed")
+    S["news"] = N or S.get("news")
+
     # 1. exits
     for sym in list(S["positions"]):
         p, q = S["positions"][sym], Q.get(sym)
@@ -362,6 +368,10 @@ def run(now=None, rebuild=False):
         if rebuild and not why and sym not in keep:
             why = "Rule change: not on the new top list"
         why = why or p.get("exit")
+        story = N["stocks"].get(sym) if N else None
+        if not why and story and story["call"] == "sell":
+            why = "Manager, on the news: " + story["why"]
+            record(S, now, dict(sym=sym, name=p["name"], scout="Hold. The price trend is intact.", hedger="No sell rule has been hit.", manager="Sell on the news. " + story["why"], winner="Manager"))
         if why:
             sell(S, sym, q, why, now)
 
@@ -370,7 +380,7 @@ def run(now=None, rebuild=False):
     if first or "peak_value" not in S:
         S["peak_value"] = max(S.get("peak_value", max([S["seed"]] + [e["v"] for e in S["equity"]])) * 0.9996, total)
     boss = Manager(C)
-    mood = S["mood"] = boss.mood(S, total)
+    mood = S["mood"] = boss.mood(S, total, N)
     cooling = lambda sym: sym in S["sold"] and (today - datetime.fromisoformat(S["sold"][sym]).date()).days < C["cooldown_days"]
     if first and G["healthy"] and not rebuild:
         for sym, (share, w) in boss.hedger.trims(S, total).items():
@@ -401,7 +411,7 @@ def run(now=None, rebuild=False):
                 continue
             if S["cash"] < 25000:
                 break
-            size, d = boss.rule(p, S, total, mood)
+            size, d = boss.rule(p, S, total, mood, N["stocks"].get(p["sym"]) if N else None)
             n = len(S["trades"])
             if size:
                 buy(S, p, q, min(size * total, p["tv"] * 1e7 * C["max_share_of_daily_volume"]), now)
@@ -414,7 +424,7 @@ def run(now=None, rebuild=False):
                 refused += 1
                 if refused <= 3:  # enough to show why, without filling the page
                     record(S, now, d)
-                if "Cash" in d["manager"]:
+                if "Cash is" in d["manager"]:
                     break
     elif first:
         note(S, now, "CASH", "Nifty 500 is below its 200-day average, so no new buys")

@@ -4,6 +4,7 @@ Paper trading of ₹1 crore of virtual money in NSE stocks. No broker is connect
 
 - `engine.py`: ranks NSE stocks on the first run of the day, then sells, buys and records. One run per slot (morning, midday, afternoon, close). Nothing trades after 3:30 pm IST.
 - `agents.py`: Scout (growth, big sizes), Hedger (sizing, lookalikes, cash, trims, weekly switch), Manager (settles conflicts by market mood). Plain rules, no AI service. Settings start with `scout_` and `hedger_`.
+- `news.py`: checks the Manager's morning news review in `data/news.json` and limits what it can do. `python news.py --todo` lists the stocks to review. A scheduled Claude task writes the file each trading morning; its push starts the morning run.
 - `mailer.py`: daily newsletter, new-stock alert, daily trade update.
 - `config.json`: rule levels, `never_buy`, `signup_url`, `dashboard_url`.
 - `signup.gs`: Google Apps Script for sign-ups. It runs in the owner's private Google Sheet, not here.

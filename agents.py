@@ -3,6 +3,7 @@
 Scout    looks for growth and asks for big positions in the strongest stocks.
 Hedger   looks after the money: smaller positions in jumpy stocks, no crowding, cash after losses, trims and switches.
 Manager  settles it. In a calm market the Scout wins. In a shaky market the Hedger wins. Stop losses are never up for debate.
+         Each morning a news review (news.py) can make the Manager more careful, refuse a stock, or sell one.
 """
 from datetime import datetime
 
@@ -63,14 +64,15 @@ class Manager:
     def __init__(self, C):
         self.C, self.scout, self.hedger = C, Scout(C), Hedger(C)
 
-    def mood(self, S, total):
+    def mood(self, S, total, N=None):
         G, drop = S["signals"], total / S["peak_value"] - 1
         wide = G["breadth"] > 0.5
-        calm = wide and drop > -0.08
-        why = f"{G['breadth']:.0%} of stocks are above their 200-day average and the portfolio is {abs(drop):.1%} below its peak"
+        worry = bool(N) and N["market"]["view"] == "cautious"
+        calm = wide and drop > -0.08 and not worry
+        why = f"{G['breadth']:.0%} of stocks are above their 200-day average and the portfolio is {abs(drop):.1%} below its peak" + (f". News: {N['market']['why'].rstrip('.')}" if worry else "")
         return dict(calm=calm, drop=round(drop, 4), why=why, text=("Calm" if calm else "Shaky") + f" market: {why}. " + ("The Scout gets the final word on size." if calm else "The Hedger gets the final word."))
 
-    def rule(self, p, S, total, mood):
+    def rule(self, p, S, total, mood, story=None):
         """Returns the share of the portfolio to spend (0 = refused) and a record of the argument."""
         want, safe = self.scout.size(p), self.hedger.size(p)
         crowd = self.hedger.crowded(p, S["positions"])
@@ -86,11 +88,17 @@ class Manager:
             conflict = True
         if floor:
             views.append(f"Keep {floor:.0%} in cash after the recent fall.")
-        if crowd and not (mood["calm"] and p["pos"] <= 5):
+        call = story["call"] if story else None
+        if call in ("avoid", "sell"):
+            size, ruling, winner = 0, "Refused on the news. " + story["why"], "Manager"
+        elif crowd and not (mood["calm"] and p["pos"] <= 5):
             size, ruling, winner = 0, "Refused. Too many similar stocks.", "Hedger"
         elif mood["calm"]:
             size, winner = want, "Scout" if conflict else "Agreed"
             ruling = f"Buy with {pct(want)}. " + ("The market is calm, so the Scout's size stands." if conflict else "Both agree.")
+        elif call == "support" and room >= want:
+            size, winner = want, "Scout" if conflict else "Agreed"
+            ruling = f"Buy with {pct(want)}. The market is shaky, but the news backs this stock. {story['why']}"
         else:
             size = min(want, safe, room)
             winner = "Hedger" if size < want * 0.9 else "Agreed"
