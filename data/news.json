@@ -1,0 +1,380 @@
+{
+ "date": "2026-12-29",
+ "at": "10:30",
+ "summary": "Indian shares opened flat after Monday's rise. Brent crude is about $91 after tankers were hit near the Strait of Hormuz, and the US struck a shipyard in Cuba, but foreign investors were buyers on Monday. In our list, watch promoter selling at Raghav Productivity and Sansera, sharp unexplained falls at Gretex and Shreeji Shipping, and a large supply deal at Sudeep Pharma.",
+ "market": {
+  "view": "normal",
+  "why": "Nifty opened almost unchanged near 25,350, Asian markets were up and foreign investors bought about ₹1,298 crore on Monday. Crude near $91 and tensions around Hormuz and Cuba are risks to watch, not yet a serious hit to Indian shares.",
+  "sources": [
+   {
+    "title": "News24: Sensex, Nifty open nearly flat, 29 Dec",
+    "url": "https://news24online.com/business/stock-market-today-sensex-nifty-open-nearly-flat-as-crude-crosses-91-fii-buying-offers-support/966839"
+   },
+   {
+    "title": "Upstox: market cues, 29 Dec",
+    "url": "https://upstox.com/news/market-news/stocks/cautious-cues-for-indian-stocks-gift-nifty-futures-hint-positive-open-on-dec-29-us-cuba-strikes-crude-oil-in-focus/article-205716/"
+   }
+  ]
+ },
+ "sectors": [
+  {
+   "name": "Pharma",
+   "view": "neutral",
+   "why": "Several drug makers hit record highs this month on strong growth, but prices are now rich and there is no fresh sector news today.",
+   "sources": [
+    {
+     "title": "Business Standard: Laurus and Sai Life at new highs",
+     "url": "https://www.business-standard.com/amp/markets/news/laurus-labs-sai-life-hit-new-highs-in-weak-market-zoom-up-to-163-ytd-126122400270_1.html"
+    }
+   ]
+  },
+  {
+   "name": "Textiles",
+   "view": "good",
+   "why": "A proposed 17% US tariff on Indian textiles is well below the 25% the industry expected. Costlier crude is a small drag on polyester makers.",
+   "sources": [
+    {
+     "title": "Goodreturns: textile stocks after the US trade deal",
+     "url": "https://www.goodreturns.in/news/textile-stocks-today-gokaldas-welspun-living-kpr-mill-vardhman-textiles-rise-after-india-us-trade-de-1553945.html"
+    }
+   ]
+  },
+  {
+   "name": "Sugar",
+   "view": "bad",
+   "why": "The ethanol tender for this supply year excludes cane juice, sugar syrup and B-heavy molasses, limiting mills' ethanol income. Higher sugar prices offset part of this.",
+   "sources": [
+    {
+     "title": "Oneindia: India's ethanol policy shift",
+     "url": "https://www.oneindia.com/india/sugar-prices-surge-stocks-fall-why-india-is-shifting-its-ethanol-policy-8239759.html"
+    }
+   ]
+  },
+  {
+   "name": "Fertiliser",
+   "view": "neutral",
+   "why": "The winter subsidy was raised to ₹62,370 crore, but this covers higher global prices rather than adding clear profit.",
+   "sources": [
+    {
+     "title": "PIB: fertiliser subsidy rates for rabi 2026-27",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2334972&reg=48&lang=2"
+    },
+    {
+     "title": "BW Businessworld: rabi fertiliser subsidy",
+     "url": "https://www.businessworld.in/article/cabinet-clears-rs-62-370-cr-rabi-fertiliser-subsidy-keeps-dap-at-rs-1-350-633122"
+    }
+   ]
+  },
+  {
+   "name": "Shipping",
+   "view": "neutral",
+   "why": "Two tankers were reportedly hit near the Strait of Hormuz on Monday. The effect on Indian shipping firms is not yet clear.",
+   "sources": [
+    {
+     "title": "News24: Sensex, Nifty open nearly flat, 29 Dec",
+     "url": "https://news24online.com/business/stock-market-today-sensex-nifty-open-nearly-flat-as-crude-crosses-91-fii-buying-offers-support/966839"
+    }
+   ]
+  }
+ ],
+ "stocks": [
+  {
+   "sym": "SHREEJISPG",
+   "call": "avoid",
+   "why": "Fell about 10% on 28 December with no company explanation. September quarter profit was down 14% despite higher sales, the price is near 95 times earnings, and a large ship-related lawsuit is still open.",
+   "sources": [
+    {
+     "title": "Univest: price fall, 28 Dec",
+     "url": "https://univest.in/blogs/why-shreeji-shipping-global-share-price-fall-today-2026"
+    },
+    {
+     "title": "Univest: Q2 profit and risks",
+     "url": "https://univest.in/blogs/shreeji-shipping-global-share-analyst-review-2026"
+    }
+   ]
+  },
+  {
+   "sym": "SBC",
+   "call": "neutral",
+   "why": "No major news found in the last week. September quarter profit was ₹11.4 crore. A share-issue disclosure dated 16 December is listed, but its details could not be checked.",
+   "sources": [
+    {
+     "title": "Arthneeti: SBC Exports Q2 FY27",
+     "url": "https://www.arthneeti.com/news/sbc-exports-reports-q2-fy27-net-profit-of-1138-crore"
+    }
+   ]
+  },
+  {
+   "sym": "GCSL",
+   "call": "avoid",
+   "why": "Fell 20% to its lower limit on 28 December and no company reason was found. It trades at a high price against earnings. SEBI also barred it from new merchant banking work for 21 days in late 2025, now over.",
+   "sources": [
+    {
+     "title": "Univest: lower circuit, 28 Dec",
+     "url": "https://univest.in/blogs/why-gcsl-share-price-lower-circuit-today-2026"
+    },
+    {
+     "title": "Daijiworld: SEBI 21-day ban, Oct 2025",
+     "url": "https://www.daijiworld.com/index.php/news/newsDisplay?newsID=1296593"
+    }
+   ]
+  },
+  {
+   "sym": "LAURUSLABS",
+   "call": "neutral",
+   "why": "The recent rise to a record high followed a broker upgrade on 22 December, not new company results or orders. No bad news found.",
+   "sources": [
+    {
+     "title": "Business Standard: Laurus and Sai Life at new highs",
+     "url": "https://www.business-standard.com/amp/markets/news/laurus-labs-sai-life-hit-new-highs-in-weak-market-zoom-up-to-163-ytd-126122400270_1.html"
+    }
+   ]
+  },
+  {
+   "sym": "SANSERA",
+   "call": "avoid",
+   "why": "Six promoter-group holders sold 4.9% of the company on 16 December for about ₹1,660 crore. Large Indian funds bought the shares and nothing is wrong in the business, but it is heavy insider selling after a big rise.",
+   "sources": [
+    {
+     "title": "Multibagg: Sansera promoter block deal",
+     "url": "https://www.multibagg.ai/market-pulse/articles/sansera-promoters-block-deal-sale"
+    }
+   ]
+  },
+  {
+   "sym": "MBAPL",
+   "call": "neutral",
+   "why": "No company news found in the last week. The government raised phosphate subsidy for this winter season in November, while global raw material prices are also higher.",
+   "sources": [
+    {
+     "title": "PIB: fertiliser subsidy rates for rabi 2026-27",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2334972&reg=48&lang=2"
+    },
+    {
+     "title": "BW Businessworld: rabi fertiliser subsidy",
+     "url": "https://www.businessworld.in/article/cabinet-clears-rs-62-370-cr-rabi-fertiliser-subsidy-keeps-dap-at-rs-1-350-633122"
+    }
+   ]
+  },
+  {
+   "sym": "KRISHANA",
+   "call": "neutral",
+   "why": "No company news found in the last week. The government raised phosphate subsidy for this winter season in November, while global raw material prices are also higher.",
+   "sources": [
+    {
+     "title": "PIB: fertiliser subsidy rates for rabi 2026-27",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2334972&reg=48&lang=2"
+    },
+    {
+     "title": "BW Businessworld: rabi fertiliser subsidy",
+     "url": "https://www.businessworld.in/article/cabinet-clears-rs-62-370-cr-rabi-fertiliser-subsidy-keeps-dap-at-rs-1-350-633122"
+    }
+   ]
+  },
+  {
+   "sym": "SAILIFE",
+   "call": "neutral",
+   "why": "New production block has been running since 1 December and the credit rating rose in November. Both are older than a week. A tax demand of about ₹8 crore was also reported and looks small.",
+   "sources": [
+    {
+     "title": "Business Standard: Laurus and Sai Life at new highs",
+     "url": "https://www.business-standard.com/amp/markets/news/laurus-labs-sai-life-hit-new-highs-in-weak-market-zoom-up-to-163-ytd-126122400270_1.html"
+    }
+   ]
+  },
+  {
+   "sym": "DIACABS",
+   "call": "neutral",
+   "why": "Signed a ₹2,314 crore conductor supply agreement with Adani Energy Solutions on 2 December. It is good but nearly a month old, and orders come in stages. Nothing new found this week.",
+   "sources": [
+    {
+     "title": "Multibagg: Diamond Power and Adani agreement",
+     "url": "https://www.multibagg.ai/market-pulse/articles/diamond-power-adani-conductor-mou-announcement-cmx5usfrp00072nmt5sz814yd"
+    }
+   ]
+  },
+  {
+   "sym": "SKYGOLD",
+   "call": "neutral",
+   "why": "Raised ₹1,701 crore on 8 December by selling new shares to funds at ₹846. This adds cash but increases the share count by about 13%. Nothing new found this week.",
+   "sources": [
+    {
+     "title": "Multibagg: Sky Gold share issue",
+     "url": "https://www.multibagg.ai/market-pulse/articles/sky-gold-and-diamonds-qip-announcement-cmxexhwg0000b2xp4vgo9h9qd"
+    }
+   ]
+  },
+  {
+   "sym": "FILATEX",
+   "call": "neutral",
+   "why": "No news found in the last week. September quarter sales rose 21% and profit about 10%, but margins slipped. Costlier crude can raise its raw material costs.",
+   "sources": [
+    {
+     "title": "Univest: Filatex Q2 and margins",
+     "url": "https://univest.in/blogs/filatex-india-share-price-analysis"
+    }
+   ]
+  },
+  {
+   "sym": "WELCORP",
+   "call": "neutral",
+   "why": "Won a ₹2,200 crore US pipe order on 17 December, taking its order book to a record. The work falls in the year to March 2030, so it does not help near-term results. Nothing new this week.",
+   "sources": [
+    {
+     "title": "Business Today: Welspun Corp order",
+     "url": "https://www.businesstoday.in/markets/stocks/story/welspun-corp-wins-rs-2200-crore-order-global-order-book-hits-record-high-573876-2026-12-17"
+    }
+   ]
+  },
+  {
+   "sym": "SHILPAMED",
+   "call": "neutral",
+   "why": "No confirmed news in the last week. One headline mentions a promoter group sale of 28.84 lakh shares, but the page would not open, so its date and size could not be checked.",
+   "sources": []
+  },
+  {
+   "sym": "AVADHSUGAR",
+   "call": "avoid",
+   "why": "The current government ethanol tender excludes cane juice, sugar syrup and B-heavy molasses, which limits what sugar mills can earn from ethanol. The share also fell 13% in the week to 16 December with no confirmed reason.",
+   "sources": [
+    {
+     "title": "Oneindia: India's ethanol policy shift",
+     "url": "https://www.oneindia.com/india/sugar-prices-surge-stocks-fall-why-india-is-shifting-its-ethanol-policy-8239759.html"
+    },
+    {
+     "title": "Univest: Avadh Sugar review",
+     "url": "https://univest.in/blogs/avadh-sugar-and-energy-stock-signals-investors-are-watching"
+    }
+   ]
+  },
+  {
+   "sym": "ROSSTECH",
+   "call": "neutral",
+   "why": "Won a wiring order worth over $6.7 million from an overseas chip-industry customer on 10 December. It is a modest order and nothing new was found this week.",
+   "sources": [
+    {
+     "title": "Multibagg: Rossell Techsys order",
+     "url": "https://www.multibagg.ai/market-pulse/articles/rossell-techsys-semiconductor-order-cmxhmosnv000n2gnyqb8j3exx"
+    }
+   ]
+  },
+  {
+   "sym": "ICIL",
+   "call": "neutral",
+   "why": "No company news found this week. A proposed 17% US tariff on Indian textiles, lower than the industry feared, is helpful but dates from mid-December.",
+   "sources": [
+    {
+     "title": "Goodreturns: textile stocks after the US trade deal",
+     "url": "https://www.goodreturns.in/news/textile-stocks-today-gokaldas-welspun-living-kpr-mill-vardhman-textiles-rise-after-india-us-trade-de-1553945.html"
+    }
+   ]
+  },
+  {
+   "sym": "RUBICON",
+   "call": "neutral",
+   "why": "No news found in the last week. A foreign promoter sold 8.4% in August, which is no longer recent.",
+   "sources": [
+    {
+     "title": "Univest: General Atlantic stake sale",
+     "url": "https://univest.in/blogs/rubicon-research-share-price-general-atlantic-stake-sale-2026"
+    }
+   ]
+  },
+  {
+   "sym": "DIVISLAB",
+   "call": "neutral",
+   "why": "No company news found in the last week. Early December coverage was about the share price rising.",
+   "sources": [
+    {
+     "title": "Business Standard: Divi's Labs, 4 Dec",
+     "url": "https://www.business-standard.com/markets/news/divi-s-labs-trades-higher-for-fifth-straight-day-surges-12-in-one-week-126120400314_1.html"
+    }
+   ]
+  },
+  {
+   "sym": "SUDEEPPHRM",
+   "call": "support",
+   "why": "On 28 December a subsidiary signed a binding outline agreement to supply battery material worth about $300-400 million over 2028-2030. The customer is unnamed and sales start only in 2028.",
+   "sources": [
+    {
+     "title": "Multibagg: Sudeep Pharma agreement",
+     "url": "https://multibagg.ai/market-pulse/articles/sudeep-pharma-limited-phosphate-hoa-announcement"
+    },
+    {
+     "title": "DSIJ: Sudeep Pharma supply pact",
+     "url": "https://insights.dsij.in/dsijarticledetail/sudeep-pharma-arm-signs-usd-300-400-million-battery-materials-supply-pact-shares-gain-nearly-7-per-cent"
+    }
+   ]
+  },
+  {
+   "sym": "UNIMECH",
+   "call": "neutral",
+   "why": "Started work on a ₹320 crore chip-equipment parts plant in mid-December. This is future spending, not new sales. Nothing new found this week.",
+   "sources": [
+    {
+     "title": "Business Standard: Unimech facility",
+     "url": "https://www.business-standard.com/markets/news/unimech-aerospace-shares-jump-9-on-320-crore-semiconductor-facility-126121700278_1.html"
+    }
+   ]
+  },
+  {
+   "sym": "WELSPUNLIV",
+   "call": "neutral",
+   "why": "No company news found this week. A proposed 17% US tariff on Indian textiles, lower than the industry feared, is helpful but dates from mid-December.",
+   "sources": [
+    {
+     "title": "Goodreturns: textile stocks after the US trade deal",
+     "url": "https://www.goodreturns.in/news/textile-stocks-today-gokaldas-welspun-living-kpr-mill-vardhman-textiles-rise-after-india-us-trade-de-1553945.html"
+    }
+   ]
+  },
+  {
+   "sym": "AETHER",
+   "call": "neutral",
+   "why": "Agreed a joint venture with BASF on 4 December, with production expected in 2028. Nothing new found this week.",
+   "sources": [
+    {
+     "title": "Angel One: Aether and BASF",
+     "url": "https://www.angelone.in/news/stocks/aether-industries-share-price-in-focus-enters-jv-with-basf-for-gujarat-plant"
+    }
+   ]
+  },
+  {
+   "sym": "RPEL",
+   "call": "avoid",
+   "why": "Six promoters together sold 3.24% of the company on 23 December. No reason, price or buyer was given, and the share was near a record high earlier this month.",
+   "sources": [
+    {
+     "title": "Multibagg: promoters sell 3.24%",
+     "url": "https://www.multibagg.ai/market-pulse/articles/raghav-productivity-enhancers-limited-promoters-announcement"
+    },
+    {
+     "title": "Multibagg: Sanjay Kabra sale",
+     "url": "https://multibagg.ai/market-pulse/articles/raghav-productivity-enhancers-kabra-block-deal-announcement"
+    }
+   ]
+  },
+  {
+   "sym": "PGIL",
+   "call": "neutral",
+   "why": "No company news found this week beyond investor meetings. The proposed 17% US tariff on Indian garments helps exporters but dates from mid-December.",
+   "sources": [
+    {
+     "title": "Goodreturns: textile stocks after the US trade deal",
+     "url": "https://www.goodreturns.in/news/textile-stocks-today-gokaldas-welspun-living-kpr-mill-vardhman-textiles-rise-after-india-us-trade-de-1553945.html"
+    }
+   ]
+  },
+  {
+   "sym": "CNL",
+   "call": "neutral",
+   "why": "No important news found in the last week. September quarter profit rose about 37%, though margins are thin.",
+   "sources": [
+    {
+     "title": "Univest: Creative Newtech results and risks",
+     "url": "https://univest.in/blogs/creative-newtech-share-price-target-2026-2"
+    }
+   ]
+  }
+ ]
+}
