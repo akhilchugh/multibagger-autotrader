@@ -18,6 +18,17 @@
   "hedger_lookalike_correlation": 0.4,
   "hedger_trim_at": 2.0,
   "hedger_switch_below": 0.8,
+  "mandate": {
+    "start": "2026-12-30",
+    "until": "2027-01-01",
+    "max_per_sector": 2,
+    "bold_bets": 3,
+    "bold_size": 0.1,
+    "bold_from_top": 20,
+    "switch_below": 0.9,
+    "max_moves_a_day": 4,
+    "bold_min_traded_cr": 10
+  },
   "slippage": 0.003,
   "max_share_of_daily_volume": 0.05,
   "never_buy": [],

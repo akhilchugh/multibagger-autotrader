@@ -11,7 +11,7 @@ Do parts A to D first. They give you a working app with emails to yourself. Part
 3. Click **uploading an existing file**. Drag in everything inside the unzipped folder, including the `data` folder. Click **Commit changes**.
 4. Click **Add file > Create new file**. In the name box type exactly `.github/workflows/trade.yml`. Open `trade.yml` from the unzipped folder in Notepad or TextEdit, copy all of it, paste it in, and click **Commit changes**.
 
-Check: the repository's front page shows `engine.py`, `mailer.py`, `agents.py`, `news.py`, `config.json`, `index.html`, and the folders `data` and `.github`.
+Check: the repository's front page shows `engine.py`, `mailer.py`, `agents.py`, `news.py`, `sectors.py`, `tick.py`, `config.json`, `index.html`, and the folders `data` and `.github`.
 
 ## B. Two switches
 

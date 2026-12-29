@@ -18,6 +18,7 @@ import yfinance as yf
 
 import mailer
 import news
+import sectors
 from agents import Manager
 
 logging.getLogger("yfinance").setLevel(logging.CRITICAL)
@@ -226,6 +227,26 @@ def sell(S, sym, q, why, now):
     print("SELL", sym, round(px, 2), why, round(pnl))
 
 
+def add(S, sym, q, amount, why, now):
+    """Put more money into a stock already held."""
+    p = S["positions"][sym]
+    px = q["p"] * (1 + C["slippage"])
+    if q["p"] >= p["prev"] * 1.045 and q["p"] >= q["hi"] * 0.9995:
+        return False
+    qty = int(min(amount, S["cash"] * 0.998) / (px * 1.0013))
+    if qty * px < 20000:
+        return False
+    fee = charges(qty * px, "BUY")
+    S["cash"] -= qty * px + fee
+    S["fees"] += fee
+    p["buy"] = round((p["buy"] * p["qty"] + px * qty) / (p["qty"] + qty), 2)
+    p["qty"], p["cost"] = p["qty"] + qty, round(p["cost"] + qty * px + fee, 2)
+    S["trades"].append(dict(t=now.isoformat(timespec="minutes"), side="BUY", sym=sym, name=p["name"], qty=qty, part=True,
+                            price=round(px, 2), fee=round(fee, 2), why=why))
+    print("ADD ", sym, qty, round(px, 2), why)
+    return True
+
+
 def trim(S, sym, q, share, why, now):
     """Sell part of a holding and keep the rest."""
     p = S["positions"][sym]
@@ -382,6 +403,31 @@ def run(now=None, rebuild=False):
     boss = Manager(C)
     mood = S["mood"] = boss.mood(S, total, N)
     cooling = lambda sym: sym in S["sold"] and (today - datetime.fromisoformat(S["sold"][sym]).date()).days < C["cooldown_days"]
+    M = C.get("mandate") if C.get("mandate") and C["mandate"]["start"] <= str(today) <= C["mandate"]["until"] else None
+    S["mandate"] = M
+    stories = N["stocks"] if N else {}
+    sector = sectors.lookup(list(S["positions"]) + [p["sym"] for p in G["picks"]]) if M else {}
+    if M and G["healthy"] and not rebuild:
+        moves = sum(t["t"][:10] == str(today) and t["side"] == "SELL" and "Hedger rebalance" in t["why"] for t in S["trades"])
+        for sym, g, n in boss.hedger.crowded_sectors(S, sector, M["max_per_sector"]):
+            if moves >= M["max_moves_a_day"] or sym not in Q:
+                continue
+            name = S["positions"][sym]["name"]
+            sell(S, sym, Q[sym], f"Hedger rebalance: {n} {g} stocks held, limit {M['max_per_sector']}", now)
+            if sym not in S["positions"]:
+                moves += 1
+                record(S, now, dict(sym=sym, name=name, scout="Hold. It is still climbing.", hedger=f"Sell. We hold {n} {g} stocks and this is the weakest.",
+                                    manager="Sold. The Hedger leads the rebalance this week.", winner="Hedger"))
+        S["bold"] = boss.hedger.bold(S, sector, stories, M)
+        for sym in S["bold"]:
+            p = S["positions"].get(sym)
+            if p and sym in Q:
+                w = p["qty"] * p["last"] / total
+                if w < M["bold_size"] * 0.9 and add(S, sym, Q[sym], (M["bold_size"] - w) * total, f"Hedger bold bet: raised from {w:.1%} towards {M['bold_size']:.0%} of the portfolio", now):
+                    record(S, now, dict(sym=sym, name=p["name"], scout="Agreed. Put more into the strongest stocks.", hedger=f"Raise it from {w:.1%} to about {M['bold_size']:.0%}.",
+                                        manager="Approved as one of this week's bold bets.", winner="Agreed"))
+    else:
+        S["bold"] = [] if not M else S.get("bold", [])
     if first and G["healthy"] and not rebuild:
         for sym, (share, w) in boss.hedger.trims(S, total).items():
             if sym in Q:
@@ -389,7 +435,7 @@ def run(now=None, rebuild=False):
                 trim(S, sym, Q[sym], share, f"Hedger trim: it had grown to {w:.0%} of the portfolio", now)
                 record(S, now, dict(sym=sym, name=name, scout="Keep it all. It is still a winner.", hedger=f"Trim it. It is {w:.0%} of the portfolio.",
                                     manager="Trimmed. One stock should not carry the portfolio.", winner="Hedger"))
-        sw = boss.hedger.switch(S, [p for p in picks if p["sym"] in Q and not cooling(p["sym"])], today)
+        sw = boss.hedger.switch(S, [p for p in picks if p["sym"] in Q and not cooling(p["sym"])], today, M)
         if sw and sw[0] in Q:
             weak, rank, better = sw
             name = S["positions"][weak]["name"]
@@ -400,9 +446,12 @@ def run(now=None, rebuild=False):
                                     hedger=f"Sell this one. Its rank slipped to {rank:.0%}.", manager="Approved. Money moves from the weakest holding to a stronger one.", winner="Agreed"))
     refused = 0
     if G["healthy"]:
-        for p in picks:
+        bold = set(S["bold"])
+        for p in sorted(picks, key=lambda p: (p["sym"] not in bold, p["pos"])):
             if len(S["positions"]) >= C["positions"]:
                 break
+            if M and sum(sector.get(s) == sector.get(p["sym"]) for s in S["positions"]) >= M["max_per_sector"]:
+                continue
             q = Q.get(p["sym"])
             if not q or cooling(p["sym"]):
                 continue
@@ -411,7 +460,7 @@ def run(now=None, rebuild=False):
                 continue
             if S["cash"] < 25000:
                 break
-            size, d = boss.rule(p, S, total, mood, N["stocks"].get(p["sym"]) if N else None)
+            size, d = boss.rule(p, S, total, mood, stories.get(p["sym"]), M, p["sym"] in bold)
             n = len(S["trades"])
             if size:
                 buy(S, p, q, min(size * total, p["tv"] * 1e7 * C["max_share_of_daily_volume"]), now)

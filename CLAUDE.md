@@ -4,6 +4,7 @@ Paper trading of ₹1 crore of virtual money in NSE stocks. No broker is connect
 
 - `engine.py`: ranks NSE stocks on the first run of the day, then sells, buys and records. One run per slot (morning, midday, afternoon, close). Nothing trades after 3:30 pm IST.
 - `agents.py`: Scout (growth, big sizes), Hedger (sizing, lookalikes, cash, trims, weekly switch), Manager (settles conflicts by market mood). Plain rules, no AI service. Settings start with `scout_` and `hedger_`.
+- `sectors.py`: sector groups, remembered in `data/sectors.json`.
 - `news.py`: checks the Manager's morning news review in `data/news.json` and limits what it can do. `python news.py --todo` lists the stocks to review. A scheduled Claude task writes the file each trading morning; its push starts the morning run.
 - `mailer.py`: daily newsletter, new-stock alert, daily trade update.
 - `config.json`: rule levels, `never_buy`, `signup_url`, `dashboard_url`.
@@ -23,3 +24,5 @@ Check with `python -m py_compile engine.py mailer.py`. To check a deployment, op
 Selection rule since 28 Dec 2026: skip stocks up 100% or more in 3 or 6 months (`max_gain_3m`, `max_gain_6m`, new buys only), then rank by raw 6- and 12-month gain. In tests, lower caps gave fewer doublers and unstable returns. `python engine.py --rebuild` re-selects the whole portfolio after a rule change; it trades, so run it only when asked.
 
 Agents since 29 Dec 2026: chosen on 2018-22. Against the same rules without agents, the full backtest gave the same yearly return (about 25%) and a smaller worst fall (29% against 35%). In 2023-26 alone they returned slightly less.
+
+Mandate, 30 Dec 2026 to 1 Jan 2027 (`mandate` in `config.json`, asked for by the owner): the Hedger has the final word, at most 2 stocks per sector, up to 3 bold bets of about 10%, daily switches. It ends by itself. Tests: 2 per sector gave smaller worst falls in both periods; buying jumpier stocks (yearly swing over 60%) as bold bets cut returns in both, so bold means bigger, not jumpier.
