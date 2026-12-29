@@ -84,7 +84,7 @@ get('config.json').then(c=>{url=String(c.signup_url||'')}).catch(()=>{}).then(()
 $('f').addEventListener('submit',async e=>{e.preventDefault();const topics=['daily','alerts','trades'].filter(t=>$('t-'+t).checked).join(',');if(!topics)return say('Pick at least one email.');$('go').disabled=true;say('Sending…');
  try{const r=await(await fetch(url,{method:'POST',body:new URLSearchParams({action:'signup',email:$('mail').value,topics,website:$('website').value})})).json();if(r.ok){$('f').reset();say('Check your inbox and press the button in the email to confirm.')}else say(r.error||'That did not work. Please try again.')}catch{say('Could not reach the sign-up service. Please try again later.')}$('go').disabled=false});
 // Trading checks in minutes after midnight IST: planned time, and the end of the window in which a late run still counts
-const slots=[['morning',577,690],['midday',727,840],['afternoon',877,931]];let cfg={},st=null;
+const slots=[['morning',561,690],['midday',727,840],['afternoon',877,931]];let cfg={},st=null;
 function next(now=new Date()){const i=new Date(now.getTime()+198e5),iso=d=>d.toISOString().slice(0,10),mins=i.getUTCHours()*60+i.getUTCMinutes(),hol=new Set(cfg.holidays||[]);
  for(let k=0;k<15;k++){const d=new Date(i.getTime()+k*864e5),day=iso(d);if([0,6].includes(d.getUTCDay())||hol.has(day))continue;
   for(const[n,at,end]of slots){if(!k&&(mins>=end||st.runs.some(r=>r.date==day&&r.slot==n)))continue;

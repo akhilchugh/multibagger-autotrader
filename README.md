@@ -58,17 +58,17 @@ GitHub Pages cannot store sign-ups, and a public repository must never hold emai
 
 **Every sign-up waits for your approval.** To approve automatically, change `APPROVE_FIRST` to `false` in the script, then **Deploy > Manage deployments > edit > New version**. Read the next section first.
 
-## F. The reliable timer (about 10 minutes)
+## F. What starts each check
 
-GitHub's own schedule can start late or skip a run. This timer runs in your Google account instead. Every 5 minutes it checks whether a run is due, starts it, confirms it was recorded, tries up to 3 times, and emails you if it still fails.
+Scheduled tasks in Akhil's Claude account start every check, so nothing needs to be set up here:
 
-1. On GitHub open **your photo > Settings > Developer settings > Personal access tokens > Fine-grained tokens > Generate new token**. Name it `autotrader timer` and pick the longest expiry offered. Under **Repository access** choose **Only select repositories** and pick `multibagger-autotrader`. Under **Permissions**, add two repository permissions: **Actions: Read and write** and **Contents: Read-only**. Generate it and copy it.
-2. Open script.new while signed in to Google. Delete what is there, paste in all of `timer.gs`, and save.
-3. Click the gear (**Project Settings**). Under **Script properties** add one: name `GITHUB_TOKEN`, value the token. Save. Never put the token in the code or in this repository.
-4. Go back to the editor, choose `start` in the function menu, click **Run**, and allow the permissions.
-5. The **Execution log** must say `CONFIRMED`. A new Autotrader run appears on the Actions page within a minute.
+| Task | India time, Monday to Friday |
+|---|---|
+| Autotrader morning news review | 9:04 am. Reads the news, then starts the morning check at about 9:21 am |
+| Autotrader midday and closing checks | 12:07 pm and 4:07 pm |
+| Autotrader afternoon check | 2:37 pm |
 
-To switch it off, run `stop`. When the token expires you get an email: make a new one and replace the value in step 3.
+They push a small file, and GitHub runs the check within seconds. Pause or change them under scheduled tasks in Claude. If they stop, use **Actions > Autotrader > Run workflow**.
 
 ## Before you let the public in
 
@@ -89,7 +89,7 @@ SEBI requires registration as a research analyst for services that include buy, 
 
 ## Runs
 
-About 9:37 am, 12:07 pm and 2:37 pm India time for trades, and 4:07 pm for closing prices and emails. With the timer from part F they start within about 5 minutes of these times. Without it, GitHub can start late or skip one. Nothing trades after 3:30 pm or on holidays.
+About 9:21 am, 12:07 pm and 2:37 pm India time for trades, and 4:07 pm for closing prices and emails. Claude's scheduled tasks start them (part F). Nothing trades after 3:30 pm or on holidays.
 
 Change levels in `config.json`. Block a stock by adding it to `never_buy`, for example `["CUPID"]`.
 
