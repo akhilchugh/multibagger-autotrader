@@ -1,8 +1,8 @@
 {
  "started": "2026-12-28",
  "seed": 10000000,
- "cash": 39849.980105636874,
- "fees": 21965.128696135693,
+ "cash": 2478.707610108424,
+ "fees": 25698.287354628505,
  "positions": {
   "SBC": {
    "name": "SBC Exports Limited",
@@ -11,39 +11,25 @@
    "cost": 666533.19,
    "date": "2026-12-28",
    "peak": 79.33999633789062,
-   "last": 77.44999694824219,
-   "prev": 79.33999633789062,
+   "last": 78.25,
+   "prev": 77.05999755859375,
    "why": "Rank 100%, 6 months +91%, 9% below high",
-   "ca": "2026-12-29",
-   "at": "15:25",
+   "ca": "2026-12-30",
+   "at": "09:20",
    "blurb": "Kept when the rules changed on 28 Dec. Ranked 6 of the 391 stocks that passed every buy rule. Up 91% in 6 months and 179% in a year: fast growth, but not yet doubled in 6 months. It is 9% below its 52-week high and above its 200-day average. Industry: Apparel Manufacturing. Quarter to September 2026: sales ₹164 crore, up 94% on a year earlier; profit ₹11 crore, up 37% on a year earlier."
-  },
-  "GCSL": {
-   "name": "Gretex Corporate Services Limited",
-   "qty": 795,
-   "buy": 837.1,
-   "cost": 666286.93,
-   "date": "2026-12-28",
-   "peak": 878.7999877929688,
-   "last": 562.4500122070312,
-   "prev": 878.7999877929688,
-   "why": "Rank 100%, 6 months +108%, 5% below high",
-   "ca": "2026-12-29",
-   "at": "15:25",
-   "exit": "Stop loss: -32.8% from buy price"
   },
   "LAURUSLABS": {
    "name": "Laurus Labs Limited",
-   "qty": 232,
-   "buy": 2857.85,
-   "cost": 663807.22,
+   "qty": 347,
+   "buy": 2836.34,
+   "cost": 985377.92,
    "date": "2026-12-28",
    "peak": 2916.0,
-   "last": 2866.0,
-   "prev": 2916.0,
+   "last": 2784.60009765625,
+   "prev": 2840.0,
    "why": "Rank 99%, 6 months +97%, 1% below high",
-   "ca": "2026-12-29",
-   "at": "15:25",
+   "ca": "2026-12-30",
+   "at": "09:20",
    "blurb": "Kept when the rules changed on 28 Dec. Ranked 3 of the 391 stocks that passed every buy rule. Up 97% in 6 months and 192% in a year: fast growth, but not yet doubled in 6 months. It is 1% below its 52-week high and above its 200-day average. Industry: Drug Manufacturers—Specialty & Generic. Quarter to September 2026: sales ₹2,206 crore, up 33% on a year earlier."
   },
   "SANSERA": {
@@ -53,11 +39,11 @@
    "cost": 664771.94,
    "date": "2026-12-28",
    "peak": 5393.2001953125,
-   "last": 5266.2998046875,
-   "prev": 5393.2001953125,
+   "last": 5410.2998046875,
+   "prev": 5349.7998046875,
    "why": "Rank 99%, 6 months +73%, 2% below high",
-   "ca": "2026-12-29",
-   "at": "15:25",
+   "ca": "2026-12-30",
+   "at": "09:20",
    "blurb": "Kept when the rules changed on 28 Dec. Ranked 4 of the 391 stocks that passed every buy rule. Up 73% in 6 months and 217% in a year: fast growth, but not yet doubled in 6 months. It is 2% below its 52-week high and above its 200-day average. Industry: Auto Parts. Quarter to September 2026: sales ₹1,091 crore, up 32% on a year earlier; profit ₹108 crore, up 51% on a year earlier."
   },
   "MBAPL": {
@@ -67,11 +53,11 @@
    "cost": 666515.55,
    "date": "2026-12-28",
    "peak": 198.2899932861328,
-   "last": 198.2899932861328,
-   "prev": 192.27999877929688,
+   "last": 198.1699981689453,
+   "prev": 194.2100067138672,
    "why": "Rank 99%, 6 months +75%, 8% below high",
-   "ca": "2026-12-29",
-   "at": "15:25",
+   "ca": "2026-12-30",
+   "at": "09:20",
    "blurb": "Kept when the rules changed on 28 Dec. Ranked 7 of the 391 stocks that passed every buy rule. Up 75% in 6 months and 137% in a year: fast growth, but not yet doubled in 6 months. It is 8% below its 52-week high and above its 200-day average. Industry: Agricultural Inputs. Quarter to September 2026: sales ₹715 crore, up 59% on a year earlier."
   },
   "KRISHANA": {
@@ -81,54 +67,40 @@
    "cost": 666348.22,
    "date": "2026-12-28",
    "peak": 257.70001220703125,
-   "last": 257.70001220703125,
-   "prev": 247.22000122070312,
+   "last": 258.4200134277344,
+   "prev": 250.36000061035156,
    "why": "Rank 99%, 6 months +82%, 4% below high",
-   "ca": "2026-12-29",
-   "at": "15:25",
+   "ca": "2026-12-30",
+   "at": "09:20",
    "blurb": "Kept when the rules changed on 28 Dec. Ranked 8 of the 391 stocks that passed every buy rule. Up 82% in 6 months and 130% in a year: fast growth, but not yet doubled in 6 months. It is 4% below its 52-week high and above its 200-day average. Industry: Agricultural Inputs. Quarter to September 2026: sales ₹703 crore, up 16% on a year earlier."
-  },
-  "SAILIFE": {
-   "name": "Sai Life Sciences Limited",
-   "qty": 301,
-   "buy": 2211.72,
-   "cost": 666516.04,
-   "date": "2026-12-28",
-   "peak": 2250.60009765625,
-   "last": 2230.0,
-   "prev": 2250.60009765625,
-   "why": "Rank 98%, 6 months +85%, 0% below high",
-   "ca": "2026-12-29",
-   "at": "15:25",
-   "blurb": "Kept when the rules changed on 28 Dec. Ranked 14 of the 391 stocks that passed every buy rule. Up 85% in 6 months and 150% in a year: fast growth, but not yet doubled in 6 months. It is at its 52-week high and above its 200-day average. Industry: Diagnostics & Research. Quarter to September 2026: sales ₹659 crore, up 23% on a year earlier."
   },
   "DIACABS": {
    "name": "Diamond Power Infrastructure Limited",
-   "qty": 1682,
-   "buy": 395.68,
-   "cost": 666329.13,
+   "qty": 2406,
+   "buy": 397.9,
+   "cost": 958487.51,
    "date": "2026-12-28",
-   "peak": 398.3500061035156,
-   "last": 398.3500061035156,
-   "prev": 397.8999938964844,
+   "peak": 401.45001220703125,
+   "last": 401.8500061035156,
+   "prev": 401.45001220703125,
    "why": "Rank 98%, 6 months +97%, 8% below high",
-   "ca": "2026-12-29",
-   "at": "15:25",
+   "ca": "2026-12-30",
+   "at": "09:20",
    "blurb": "Kept when the rules changed on 28 Dec. Ranked 2 of the 391 stocks that passed every buy rule. Up 97% in 6 months and 184% in a year: fast growth, but not yet doubled in 6 months. It is 8% below its 52-week high and above its 200-day average. Industry: Specialty Industrial Machinery. Quarter to September 2026: sales ₹1,032 crore, up 135% on a year earlier; profit ₹108 crore, up 349% on a year earlier."
   },
   "SKYGOLD": {
    "blurb": "Ranked 5 of the 391 stocks that passed every buy rule. Up 80% in 6 months and 177% in a year: fast growth, but not yet doubled in 6 months. It is 17% below its 52-week high and above its 200-day average. Industry: Luxury Goods. Quarter to September 2026: sales ₹2,391 crore, up 61% on a year earlier; profit ₹128 crore, up 91% on a year earlier.",
    "name": "SKY GOLD AND DIAMONDS LIMITED",
-   "qty": 726,
-   "buy": 904.0,
-   "cost": 657085.35,
+   "qty": 1057,
+   "buy": 908.19,
+   "cost": 961102.96,
    "date": "2026-12-28",
    "peak": 910.0,
-   "last": 910.0,
-   "prev": 897.8499755859375,
+   "last": 914.6500244140625,
+   "prev": 901.1500244140625,
    "why": "No. 5 on the buy list, +80% in 6 months, 17% below high",
-   "at": "15:25",
-   "ca": "2026-12-29"
+   "at": "09:20",
+   "ca": "2026-12-30"
   },
   "FILATEX": {
    "blurb": "Ranked 9 of the 391 stocks that passed every buy rule. Up 93% in 6 months and 97% in a year: fast growth, but not yet doubled in 6 months. It is 16% below its 52-week high and above its 200-day average. Industry: Textile Manufacturing. Quarter to September 2026: sales ₹1,304 crore, up 21% on a year earlier; profit ₹52 crore, up 10% on a year earlier.",
@@ -138,11 +110,11 @@
    "cost": 657396.84,
    "date": "2026-12-28",
    "peak": 109.19999694824219,
-   "last": 107.0999984741211,
-   "prev": 102.95999908447266,
+   "last": 107.68000030517578,
+   "prev": 108.08000183105469,
    "why": "No. 9 on the buy list, +93% in 6 months, 16% below high",
-   "at": "15:25",
-   "ca": "2026-12-29"
+   "at": "09:20",
+   "ca": "2026-12-30"
   },
   "WELCORP": {
    "blurb": "Ranked 10 of the 391 stocks that passed every buy rule. Up 62% in 6 months and 185% in a year: fast growth, but not yet doubled in 6 months. It is 21% below its 52-week high and above its 200-day average. Industry: Steel. Quarter to September 2026: sales ₹4,644 crore, up 6% on a year earlier.",
@@ -152,11 +124,11 @@
    "cost": 655631.49,
    "date": "2026-12-28",
    "peak": 2351.0,
-   "last": 2351.0,
-   "prev": 2286.800048828125,
+   "last": 2385.89990234375,
+   "prev": 2294.199951171875,
    "why": "No. 10 on the buy list, +62% in 6 months, 21% below high",
-   "at": "15:25",
-   "ca": "2026-12-29"
+   "at": "09:20",
+   "ca": "2026-12-30"
   },
   "SHILPAMED": {
    "blurb": "Ranked 11 of the 391 stocks that passed every buy rule. Up 62% in 6 months and 194% in a year: fast growth, but not yet doubled in 6 months. It is 13% below its 52-week high and above its 200-day average. Industry: Drug Manufacturers—Specialty & Generic. Quarter to September 2026: sales ₹529 crore, up 43% on a year earlier; profit ₹79 crore, up 80% on a year earlier.",
@@ -166,11 +138,11 @@
    "cost": 656453.93,
    "date": "2026-12-28",
    "peak": 995.0,
-   "last": 981.0499877929688,
-   "prev": 955.25,
+   "last": 998.0,
+   "prev": 988.9000244140625,
    "why": "No. 11 on the buy list, +62% in 6 months, 13% below high",
-   "at": "15:25",
-   "ca": "2026-12-29"
+   "at": "09:20",
+   "ca": "2026-12-30"
   },
   "AVADHSUGAR": {
    "blurb": "Ranked 12 of the 391 stocks that passed every buy rule. Up 83% in 6 months and 112% in a year: fast growth, but not yet doubled in 6 months. It is 20% below its 52-week high and above its 200-day average. Industry: Confectioners. Quarter to September 2026: sales ₹652 crore, down 2% on a year earlier; profit ₹10 crore, after a loss a year earlier.",
@@ -180,11 +152,11 @@
    "cost": 657108.94,
    "date": "2026-12-28",
    "peak": 815.9500122070312,
-   "last": 797.5,
-   "prev": 815.9500122070312,
+   "last": 808.5999755859375,
+   "prev": 796.25,
    "why": "No. 12 on the buy list, +83% in 6 months, 20% below high",
-   "at": "15:25",
-   "ca": "2026-12-29"
+   "at": "09:20",
+   "ca": "2026-12-30"
   },
   "ROSSTECH": {
    "blurb": "Ranked 13 of the 391 stocks that passed every buy rule. Up 78% in 6 months and 155% in a year: fast growth, but not yet doubled in 6 months. It is 7% below its 52-week high and above its 200-day average. Industry: Aerospace & Defense. Quarter to September 2026: sales ₹186 crore, up 48% on a year earlier; profit ₹10 crore, up 70% on a year earlier.",
@@ -194,24 +166,35 @@
    "cost": 655904.41,
    "date": "2026-12-28",
    "peak": 1672.4000244140625,
-   "last": 1567.9000244140625,
-   "prev": 1672.4000244140625,
+   "last": 1567.0999755859375,
+   "prev": 1599.199951171875,
    "why": "No. 13 on the buy list, +78% in 6 months, 7% below high",
-   "at": "15:25",
-   "ca": "2026-12-29"
+   "at": "09:20",
+   "ca": "2026-12-30"
   },
-  "ICIL": {
-   "blurb": "Ranked 15 of the 391 stocks that passed every buy rule. Up 74% in 6 months and 146% in a year: fast growth, but not yet doubled in 6 months. It is 6% below its 52-week high and above its 200-day average. Industry: Textile Manufacturing. Quarter to September 2026: sales ₹1,673 crore, up 57% on a year earlier; profit ₹132 crore, up 238% on a year earlier.",
-   "name": "Indo Count Industries Limited",
-   "qty": 808,
-   "buy": 691.07,
-   "cost": 559044.5,
-   "date": "2026-12-29",
-   "peak": 689.0,
-   "last": 679.75,
-   "prev": 681.85,
-   "why": "No. 15 on the buy list, +74% in 6 months, 6% below high",
-   "at": "15:25"
+  "MACPOWER": {
+   "blurb": "Ranked 12 of the 386 stocks that passed every buy rule. Up 99% in 6 months and 142% in a year: fast growth, but not yet doubled in 6 months. It is 16% below its 52-week high and above its 200-day average. Industry: Specialty Industrial Machinery. Quarter to September 2026: sales ₹120 crore, up 40% on a year earlier; profit ₹13 crore, up 44% on a year earlier.",
+   "name": "Macpower CNC Machines Limited",
+   "qty": 204,
+   "buy": 2417.43,
+   "cost": 493740.83,
+   "date": "2026-12-30",
+   "peak": 2410.199951171875,
+   "last": 2410.199951171875,
+   "prev": 2329.0,
+   "why": "No. 12 on the buy list, +99% in 6 months, 16% below high"
+  },
+  "UNIMECH": {
+   "blurb": "Ranked 21 of the 386 stocks that passed every buy rule. Up 71% in 6 months and 113% in a year: fast growth, but not yet doubled in 6 months. It is 8% below its 52-week high and above its 200-day average. Industry: Aerospace & Defense. Quarter to September 2026: sales ₹123 crore, up 98% on a year earlier; profit ₹32 crore, up 103% on a year earlier.",
+   "name": "Unimech Aerospace and Manufacturing Limited",
+   "qty": 136,
+   "buy": 1942.01,
+   "cost": 264426.46,
+   "date": "2026-12-30",
+   "peak": 1936.199951171875,
+   "last": 1936.199951171875,
+   "prev": 1958.2,
+   "why": "No. 21 on the buy list, +71% in 6 months, 8% below high"
   }
  },
  "trades": [
@@ -532,6 +515,100 @@
    "fee": 662.37,
    "why": "No. 15 on the buy list, +74% in 6 months, 6% below high",
    "blurb": "Ranked 15 of the 391 stocks that passed every buy rule. Up 74% in 6 months and 146% in a year: fast growth, but not yet doubled in 6 months. It is 6% below its 52-week high and above its 200-day average. Industry: Textile Manufacturing. Quarter to September 2026: sales ₹1,673 crore, up 57% on a year earlier; profit ₹132 crore, up 238% on a year earlier."
+  },
+  {
+   "t": "2026-12-30T09:21+05:30",
+   "side": "SELL",
+   "sym": "GCSL",
+   "name": "Gretex Corporate Services Limited",
+   "qty": 795,
+   "price": 511.56,
+   "fee": 437.35,
+   "why": "Stop loss: -38.7% from buy price",
+   "pnl": -260033.55,
+   "pct": -39.03,
+   "days": 2
+  },
+  {
+   "t": "2026-12-30T09:21+05:30",
+   "side": "SELL",
+   "sym": "ICIL",
+   "name": "Indo Count Industries Limited",
+   "qty": 808,
+   "price": 679.11,
+   "fee": 584.53,
+   "why": "Hedger rebalance: 3 Textiles stocks held, limit 2",
+   "pnl": -10910.91,
+   "pct": -1.95,
+   "days": 1
+  },
+  {
+   "t": "2026-12-30T09:21+05:30",
+   "side": "SELL",
+   "sym": "SAILIFE",
+   "name": "Sai Life Sciences Limited",
+   "qty": 301,
+   "price": 2275.35,
+   "fee": 725.62,
+   "why": "Hedger rebalance: 3 Pharma & health stocks held, limit 2",
+   "pnl": 17639.7,
+   "pct": 2.65,
+   "days": 2
+  },
+  {
+   "t": "2026-12-30T09:21+05:30",
+   "side": "BUY",
+   "sym": "DIACABS",
+   "name": "Diamond Power Infrastructure Limited",
+   "qty": 724,
+   "part": true,
+   "price": 403.06,
+   "fee": 346.16,
+   "why": "Hedger bold bet: raised from 7.0% towards 10% of the portfolio"
+  },
+  {
+   "t": "2026-12-30T09:21+05:30",
+   "side": "BUY",
+   "sym": "LAURUSLABS",
+   "name": "Laurus Labs Limited",
+   "qty": 115,
+   "part": true,
+   "price": 2792.95,
+   "fee": 381.0,
+   "why": "Hedger bold bet: raised from 6.7% towards 10% of the portfolio"
+  },
+  {
+   "t": "2026-12-30T09:21+05:30",
+   "side": "BUY",
+   "sym": "SKYGOLD",
+   "name": "SKY GOLD AND DIAMONDS LIMITED",
+   "qty": 331,
+   "part": true,
+   "price": 917.39,
+   "fee": 360.21,
+   "why": "Hedger bold bet: raised from 6.9% towards 10% of the portfolio"
+  },
+  {
+   "t": "2026-12-30T09:21+05:30",
+   "side": "BUY",
+   "sym": "MACPOWER",
+   "name": "Macpower CNC Machines Limited",
+   "qty": 204,
+   "price": 2417.43,
+   "fee": 584.99,
+   "why": "No. 12 on the buy list, +99% in 6 months, 16% below high",
+   "blurb": "Ranked 12 of the 386 stocks that passed every buy rule. Up 99% in 6 months and 142% in a year: fast growth, but not yet doubled in 6 months. It is 16% below its 52-week high and above its 200-day average. Industry: Specialty Industrial Machinery. Quarter to September 2026: sales ₹120 crore, up 40% on a year earlier; profit ₹13 crore, up 44% on a year earlier."
+  },
+  {
+   "t": "2026-12-30T09:21+05:30",
+   "side": "BUY",
+   "sym": "UNIMECH",
+   "name": "Unimech Aerospace and Manufacturing Limited",
+   "qty": 136,
+   "price": 1942.01,
+   "fee": 313.3,
+   "why": "No. 21 on the buy list, +71% in 6 months, 8% below high",
+   "blurb": "Ranked 21 of the 386 stocks that passed every buy rule. Up 71% in 6 months and 113% in a year: fast growth, but not yet doubled in 6 months. It is 8% below its 52-week high and above its 200-day average. Industry: Aerospace & Defense. Quarter to September 2026: sales ₹123 crore, up 98% on a year earlier; profit ₹32 crore, up 103% on a year earlier."
   }
  ],
  "log": [
@@ -600,6 +677,30 @@
    "kind": "WAIT",
    "text": "Gretex Corporate Services Limited: wants to sell but is near its lower circuit, will retry",
    "sym": "GCSL"
+  },
+  {
+   "t": "2026-12-30T09:21+05:30",
+   "kind": "SCAN",
+   "text": "2473 NSE stocks checked, 1212 tradeable, 386 pass every buy rule",
+   "sym": null
+  },
+  {
+   "t": "2026-12-30T09:21+05:30",
+   "kind": "ALERT",
+   "text": "New candidate: Macpower CNC Machines Limited",
+   "sym": "MACPOWER"
+  },
+  {
+   "t": "2026-12-30T09:21+05:30",
+   "kind": "ALERT",
+   "text": "New candidate: Gretex Corporate Services Limited",
+   "sym": "GCSL"
+  },
+  {
+   "t": "2026-12-30T09:21+05:30",
+   "kind": "NEWS",
+   "text": "Indian shares look set to open a little higher after Tuesday's 0.5% fall. Foreign investors bought ₹4,731 crore on Tuesday and Brent crude has eased to about $86. In our list, Gretex and Shreeji Shipping fell sharply again with no explanation, while Sudeep Pharma has a large new supply agreement.",
+   "sym": null
   }
  ],
  "sold": {
@@ -609,7 +710,10 @@
   "DIVISLAB": "2026-12-28",
   "ANANDRATHI": "2026-12-28",
   "SONACOMS": "2026-12-28",
-  "SHREEJISPG": "2026-12-29"
+  "SHREEJISPG": "2026-12-29",
+  "GCSL": "2026-12-30",
+  "ICIL": "2026-12-30",
+  "SAILIFE": "2026-12-30"
  },
  "equity": [
   {
@@ -646,68 +750,73 @@
    "t": "2026-12-29T16:08+05:30",
    "v": 9659131.33,
    "idx": 23609.65
+  },
+  {
+   "t": "2026-12-30T09:21+05:30",
+   "v": 9672977.1,
+   "idx": 23786.7
   }
  ],
  "signals": {
-  "date": "2026-12-29",
-  "gap": 0.0375,
+  "date": "2026-12-30",
+  "gap": 0.0337,
   "healthy": true,
-  "breadth": 0.4241,
-  "listed": 2470,
-  "priced": 2470,
-  "eligible": 1219,
-  "buyable": 391,
-  "asof": "2026-12-24",
+  "breadth": 0.4216,
+  "listed": 2473,
+  "priced": 2473,
+  "eligible": 1212,
+  "buyable": 386,
+  "asof": "2026-12-28",
   "picks": [
-   {
-    "sym": "SHREEJISPG",
-    "name": "Shreeji Shipping Global Limited",
-    "pos": 1,
-    "moves_with": [
-     "GCSL"
-    ],
-    "score": 0.9951,
-    "price": 938.3,
-    "m3": 0.3044,
-    "m6": 0.917,
-    "m12": 1.7518,
-    "y1": 1.8431,
-    "below": -0.0337,
-    "vol": 0.3408,
-    "tv": 75.7435
-   },
    {
     "sym": "DIACABS",
     "name": "Diamond Power Infrastructure Limited",
-    "pos": 2,
+    "pos": 1,
     "moves_with": [],
     "score": 0.9942,
-    "price": 397.9,
-    "m3": 0.0729,
-    "m6": 0.9679,
-    "m12": 1.4873,
-    "y1": 1.8448,
-    "below": -0.0778,
-    "vol": 0.5071,
+    "price": 401.45,
+    "m3": 0.0625,
+    "m6": 0.9638,
+    "m12": 1.5082,
+    "y1": 1.8638,
+    "below": -0.0695,
+    "vol": 0.4995,
     "tv": 46.1633
    },
    {
     "sym": "LAURUSLABS",
     "name": "Laurus Labs Limited",
-    "pos": 3,
+    "pos": 2,
     "moves_with": [
      "SAILIFE",
      "DIVISLAB"
     ],
     "score": 0.9934,
-    "price": 2916.0,
-    "m3": 0.4539,
-    "m6": 0.9698,
-    "m12": 1.4603,
-    "y1": 1.9164,
-    "below": -0.0052,
-    "vol": 0.3664,
-    "tv": 453.9729
+    "price": 2840.0,
+    "m3": 0.3969,
+    "m6": 0.9538,
+    "m12": 1.4837,
+    "y1": 1.8159,
+    "below": -0.0311,
+    "vol": 0.3692,
+    "tv": 468.8367
+   },
+   {
+    "sym": "SHREEJISPG",
+    "name": "Shreeji Shipping Global Limited",
+    "pos": 3,
+    "moves_with": [
+     "GCSL"
+    ],
+    "score": 0.9926,
+    "price": 844.5,
+    "m3": 0.1668,
+    "m6": 0.7298,
+    "m12": 1.7268,
+    "y1": 1.5287,
+    "below": -0.1303,
+    "vol": 0.3732,
+    "tv": 76.7992
    },
    {
     "sym": "SANSERA",
@@ -716,907 +825,899 @@
     "moves_with": [
      "SONACOMS"
     ],
-    "score": 0.9901,
-    "price": 5393.2002,
-    "m3": 0.1759,
-    "m6": 0.73,
-    "m12": 1.7632,
-    "y1": 2.1651,
-    "below": -0.0194,
-    "vol": 0.4072,
-    "tv": 92.6847
+    "score": 0.9909,
+    "price": 5349.7998,
+    "m3": 0.1576,
+    "m6": 0.7016,
+    "m12": 1.8072,
+    "y1": 2.205,
+    "below": -0.0273,
+    "vol": 0.4076,
+    "tv": 90.2011
    },
    {
     "sym": "SKYGOLD",
     "name": "SKY GOLD AND DIAMONDS LIMITED",
     "pos": 5,
     "moves_with": [],
-    "score": 0.9893,
-    "price": 897.85,
-    "m3": 0.1187,
-    "m6": 0.7993,
-    "m12": 1.4743,
-    "y1": 1.769,
-    "below": -0.1717,
-    "vol": 0.5158,
+    "score": 0.9901,
+    "price": 901.15,
+    "m3": 0.1348,
+    "m6": 0.7901,
+    "m12": 1.527,
+    "y1": 1.8152,
+    "below": -0.1686,
+    "vol": 0.515,
     "tv": 111.9872
-   },
-   {
-    "sym": "SBC",
-    "name": "SBC Exports Limited",
-    "pos": 6,
-    "moves_with": [],
-    "score": 0.9885,
-    "price": 79.34,
-    "m3": 0.6116,
-    "m6": 0.9081,
-    "m12": 1.3971,
-    "y1": 1.7858,
-    "below": -0.0877,
-    "vol": 0.3246,
-    "tv": 91.6889
-   },
-   {
-    "sym": "MBAPL",
-    "name": "Madhya Bharat Agro Products Limited",
-    "pos": 7,
-    "moves_with": [
-     "KRISHANA"
-    ],
-    "score": 0.9877,
-    "price": 192.28,
-    "m3": 0.1606,
-    "m6": 0.7466,
-    "m12": 1.4016,
-    "y1": 1.3663,
-    "below": -0.08,
-    "vol": 0.4082,
-    "tv": 13.8916
-   },
-   {
-    "sym": "KRISHANA",
-    "name": "Krishana Phoschem Limited",
-    "pos": 8,
-    "moves_with": [
-     "MBAPL"
-    ],
-    "score": 0.9868,
-    "price": 247.22,
-    "m3": 0.3042,
-    "m6": 0.8187,
-    "m12": 1.2799,
-    "y1": 1.2969,
-    "below": -0.0366,
-    "vol": 0.4201,
-    "tv": 19.6627
-   },
-   {
-    "sym": "FILATEX",
-    "name": "Filatex India Limited",
-    "pos": 9,
-    "moves_with": [],
-    "score": 0.986,
-    "price": 102.96,
-    "m3": 0.0187,
-    "m6": 0.9344,
-    "m12": 1.1359,
-    "y1": 0.9657,
-    "below": -0.1631,
-    "vol": 0.591,
-    "tv": 21.71
-   },
-   {
-    "sym": "WELCORP",
-    "name": "Welspun Corp Limited",
-    "pos": 10,
-    "moves_with": [],
-    "score": 0.9844,
-    "price": 2286.8,
-    "m3": -0.1628,
-    "m6": 0.6199,
-    "m12": 1.6418,
-    "y1": 1.853,
-    "below": -0.2114,
-    "vol": 0.5502,
-    "tv": 224.8996
    },
    {
     "sym": "SHILPAMED",
     "name": "Shilpa Medicare Limited",
-    "pos": 11,
+    "pos": 6,
     "moves_with": [],
-    "score": 0.9836,
-    "price": 955.25,
-    "m3": -0.0754,
-    "m6": 0.6169,
-    "m12": 1.625,
-    "y1": 1.9402,
-    "below": -0.1276,
-    "vol": 0.4704,
+    "score": 0.9893,
+    "price": 988.9,
+    "m3": -0.047,
+    "m6": 0.7071,
+    "m12": 1.5772,
+    "y1": 2.0498,
+    "below": -0.0969,
+    "vol": 0.4724,
     "tv": 65.7836
+   },
+   {
+    "sym": "SBC",
+    "name": "SBC Exports Limited",
+    "pos": 7,
+    "moves_with": [],
+    "score": 0.9884,
+    "price": 77.06,
+    "m3": 0.5797,
+    "m6": 0.8515,
+    "m12": 1.4229,
+    "y1": 1.7317,
+    "below": -0.1139,
+    "vol": 0.3283,
+    "tv": 91.6889
+   },
+   {
+    "sym": "WELCORP",
+    "name": "Welspun Corp Limited",
+    "pos": 8,
+    "moves_with": [],
+    "score": 0.9876,
+    "price": 2294.2,
+    "m3": -0.1797,
+    "m6": 0.6371,
+    "m12": 1.8377,
+    "y1": 1.9157,
+    "below": -0.2089,
+    "vol": 0.5465,
+    "tv": 221.3433
    },
    {
     "sym": "AVADHSUGAR",
     "name": "Avadh Sugar & Energy Limited",
-    "pos": 12,
+    "pos": 9,
     "moves_with": [
      "DBOL"
     ],
-    "score": 0.9827,
-    "price": 815.95,
-    "m3": 0.1135,
-    "m6": 0.8288,
-    "m12": 1.1378,
-    "y1": 1.1238,
-    "below": -0.2025,
-    "vol": 0.5814,
-    "tv": 8.2541
+    "score": 0.986,
+    "price": 796.25,
+    "m3": 0.0896,
+    "m6": 0.8035,
+    "m12": 1.2525,
+    "y1": 1.0617,
+    "below": -0.2218,
+    "vol": 0.5792,
+    "tv": 8.0277
+   },
+   {
+    "sym": "MBAPL",
+    "name": "Madhya Bharat Agro Products Limited",
+    "pos": 10,
+    "moves_with": [
+     "KRISHANA"
+    ],
+    "score": 0.9851,
+    "price": 194.21,
+    "m3": 0.1594,
+    "m6": 0.6962,
+    "m12": 1.3952,
+    "y1": 1.4231,
+    "below": -0.0708,
+    "vol": 0.4057,
+    "tv": 14.02
    },
    {
     "sym": "ROSSTECH",
     "name": "Rossell Techsys Limited",
-    "pos": 13,
+    "pos": 11,
     "moves_with": [
      "UNIMECH"
     ],
-    "score": 0.9803,
-    "price": 1672.4,
-    "m3": 0.1193,
-    "m6": 0.778,
-    "m12": 1.1473,
-    "y1": 1.5507,
-    "below": -0.0683,
-    "vol": 0.4855,
+    "score": 0.9843,
+    "price": 1599.2,
+    "m3": 0.103,
+    "m6": 0.7196,
+    "m12": 1.2954,
+    "y1": 1.524,
+    "below": -0.1091,
+    "vol": 0.4894,
     "tv": 17.9215
+   },
+   {
+    "sym": "MACPOWER",
+    "name": "Macpower CNC Machines Limited",
+    "pos": 12,
+    "moves_with": [],
+    "score": 0.9835,
+    "price": 2329.0,
+    "m3": 0.1309,
+    "m6": 0.9934,
+    "m12": 1.101,
+    "y1": 1.4178,
+    "below": -0.1581,
+    "vol": 0.5874,
+    "tv": 10.2937
+   },
+   {
+    "sym": "KRISHANA",
+    "name": "Krishana Phoschem Limited",
+    "pos": 13,
+    "moves_with": [
+     "MBAPL"
+    ],
+    "score": 0.9827,
+    "price": 250.36,
+    "m3": 0.3306,
+    "m6": 0.7056,
+    "m12": 1.3021,
+    "y1": 1.3715,
+    "below": -0.0244,
+    "vol": 0.4113,
+    "tv": 20.111
+   },
+   {
+    "sym": "GCSL",
+    "name": "Gretex Corporate Services Limited",
+    "pos": 14,
+    "moves_with": [
+     "SHREEJISPG"
+    ],
+    "score": 0.9818,
+    "price": 703.05,
+    "m3": 0.0939,
+    "m6": 0.6754,
+    "m12": 1.3705,
+    "y1": 0.9594,
+    "below": -0.2374,
+    "vol": 0.463,
+    "tv": 25.6537
    },
    {
     "sym": "SAILIFE",
     "name": "Sai Life Sciences Limited",
-    "pos": 14,
+    "pos": 15,
     "moves_with": [
      "LAURUSLABS"
     ],
-    "score": 0.9794,
-    "price": 2250.6001,
-    "m3": 0.4062,
-    "m6": 0.8484,
-    "m12": 1.0008,
-    "y1": 1.5026,
-    "below": -0.0033,
-    "vol": 0.3749,
-    "tv": 95.3895
-   },
-   {
-    "sym": "ICIL",
-    "name": "Indo Count Industries Limited",
-    "pos": 15,
-    "moves_with": [
-     "PGIL",
-     "NITINSPIN"
-    ],
-    "score": 0.9778,
-    "price": 681.85,
-    "m3": 0.5189,
-    "m6": 0.7401,
-    "m12": 1.0956,
-    "y1": 1.4607,
-    "below": -0.0647,
-    "vol": 0.5204,
-    "tv": 23.5908
-   },
-   {
-    "sym": "RUBICON",
-    "name": "Rubicon Research Limited",
-    "pos": 16,
-    "moves_with": [],
-    "score": 0.9762,
-    "price": 2098.7,
-    "m3": 0.2558,
-    "m6": 0.5132,
-    "m12": 1.6693,
-    "y1": 2.273,
-    "below": -0.0604,
-    "vol": 0.432,
-    "tv": 29.5129
-   },
-   {
-    "sym": "DIVISLAB",
-    "name": "Divi's Laboratories Limited",
-    "pos": 17,
-    "moves_with": [
-     "LAURUSLABS",
-     "GLAND"
-    ],
-    "score": 0.9753,
-    "price": 12929.0,
-    "m3": 0.3825,
-    "m6": 0.9242,
-    "m12": 0.857,
-    "y1": 1.0491,
-    "below": -0.0085,
-    "vol": 0.3216,
-    "tv": 622.1613
+    "score": 0.9802,
+    "price": 2218.0,
+    "m3": 0.378,
+    "m6": 0.8407,
+    "m12": 1.0594,
+    "y1": 1.52,
+    "below": -0.0177,
+    "vol": 0.3757,
+    "tv": 99.9514
    },
    {
     "sym": "SUDEEPPHRM",
     "name": "Sudeep Pharma Limited",
+    "pos": 16,
+    "moves_with": [],
+    "score": 0.9785,
+    "price": 1601.0,
+    "m3": 0.3346,
+    "m6": 0.8848,
+    "m12": 0.9804,
+    "y1": 1.4341,
+    "below": -0.0298,
+    "vol": 0.5246,
+    "tv": 24.3794
+   },
+   {
+    "sym": "RUBICON",
+    "name": "Rubicon Research Limited",
+    "pos": 17,
+    "moves_with": [],
+    "score": 0.9761,
+    "price": 2042.5,
+    "m3": 0.2195,
+    "m6": 0.4685,
+    "m12": 1.9405,
+    "y1": 2.2434,
+    "below": -0.0856,
+    "vol": 0.4275,
+    "tv": 28.5266
+   },
+   {
+    "sym": "DIVISLAB",
+    "name": "Divi's Laboratories Limited",
     "pos": 18,
-    "moves_with": [],
-    "score": 0.9737,
-    "price": 1490.6,
-    "m3": 0.2452,
-    "m6": 0.7823,
-    "m12": 0.8824,
-    "y1": 1.2466,
-    "below": -0.0967,
-    "vol": 0.5151,
-    "tv": 24.0095
-   },
-   {
-    "sym": "UNIMECH",
-    "name": "Unimech Aerospace and Manufacturing Limited",
-    "pos": 19,
     "moves_with": [
-     "ROSSTECH",
-     "MARINE"
+     "LAURUSLABS",
+     "GLAND"
     ],
-    "score": 0.9729,
-    "price": 2001.7,
-    "m3": 0.1554,
-    "m6": 0.7588,
-    "m12": 0.8975,
-    "y1": 1.2043,
-    "below": -0.0585,
-    "vol": 0.5064,
-    "tv": 30.8753
-   },
-   {
-    "sym": "WELSPUNLIV",
-    "name": "Welspun Living Limited",
-    "pos": 20,
-    "moves_with": [],
-    "score": 0.972,
-    "price": 266.9,
-    "m3": 0.2049,
-    "m6": 0.6518,
-    "m12": 1.0404,
-    "y1": 0.969,
-    "below": -0.1187,
-    "vol": 0.4381,
-    "tv": 76.306
-   },
-   {
-    "sym": "AETHER",
-    "name": "Aether Industries Limited",
-    "pos": 21,
-    "moves_with": [],
-    "score": 0.9712,
-    "price": 2084.8,
-    "m3": 0.2685,
-    "m6": 0.6756,
-    "m12": 0.9397,
-    "y1": 1.4121,
-    "below": -0.013,
-    "vol": 0.4054,
-    "tv": 49.316
+    "score": 0.9752,
+    "price": 12954.0,
+    "m3": 0.346,
+    "m6": 0.926,
+    "m12": 0.8559,
+    "y1": 1.067,
+    "below": -0.0066,
+    "vol": 0.3216,
+    "tv": 622.1613
    },
    {
     "sym": "RPEL",
     "name": "Raghav Productivity Enhancers Limited",
+    "pos": 19,
+    "moves_with": [],
+    "score": 0.9744,
+    "price": 1986.5,
+    "m3": 0.1605,
+    "m6": 0.6731,
+    "m12": 1.0244,
+    "y1": 1.1124,
+    "below": -0.0874,
+    "vol": 0.571,
+    "tv": 15.7643
+   },
+   {
+    "sym": "ICIL",
+    "name": "Indo Count Industries Limited",
+    "pos": 20,
+    "moves_with": [
+     "PGIL"
+    ],
+    "score": 0.9736,
+    "price": 683.45,
+    "m3": 0.4342,
+    "m6": 0.5814,
+    "m12": 1.1514,
+    "y1": 1.492,
+    "below": -0.0625,
+    "vol": 0.5176,
+    "tv": 23.5908
+   },
+   {
+    "sym": "UNIMECH",
+    "name": "Unimech Aerospace and Manufacturing Limited",
+    "pos": 21,
+    "moves_with": [
+     "ROSSTECH",
+     "MARINE"
+    ],
+    "score": 0.9727,
+    "price": 1958.2,
+    "m3": 0.1411,
+    "m6": 0.7069,
+    "m12": 0.9154,
+    "y1": 1.1318,
+    "below": -0.0789,
+    "vol": 0.5069,
+    "tv": 30.8753
+   },
+   {
+    "sym": "GREAVESCOT",
+    "name": "Greaves Cotton Limited",
     "pos": 22,
     "moves_with": [],
-    "score": 0.9704,
-    "price": 1995.4,
-    "m3": 0.1453,
-    "m6": 0.6556,
-    "m12": 0.9838,
-    "y1": 1.0766,
-    "below": -0.0833,
-    "vol": 0.5725,
-    "tv": 15.4696
+    "score": 0.9711,
+    "price": 365.75,
+    "m3": 0.7754,
+    "m6": 0.7233,
+    "m12": 0.8479,
+    "y1": 1.0745,
+    "below": -0.0849,
+    "vol": 0.5575,
+    "tv": 66.8521
    },
    {
-    "sym": "PGIL",
-    "name": "Pearl Global Industries Limited",
+    "sym": "WELSPUNLIV",
+    "name": "Welspun Living Limited",
     "pos": 23,
-    "moves_with": [
-     "ICIL"
-    ],
-    "score": 0.9696,
-    "price": 1729.7,
-    "m3": 0.4529,
-    "m6": 0.8392,
-    "m12": 0.7805,
-    "y1": 1.135,
-    "below": -0.0252,
-    "vol": 0.4278,
-    "tv": 20.6403
+    "moves_with": [],
+    "score": 0.9703,
+    "price": 265.0,
+    "m3": 0.1843,
+    "m6": 0.5612,
+    "m12": 1.0972,
+    "y1": 0.9824,
+    "below": -0.125,
+    "vol": 0.4374,
+    "tv": 75.603
    },
    {
-    "sym": "CNL",
-    "name": "Creative Newtech Limited",
+    "sym": "MARINE",
+    "name": "Marine Electricals (India) Limited",
     "pos": 24,
-    "moves_with": [],
-    "score": 0.9679,
-    "price": 1262.1,
-    "m3": 0.1395,
-    "m6": 0.7064,
-    "m12": 0.7845,
-    "y1": 0.6662,
-    "below": -0.1858,
-    "vol": 0.5916,
-    "tv": 1.7284
-   },
-   {
-    "sym": "SALSTEEL",
-    "name": "S.A.L. Steel Limited",
-    "pos": 25,
-    "moves_with": [],
-    "score": 0.9671,
-    "price": 85.06,
-    "m3": 0.0504,
-    "m6": 0.4683,
-    "m12": 1.264,
-    "y1": 1.2191,
-    "below": -0.1782,
-    "vol": 0.5523,
-    "tv": 5.5801
-   },
-   {
-    "sym": "ENTERO",
-    "name": "Entero Healthcare Solutions Limited",
-    "pos": 26,
-    "moves_with": [],
-    "score": 0.9663,
-    "price": 1746.2,
-    "m3": -0.0519,
-    "m6": 0.605,
-    "m12": 0.9014,
-    "y1": 0.7493,
-    "below": -0.1831,
-    "vol": 0.4547,
-    "tv": 16.7233
+    "moves_with": [
+     "UNIMECH"
+    ],
+    "score": 0.9694,
+    "price": 426.15,
+    "m3": 0.0008,
+    "m6": 0.5499,
+    "m12": 1.0668,
+    "y1": 1.1013,
+    "below": -0.1447,
+    "vol": 0.597,
+    "tv": 40.153
    },
    {
     "sym": "KMEW",
     "name": "Knowledge Marine & Engineering Works Limited",
-    "pos": 27,
+    "pos": 25,
     "moves_with": [],
-    "score": 0.9655,
-    "price": 762.0,
-    "m3": 0.2799,
-    "m6": 0.6344,
-    "m12": 0.8445,
-    "y1": 1.0554,
-    "below": -0.0147,
-    "vol": 0.4491,
+    "score": 0.9686,
+    "price": 741.9,
+    "m3": 0.2379,
+    "m6": 0.6007,
+    "m12": 0.9572,
+    "y1": 1.0929,
+    "below": -0.0407,
+    "vol": 0.4508,
     "tv": 32.3725
    },
    {
     "sym": "SAMBHV",
     "name": "Sambhv Steel Tubes Limited",
+    "pos": 26,
+    "moves_with": [],
+    "score": 0.9678,
+    "price": 182.29,
+    "m3": 0.1521,
+    "m6": 0.6159,
+    "m12": 0.8897,
+    "y1": 0.9793,
+    "below": -0.044,
+    "vol": 0.479,
+    "tv": 28.3236
+   },
+   {
+    "sym": "STLNETWORK",
+    "name": "STL Networks Limited",
+    "pos": 27,
+    "moves_with": [],
+    "score": 0.967,
+    "price": 44.95,
+    "m3": -0.0956,
+    "m6": 0.6163,
+    "m12": 0.8549,
+    "y1": 1.0193,
+    "below": -0.2044,
+    "vol": 0.5521,
+    "tv": 32.3115
+   },
+   {
+    "sym": "SALSTEEL",
+    "name": "S.A.L. Steel Limited",
     "pos": 28,
     "moves_with": [],
-    "score": 0.9646,
-    "price": 183.31,
-    "m3": 0.2065,
-    "m6": 0.6618,
-    "m12": 0.8146,
-    "y1": 0.9377,
-    "below": -0.0387,
-    "vol": 0.4789,
-    "tv": 28.6904
+    "score": 0.9661,
+    "price": 83.57,
+    "m3": -0.0171,
+    "m6": 0.491,
+    "m12": 1.079,
+    "y1": 1.0814,
+    "below": -0.1926,
+    "vol": 0.5488,
+    "tv": 5.2573
    },
    {
-    "sym": "GREAVESCOT",
-    "name": "Greaves Cotton Limited",
+    "sym": "MMP",
+    "name": "MMP Industries Limited",
     "pos": 29,
     "moves_with": [],
-    "score": 0.9638,
-    "price": 371.15,
-    "m3": 0.8588,
-    "m6": 0.8204,
-    "m12": 0.7259,
-    "y1": 1.0701,
-    "below": -0.0714,
-    "vol": 0.5579,
-    "tv": 66.8521
-   },
-   {
-    "sym": "MARINE",
-    "name": "Marine Electricals (India) Limited",
-    "pos": 30,
-    "moves_with": [
-     "UNIMECH"
-    ],
-    "score": 0.963,
-    "price": 434.45,
-    "m3": 0.0559,
-    "m6": 0.583,
-    "m12": 0.965,
-    "y1": 1.131,
-    "below": -0.128,
-    "vol": 0.5966,
-    "tv": 40.4511
-   },
-   {
-    "sym": "KOPRAN",
-    "name": "Kopran Limited",
-    "pos": 31,
-    "moves_with": [],
-    "score": 0.9622,
-    "price": 278.05,
-    "m3": 0.0058,
-    "m6": 0.4325,
-    "m12": 1.2591,
-    "y1": 1.1696,
-    "below": -0.1172,
-    "vol": 0.5332,
-    "tv": 12.6706
+    "score": 0.9637,
+    "price": 442.0,
+    "m3": -0.0491,
+    "m6": 0.6175,
+    "m12": 0.8149,
+    "y1": 0.7866,
+    "below": -0.15,
+    "vol": 0.48,
+    "tv": 1.8031
    },
    {
     "sym": "SONACOMS",
     "name": "Sona BLW Precision Forgings Limited",
-    "pos": 32,
+    "pos": 30,
     "moves_with": [
      "SANSERA"
     ],
-    "score": 0.9613,
-    "price": 973.95,
-    "m3": 0.2039,
-    "m6": 0.5858,
-    "m12": 0.8323,
-    "y1": 1.0207,
-    "below": -0.0389,
-    "vol": 0.3085,
+    "score": 0.9628,
+    "price": 1005.0,
+    "m3": 0.2065,
+    "m6": 0.6228,
+    "m12": 0.8104,
+    "y1": 1.0641,
+    "below": -0.0083,
+    "vol": 0.3111,
     "tv": 161.6423
    },
    {
     "sym": "ACUTAAS",
     "name": "Acutaas Chemicals Limited",
-    "pos": 33,
+    "pos": 31,
     "moves_with": [],
-    "score": 0.9597,
-    "price": 4540.0,
-    "m3": 0.4127,
-    "m6": 0.3864,
-    "m12": 1.3583,
-    "y1": 1.6814,
-    "below": -0.0061,
-    "vol": 0.4373,
-    "tv": 146.78
+    "score": 0.962,
+    "price": 4490.2002,
+    "m3": 0.3752,
+    "m6": 0.3748,
+    "m12": 1.4568,
+    "y1": 1.7039,
+    "below": -0.017,
+    "vol": 0.4377,
+    "tv": 153.5091
    },
    {
-    "sym": "GLAND",
-    "name": "Gland Pharma Limited",
-    "pos": 34,
+    "sym": "AETHER",
+    "name": "Aether Industries Limited",
+    "pos": 32,
+    "moves_with": [],
+    "score": 0.9612,
+    "price": 2040.3,
+    "m3": 0.2379,
+    "m6": 0.5033,
+    "m12": 0.9719,
+    "y1": 1.3656,
+    "below": -0.0341,
+    "vol": 0.4066,
+    "tv": 47.7276
+   },
+   {
+    "sym": "PGIL",
+    "name": "Pearl Global Industries Limited",
+    "pos": 33,
     "moves_with": [
-     "DIVISLAB"
+     "ICIL"
     ],
-    "score": 0.9589,
-    "price": 3362.1001,
-    "m3": 0.1527,
-    "m6": 0.474,
-    "m12": 1.0269,
-    "y1": 1.0351,
-    "below": -0.0486,
-    "vol": 0.3176,
-    "tv": 92.7038
+    "score": 0.9604,
+    "price": 1703.4,
+    "m3": 0.3143,
+    "m6": 0.6431,
+    "m12": 0.7605,
+    "y1": 1.1049,
+    "below": -0.04,
+    "vol": 0.4261,
+    "tv": 19.6381
    },
    {
     "sym": "WHEELS",
     "name": "Wheels India Limited",
+    "pos": 34,
+    "moves_with": [],
+    "score": 0.9595,
+    "price": 2135.1001,
+    "m3": -0.047,
+    "m6": 0.363,
+    "m12": 1.4937,
+    "y1": 1.5252,
+    "below": -0.1624,
+    "vol": 0.5753,
+    "tv": 16.7388
+   },
+   {
+    "sym": "CNL",
+    "name": "Creative Newtech Limited",
     "pos": 35,
     "moves_with": [],
-    "score": 0.9581,
-    "price": 2169.3999,
-    "m3": -0.0021,
-    "m6": 0.3713,
-    "m12": 1.4027,
-    "y1": 1.5292,
-    "below": -0.1489,
-    "vol": 0.5878,
-    "tv": 17.6803
-   },
-   {
-    "sym": "MMP",
-    "name": "MMP Industries Limited",
-    "pos": 36,
-    "moves_with": [],
-    "score": 0.9564,
-    "price": 434.8,
-    "m3": -0.0574,
-    "m6": 0.5734,
-    "m12": 0.8025,
-    "y1": 0.7498,
-    "below": -0.1638,
-    "vol": 0.4797,
-    "tv": 1.8031
-   },
-   {
-    "sym": "GHCLTEXTIL",
-    "name": "GHCL Textiles Limited",
-    "pos": 37,
-    "moves_with": [
-     "SPORTKING"
-    ],
-    "score": 0.9548,
-    "price": 134.22,
-    "m3": 0.0022,
-    "m6": 0.4398,
-    "m12": 0.9929,
-    "y1": 0.8295,
-    "below": -0.1953,
-    "vol": 0.414,
-    "tv": 6.1168
+    "score": 0.9579,
+    "price": 1225.3,
+    "m3": 0.0691,
+    "m6": 0.6589,
+    "m12": 0.7377,
+    "y1": 0.6435,
+    "below": -0.2096,
+    "vol": 0.592,
+    "tv": 1.7419
    },
    {
     "sym": "NEOGEN",
     "name": "Neogen Chemicals Limited",
+    "pos": 36,
+    "moves_with": [],
+    "score": 0.9562,
+    "price": 2608.5,
+    "m3": 0.0905,
+    "m6": 0.3425,
+    "m12": 1.543,
+    "y1": 1.4118,
+    "below": -0.1585,
+    "vol": 0.4866,
+    "tv": 34.0102
+   },
+   {
+    "sym": "GLAND",
+    "name": "Gland Pharma Limited",
+    "pos": 37,
+    "moves_with": [
+     "DIVISLAB"
+    ],
+    "score": 0.9554,
+    "price": 3338.6001,
+    "m3": 0.1472,
+    "m6": 0.4461,
+    "m12": 1.0549,
+    "y1": 1.0352,
+    "below": -0.0553,
+    "vol": 0.3179,
+    "tv": 92.7038
+   },
+   {
+    "sym": "KOPRAN",
+    "name": "Kopran Limited",
     "pos": 38,
     "moves_with": [],
-    "score": 0.9539,
-    "price": 2596.6001,
-    "m3": 0.0914,
-    "m6": 0.3448,
-    "m12": 1.4039,
-    "y1": 1.2866,
-    "below": -0.1624,
-    "vol": 0.4866,
-    "tv": 35.0259
-   },
-   {
-    "sym": "STLNETWORK",
-    "name": "STL Networks Limited",
-    "pos": 39,
-    "moves_with": [],
-    "score": 0.9531,
-    "price": 45.78,
-    "m3": -0.033,
-    "m6": 0.6013,
-    "m12": 0.7379,
-    "y1": 1.0097,
-    "below": -0.1897,
-    "vol": 0.5514,
-    "tv": 32.8825
-   },
-   {
-    "sym": "AKUMS",
-    "name": "Akums Drugs and Pharmaceuticals Limited",
-    "pos": 40,
-    "moves_with": [],
-    "score": 0.9523,
-    "price": 960.8,
-    "m3": 0.1893,
-    "m6": 0.5591,
-    "m12": 0.75,
-    "y1": 1.2946,
-    "below": -0.0074,
-    "vol": 0.3582,
-    "tv": 19.3869
-   },
-   {
-    "sym": "KDDL",
-    "name": "KDDL Limited",
-    "pos": 41,
-    "moves_with": [],
-    "score": 0.9515,
-    "price": 4319.3999,
-    "m3": 0.0872,
-    "m6": 0.409,
-    "m12": 0.9536,
-    "y1": 0.8623,
-    "below": -0.169,
-    "vol": 0.4471,
-    "tv": 11.2324
-   },
-   {
-    "sym": "NITINSPIN",
-    "name": "Nitin Spinners Limited",
-    "pos": 42,
-    "moves_with": [
-     "ICIL",
-     "SPORTKING"
-    ],
-    "score": 0.9507,
-    "price": 736.45,
-    "m3": 0.2105,
-    "m6": 0.3572,
-    "m12": 1.1703,
-    "y1": 1.3212,
-    "below": -0.0736,
-    "vol": 0.3605,
-    "tv": 6.4581
+    "score": 0.9546,
+    "price": 266.3,
+    "m3": -0.047,
+    "m6": 0.3829,
+    "m12": 1.2058,
+    "y1": 1.0893,
+    "below": -0.1545,
+    "vol": 0.5361,
+    "tv": 12.2045
    },
    {
     "sym": "HONASA",
     "name": "Honasa Consumer Limited",
-    "pos": 43,
+    "pos": 39,
     "moves_with": [],
-    "score": 0.9498,
-    "price": 575.35,
-    "m3": 0.2147,
-    "m6": 0.3787,
-    "m12": 1.0769,
-    "y1": 1.2275,
-    "below": -0.0151,
-    "vol": 0.3342,
-    "tv": 53.8855
-   },
-   {
-    "sym": "EIMCOELECO",
-    "name": "Eimco Elecon (India) Limited",
-    "pos": 44,
-    "moves_with": [],
-    "score": 0.949,
-    "price": 2905.7,
-    "m3": 0.2879,
-    "m6": 0.6728,
-    "m12": 0.615,
-    "y1": 0.8567,
-    "below": -0.023,
-    "vol": 0.4743,
-    "tv": 4.8416
-   },
-   {
-    "sym": "SPORTKING",
-    "name": "Sportking India Limited",
-    "pos": 45,
-    "moves_with": [
-     "GHCLTEXTIL",
-     "NITINSPIN"
-    ],
-    "score": 0.9482,
-    "price": 226.6,
-    "m3": 0.0565,
-    "m6": 0.2948,
-    "m12": 1.6802,
-    "y1": 1.5751,
-    "below": -0.1687,
-    "vol": 0.5451,
-    "tv": 8.2773
-   },
-   {
-    "sym": "MMFL",
-    "name": "MM Forgings Limited",
-    "pos": 46,
-    "moves_with": [],
-    "score": 0.9474,
-    "price": 691.8,
-    "m3": 0.1465,
-    "m6": 0.5775,
-    "m12": 0.6728,
-    "y1": 0.9188,
-    "below": -0.0776,
-    "vol": 0.5288,
-    "tv": 7.2616
-   },
-   {
-    "sym": "DBOL",
-    "name": "Dhampur Bio Organics Limited",
-    "pos": 47,
-    "moves_with": [
-     "AVADHSUGAR"
-    ],
-    "score": 0.9465,
-    "price": 158.23,
-    "m3": 0.3782,
-    "m6": 0.4379,
-    "m12": 0.8051,
-    "y1": 1.0468,
-    "below": -0.0497,
-    "vol": 0.5003,
-    "tv": 3.0233
-   },
-   {
-    "sym": "NAVINFLUOR",
-    "name": "Navin Fluorine International Limited",
-    "pos": 48,
-    "moves_with": [],
-    "score": 0.9457,
-    "price": 12005.0,
-    "m3": 0.424,
-    "m6": 0.602,
-    "m12": 0.6546,
-    "y1": 0.9951,
-    "below": -0.007,
-    "vol": 0.3862,
-    "tv": 164.6563
-   },
-   {
-    "sym": "PVRINOX",
-    "name": "PVR INOX Limited",
-    "pos": 49,
-    "moves_with": [],
-    "score": 0.9449,
-    "price": 1617.6,
-    "m3": 0.2119,
-    "m6": 0.6621,
-    "m12": 0.583,
-    "y1": 0.4981,
-    "below": -0.0783,
-    "vol": 0.3704,
-    "tv": 104.3261
-   },
-   {
-    "sym": "LUMAXTECH",
-    "name": "Lumax Auto Technologies Limited",
-    "pos": 50,
-    "moves_with": [],
-    "score": 0.9441,
-    "price": 2594.8,
-    "m3": 0.226,
-    "m6": 0.6297,
-    "m12": 0.5976,
-    "y1": 0.7371,
-    "below": -0.0115,
-    "vol": 0.4899,
-    "tv": 26.2406
-   },
-   {
-    "sym": "ARIS",
-    "name": "Arisinfra Solutions Limited",
-    "pos": 51,
-    "moves_with": [],
-    "score": 0.9408,
-    "price": 208.93,
-    "m3": 0.4913,
-    "m6": 0.7715,
-    "m12": 0.53,
-    "y1": 0.6798,
-    "below": -0.0545,
-    "vol": 0.5024,
-    "tv": 25.4753
+    "score": 0.9529,
+    "price": 574.3,
+    "m3": 0.1844,
+    "m6": 0.3893,
+    "m12": 1.0858,
+    "y1": 1.2464,
+    "below": -0.0169,
+    "vol": 0.3332,
+    "tv": 52.2503
    },
    {
     "sym": "QPOWER",
     "name": "Quality Power Electrical Equipments Limited",
-    "pos": 52,
+    "pos": 40,
     "moves_with": [],
-    "score": 0.94,
-    "price": 1694.6,
-    "m3": 0.1361,
-    "m6": 0.3072,
-    "m12": 1.1716,
-    "y1": 1.4968,
-    "below": -0.0522,
-    "vol": 0.4835,
+    "score": 0.9521,
+    "price": 1743.6,
+    "m3": 0.1209,
+    "m6": 0.3636,
+    "m12": 1.2209,
+    "y1": 1.6302,
+    "below": -0.0248,
+    "vol": 0.4809,
     "tv": 43.4471
    },
    {
-    "sym": "TIRUPATIFL",
-    "name": "Tirupati Forge Limited",
-    "pos": 53,
+    "sym": "LUMAXTECH",
+    "name": "Lumax Auto Technologies Limited",
+    "pos": 41,
     "moves_with": [],
-    "score": 0.9391,
-    "price": 63.09,
-    "m3": -0.1544,
-    "m6": 0.3073,
-    "m12": 1.1687,
-    "y1": 0.9496,
-    "below": -0.248,
-    "vol": 0.4671,
-    "tv": 1.6335
+    "score": 0.9513,
+    "price": 2719.0,
+    "m3": 0.3296,
+    "m6": 0.813,
+    "m12": 0.6214,
+    "y1": 0.8871,
+    "below": -0.0201,
+    "vol": 0.4938,
+    "tv": 26.421
    },
    {
-    "sym": "INOXINDIA",
-    "name": "INOX India Limited",
-    "pos": 54,
+    "sym": "ENTERO",
+    "name": "Entero Healthcare Solutions Limited",
+    "pos": 42,
     "moves_with": [],
-    "score": 0.9383,
-    "price": 2686.8,
-    "m3": 0.2592,
-    "m6": 0.3651,
-    "m12": 0.8903,
-    "y1": 1.3764,
-    "below": -0.0349,
-    "vol": 0.4964,
-    "tv": 34.3692
+    "score": 0.9505,
+    "price": 1723.4,
+    "m3": -0.0646,
+    "m6": 0.4815,
+    "m12": 0.8619,
+    "y1": 0.7514,
+    "below": -0.1938,
+    "vol": 0.455,
+    "tv": 16.3729
    },
    {
-    "sym": "CENTUM",
-    "name": "Centum Electronics Limited",
-    "pos": 55,
+    "sym": "NAVINFLUOR",
+    "name": "Navin Fluorine International Limited",
+    "pos": 43,
     "moves_with": [],
-    "score": 0.9375,
-    "price": 5343.3999,
-    "m3": 0.0998,
-    "m6": 0.4593,
-    "m12": 0.7115,
-    "y1": 1.3588,
-    "below": -0.0235,
-    "vol": 0.5516,
-    "tv": 30.1108
+    "score": 0.9496,
+    "price": 11908.0,
+    "m3": 0.4093,
+    "m6": 0.5482,
+    "m12": 0.7407,
+    "y1": 1.0183,
+    "below": -0.0151,
+    "vol": 0.3859,
+    "tv": 164.6563
    },
    {
-    "sym": "MCX",
-    "name": "Multi Commodity Exchange of India Limited",
-    "pos": 56,
+    "sym": "AKUMS",
+    "name": "Akums Drugs and Pharmaceuticals Limited",
+    "pos": 44,
     "moves_with": [],
-    "score": 0.9367,
-    "price": 3940.0,
-    "m3": 0.2076,
-    "m6": 0.3951,
-    "m12": 0.758,
-    "y1": 0.943,
-    "below": -0.0572,
-    "vol": 0.3868,
-    "tv": 704.5573
+    "score": 0.9488,
+    "price": 934.65,
+    "m3": 0.1352,
+    "m6": 0.5304,
+    "m12": 0.7407,
+    "y1": 1.2327,
+    "below": -0.0359,
+    "vol": 0.3603,
+    "tv": 20.4645
+   },
+   {
+    "sym": "EIMCOELECO",
+    "name": "Eimco Elecon (India) Limited",
+    "pos": 45,
+    "moves_with": [],
+    "score": 0.948,
+    "price": 2887.1001,
+    "m3": 0.2565,
+    "m6": 0.6081,
+    "m12": 0.6765,
+    "y1": 0.8999,
+    "below": -0.0293,
+    "vol": 0.4746,
+    "tv": 4.8416
+   },
+   {
+    "sym": "KDDL",
+    "name": "KDDL Limited",
+    "pos": 46,
+    "moves_with": [],
+    "score": 0.9472,
+    "price": 4467.3999,
+    "m3": 0.0507,
+    "m6": 0.3883,
+    "m12": 0.9674,
+    "y1": 0.9484,
+    "below": -0.1406,
+    "vol": 0.449,
+    "tv": 11.0706
+   },
+   {
+    "sym": "GHCLTEXTIL",
+    "name": "GHCL Textiles Limited",
+    "pos": 47,
+    "moves_with": [
+     "SPORTKING"
+    ],
+    "score": 0.9463,
+    "price": 131.49,
+    "m3": -0.0232,
+    "m6": 0.3663,
+    "m12": 0.9966,
+    "y1": 0.7972,
+    "below": -0.2117,
+    "vol": 0.4139,
+    "tv": 5.993
    },
    {
     "sym": "THELEELA",
     "name": "Leela Palaces Hotels & Resorts Limited",
-    "pos": 57,
+    "pos": 48,
     "moves_with": [],
-    "score": 0.9359,
-    "price": 745.7,
-    "m3": 0.3885,
-    "m6": 0.5371,
-    "m12": 0.6438,
-    "y1": 0.8012,
-    "below": -0.0737,
-    "vol": 0.3526,
+    "score": 0.9455,
+    "price": 772.85,
+    "m3": 0.4182,
+    "m6": 0.5821,
+    "m12": 0.6722,
+    "y1": 0.8843,
+    "below": -0.0399,
+    "vol": 0.3556,
     "tv": 33.6294
+   },
+   {
+    "sym": "DBOL",
+    "name": "Dhampur Bio Organics Limited",
+    "pos": 49,
+    "moves_with": [
+     "AVADHSUGAR"
+    ],
+    "score": 0.9447,
+    "price": 153.76,
+    "m3": 0.3298,
+    "m6": 0.391,
+    "m12": 0.8992,
+    "y1": 1.0072,
+    "below": -0.0765,
+    "vol": 0.5022,
+    "tv": 2.9185
+   },
+   {
+    "sym": "CENTUM",
+    "name": "Centum Electronics Limited",
+    "pos": 50,
+    "moves_with": [],
+    "score": 0.9414,
+    "price": 5183.7998,
+    "m3": 0.0741,
+    "m6": 0.4298,
+    "m12": 0.7345,
+    "y1": 1.3457,
+    "below": -0.0527,
+    "vol": 0.5528,
+    "tv": 30.3109
+   },
+   {
+    "sym": "INOXINDIA",
+    "name": "INOX India Limited",
+    "pos": 51,
+    "moves_with": [],
+    "score": 0.9405,
+    "price": 2678.8,
+    "m3": 0.2351,
+    "m6": 0.3473,
+    "m12": 0.9375,
+    "y1": 1.3998,
+    "below": -0.0378,
+    "vol": 0.4954,
+    "tv": 34.1997
    },
    {
     "sym": "LENSKART",
     "name": "Lenskart Solutions Limited",
-    "pos": 58,
+    "pos": 52,
     "moves_with": [],
-    "score": 0.935,
-    "price": 712.3,
-    "m3": 0.0302,
-    "m6": 0.3866,
-    "m12": 0.7787,
-    "y1": 0.7583,
-    "below": -0.0661,
+    "score": 0.9397,
+    "price": 717.25,
+    "m3": 0.0445,
+    "m6": 0.3891,
+    "m12": 0.7729,
+    "y1": 0.7741,
+    "below": -0.0597,
     "vol": 0.2652,
-    "tv": 241.1275
+    "tv": 240.2204
    },
    {
-    "sym": "CPPLUS",
-    "name": "Aditya Infotech Limited",
-    "pos": 59,
+    "sym": "MCX",
+    "name": "Multi Commodity Exchange of India Limited",
+    "pos": 53,
     "moves_with": [],
-    "score": 0.9342,
-    "price": 4393.7998,
-    "m3": 0.2039,
-    "m6": 0.2343,
-    "m12": 1.7392,
-    "y1": 1.8624,
-    "below": -0.0615,
-    "vol": 0.4308,
-    "tv": 85.381
+    "score": 0.9389,
+    "price": 3827.8,
+    "m3": 0.1345,
+    "m6": 0.3508,
+    "m12": 0.9174,
+    "y1": 0.9138,
+    "below": -0.084,
+    "vol": 0.3851,
+    "tv": 704.5573
+   },
+   {
+    "sym": "RKFORGE",
+    "name": "Ramkrishna Forgings Limited",
+    "pos": 54,
+    "moves_with": [],
+    "score": 0.9372,
+    "price": 912.5,
+    "m3": 0.2884,
+    "m6": 0.604,
+    "m12": 0.5922,
+    "y1": 0.8441,
+    "below": -0.0198,
+    "vol": 0.4118,
+    "tv": 56.0999
+   },
+   {
+    "sym": "CRAFTSMAN",
+    "name": "Craftsman Automation Limited",
+    "pos": 55,
+    "moves_with": [],
+    "score": 0.9364,
+    "price": 13375.0,
+    "m3": 0.2266,
+    "m6": 0.427,
+    "m12": 0.6928,
+    "y1": 0.9091,
+    "below": -0.0329,
+    "vol": 0.3316,
+    "tv": 42.777
+   },
+   {
+    "sym": "MMFL",
+    "name": "MM Forgings Limited",
+    "pos": 56,
+    "moves_with": [],
+    "score": 0.9356,
+    "price": 677.9,
+    "m3": 0.1029,
+    "m6": 0.5048,
+    "m12": 0.6297,
+    "y1": 0.8349,
+    "below": -0.0961,
+    "vol": 0.5282,
+    "tv": 7.3276
    },
    {
     "sym": "AEGISLOG",
     "name": "Aegis Logistics Limited",
+    "pos": 57,
+    "moves_with": [],
+    "score": 0.9348,
+    "price": 1543.0,
+    "m3": 0.0986,
+    "m6": 0.4594,
+    "m12": 0.6662,
+    "y1": 1.1226,
+    "below": -0.0317,
+    "vol": 0.568,
+    "tv": 108.4354
+   },
+   {
+    "sym": "CPPLUS",
+    "name": "Aditya Infotech Limited",
+    "pos": 58,
+    "moves_with": [],
+    "score": 0.9339,
+    "price": 4413.3999,
+    "m3": 0.1518,
+    "m6": 0.2205,
+    "m12": 1.786,
+    "y1": 1.9033,
+    "below": -0.0573,
+    "vol": 0.4288,
+    "tv": 85.381
+   },
+   {
+    "sym": "SPORTKING",
+    "name": "Sportking India Limited",
+    "pos": 59,
+    "moves_with": [
+     "GHCLTEXTIL"
+    ],
+    "score": 0.9331,
+    "price": 226.4,
+    "m3": 0.0717,
+    "m6": 0.223,
+    "m12": 1.6321,
+    "y1": 1.5822,
+    "below": -0.1694,
+    "vol": 0.5447,
+    "tv": 8.2773
+   },
+   {
+    "sym": "SWARAJ",
+    "name": "Swaraj Suiting Limited",
     "pos": 60,
     "moves_with": [],
-    "score": 0.9334,
-    "price": 1576.6,
-    "m3": 0.1068,
-    "m6": 0.5014,
-    "m12": 0.6117,
-    "y1": 1.1381,
-    "below": -0.0106,
-    "vol": 0.567,
-    "tv": 104.325
+    "score": 0.9323,
+    "price": 425.0,
+    "m3": 0.3837,
+    "m6": 0.7269,
+    "m12": 0.5036,
+    "y1": 0.6878,
+    "below": -0.0553,
+    "vol": 0.4386,
+    "tv": 2.4092
    }
   ],
   "held": {
-   "SHREEJISPG": {
-    "score": 0.9951,
-    "above200": true,
-    "seen": true
-   },
    "SBC": {
-    "score": 0.9885,
+    "score": 0.9884,
     "above200": true,
     "seen": true
    },
    "GCSL": {
-    "score": 0.991,
+    "score": 0.9818,
     "above200": true,
     "seen": true
    },
@@ -1626,22 +1727,22 @@
     "seen": true
    },
    "SANSERA": {
-    "score": 0.9901,
+    "score": 0.9909,
     "above200": true,
     "seen": true
    },
    "MBAPL": {
-    "score": 0.9877,
+    "score": 0.9851,
     "above200": true,
     "seen": true
    },
    "KRISHANA": {
-    "score": 0.9868,
+    "score": 0.9827,
     "above200": true,
     "seen": true
    },
    "SAILIFE": {
-    "score": 0.9794,
+    "score": 0.9802,
     "above200": true,
     "seen": true
    },
@@ -1651,32 +1752,37 @@
     "seen": true
    },
    "SKYGOLD": {
-    "score": 0.9893,
+    "score": 0.9901,
     "above200": true,
     "seen": true
    },
    "FILATEX": {
-    "score": 0.986,
+    "score": 0.9868,
     "above200": true,
     "seen": true
    },
    "WELCORP": {
-    "score": 0.9844,
+    "score": 0.9876,
     "above200": true,
     "seen": true
    },
    "SHILPAMED": {
-    "score": 0.9836,
+    "score": 0.9893,
     "above200": true,
     "seen": true
    },
    "AVADHSUGAR": {
-    "score": 0.9827,
+    "score": 0.986,
     "above200": true,
     "seen": true
    },
    "ROSSTECH": {
-    "score": 0.9803,
+    "score": 0.9843,
+    "above200": true,
+    "seen": true
+   },
+   "ICIL": {
+    "score": 0.9736,
     "above200": true,
     "seen": true
    }
@@ -1724,9 +1830,15 @@
    "slot": "close",
    "at": "16:08",
    "trades": 0
+  },
+  {
+   "date": "2026-12-30",
+   "slot": "morning",
+   "at": "09:21",
+   "trades": 8
   }
  ],
- "updated": "2026-12-29T16:08+05:30",
+ "updated": "2026-12-30T09:21+05:30",
  "rules": {
   "seed_capital": 10000000,
   "positions": 15,
@@ -1747,6 +1859,17 @@
   "hedger_lookalike_correlation": 0.4,
   "hedger_trim_at": 2.0,
   "hedger_switch_below": 0.8,
+  "mandate": {
+   "start": "2026-12-30",
+   "until": "2027-01-01",
+   "max_per_sector": 2,
+   "bold_bets": 3,
+   "bold_size": 0.1,
+   "bold_from_top": 20,
+   "switch_below": 0.9,
+   "max_moves_a_day": 4,
+   "bold_min_traded_cr": 10
+  },
   "slippage": 0.003,
   "max_share_of_daily_volume": 0.05,
   "never_buy": [],
@@ -1769,38 +1892,79 @@
   ]
  },
  "seen": {
-  "SANSERA": "2026-12-29",
+  "SANSERA": "2026-12-30",
   "FILATEX": "2026-12-29",
-  "ROSSTECH": "2026-12-29",
+  "ROSSTECH": "2026-12-30",
   "ICIL": "2026-12-29",
-  "KRISHANA": "2026-12-29",
-  "AVADHSUGAR": "2026-12-29",
-  "LAURUSLABS": "2026-12-29",
-  "MBAPL": "2026-12-29",
-  "SHREEJISPG": "2026-12-29",
-  "SBC": "2026-12-29",
-  "SAILIFE": "2026-12-29",
-  "WELCORP": "2026-12-29",
-  "SHILPAMED": "2026-12-29",
-  "SKYGOLD": "2026-12-29",
-  "DIACABS": "2026-12-29"
+  "KRISHANA": "2026-12-30",
+  "AVADHSUGAR": "2026-12-30",
+  "LAURUSLABS": "2026-12-30",
+  "MBAPL": "2026-12-30",
+  "SHREEJISPG": "2026-12-30",
+  "SBC": "2026-12-30",
+  "SAILIFE": "2026-12-30",
+  "WELCORP": "2026-12-30",
+  "SHILPAMED": "2026-12-30",
+  "SKYGOLD": "2026-12-30",
+  "DIACABS": "2026-12-30",
+  "MACPOWER": "2026-12-30",
+  "GCSL": "2026-12-30"
  },
- "alerts": [],
+ "alerts": [
+  {
+   "kind": "new",
+   "date": "2026-12-30",
+   "mailed": false,
+   "sym": "MACPOWER",
+   "name": "Macpower CNC Machines Limited",
+   "pos": 12,
+   "moves_with": [],
+   "score": 0.9835,
+   "price": 2329.0,
+   "m3": 0.1309,
+   "m6": 0.9934,
+   "m12": 1.101,
+   "y1": 1.4178,
+   "below": -0.1581,
+   "vol": 0.5874,
+   "tv": 10.2937
+  },
+  {
+   "kind": "new",
+   "date": "2026-12-30",
+   "mailed": false,
+   "sym": "GCSL",
+   "name": "Gretex Corporate Services Limited",
+   "pos": 14,
+   "moves_with": [
+    "SHREEJISPG"
+   ],
+   "score": 0.9818,
+   "price": 703.05,
+   "m3": 0.0939,
+   "m6": 0.6754,
+   "m12": 1.3705,
+   "y1": 0.9594,
+   "below": -0.2374,
+   "vol": 0.463,
+   "tv": 25.6537
+  }
+ ],
  "news": {
-  "date": "2026-12-29",
-  "at": "10:30",
-  "summary": "Indian shares opened flat after Monday's rise. Brent crude is about $91 after tankers were hit near the Strait of Hormuz, and the US struck a shipyard in Cuba, but foreign investors were buyers on Monday. In our list, watch promoter selling at Raghav Productivity and Sansera, sharp unexplained falls at Gretex and Shreeji Shipping, and a large supply deal at Sudeep Pharma.",
+  "date": "2026-12-30",
+  "at": "09:10",
+  "summary": "Indian shares look set to open a little higher after Tuesday's 0.5% fall. Foreign investors bought ₹4,731 crore on Tuesday and Brent crude has eased to about $86. In our list, Gretex and Shreeji Shipping fell sharply again with no explanation, while Sudeep Pharma has a large new supply agreement.",
   "market": {
    "view": "normal",
-   "why": "Nifty opened almost unchanged near 25,350, Asian markets were up and foreign investors bought about ₹1,298 crore on Monday. Crude near $91 and tensions around Hormuz and Cuba are risks to watch, not yet a serious hit to Indian shares.",
+   "why": "GIFT Nifty was up about 63 points at 8:31 am, foreign investors were strong buyers on Tuesday and crude eased. US shares slipped slightly and the rupee opened a little weaker at 93.64. Attacks in West Asia remain a risk, but there is no specific serious threat today.",
    "sources": [
     {
-     "title": "News24: Sensex, Nifty open nearly flat, 29 Dec",
-     "url": "https://news24online.com/business/stock-market-today-sensex-nifty-open-nearly-flat-as-crude-crosses-91-fii-buying-offers-support/966839"
+     "title": "Business Standard: market live, 30 Dec",
+     "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-30-nse-bse-sensex-today-nifty50-gift-nifty-sagar-defence-engineering-share-price-ipo-today-126123000078_1.html"
     },
     {
-     "title": "Upstox: market cues, 29 Dec",
-     "url": "https://upstox.com/news/market-news/stocks/cautious-cues-for-indian-stocks-gift-nifty-futures-hint-positive-open-on-dec-29-us-cuba-strikes-crude-oil-in-focus/article-205716/"
+     "title": "DSIJ: pre-market update, 30 Dec",
+     "url": "https://insights.dsij.in/dsijarticledetail/pre-market-update-gift-nifty-signals-positive-start-7-stocks-enter-fo-segment-61270"
     }
    ]
   },
@@ -1808,130 +1972,105 @@
    {
     "name": "Pharma",
     "view": "neutral",
-    "why": "Several drug makers hit record highs this month on strong growth, but prices are now rich and there is no fresh sector news today.",
+    "why": "The sector index is up about 38% in 2026, but shares now trade near 44 times expected earnings. No fresh policy or regulator shock was found.",
     "sources": [
      {
-      "title": "Business Standard: Laurus and Sai Life at new highs",
-      "url": "https://www.business-standard.com/amp/markets/news/laurus-labs-sai-life-hit-new-highs-in-weak-market-zoom-up-to-163-ytd-126122400270_1.html"
+      "title": "CNBC TV18: pharma rally and rich prices, 29 Dec",
+      "url": "https://www.tradingview.com/news/cnbctv:dfc5e6033094b:0/"
      }
     ]
    },
    {
     "name": "Textiles",
     "view": "good",
-    "why": "A proposed 17% US tariff on Indian textiles is well below the 25% the industry expected. Costlier crude is a small drag on polyester makers.",
+    "why": "A 17% US tariff is seen as helpful for Indian exporters, and the government has moved to extend duty-free cotton imports.",
     "sources": [
      {
-      "title": "Goodreturns: textile stocks after the US trade deal",
-      "url": "https://www.goodreturns.in/news/textile-stocks-today-gokaldas-welspun-living-kpr-mill-vardhman-textiles-rise-after-india-us-trade-de-1553945.html"
+      "title": "Multibagg: 17% US tariff puts exporters in focus",
+      "url": "https://www.multibagg.ai/market-pulse/articles/india-us-trade-exporters-focus"
+     },
+     {
+      "title": "Trendlyne: textile sector news",
+      "url": "https://trendlyne.com/latest-news/only-news/1641/SECTEXTILE/textiles-apparels-acc"
      }
     ]
    },
    {
     "name": "Sugar",
     "view": "bad",
-    "why": "The ethanol tender for this supply year excludes cane juice, sugar syrup and B-heavy molasses, limiting mills' ethanol income. Higher sugar prices offset part of this.",
+    "why": "The government has restricted the use of sugarcane for ethanol in 2026-27, which cuts a key income source for mills.",
     "sources": [
      {
-      "title": "Oneindia: India's ethanol policy shift",
-      "url": "https://www.oneindia.com/india/sugar-prices-surge-stocks-fall-why-india-is-shifting-its-ethanol-policy-8239759.html"
+      "title": "ChiniMandi: sugar stocks fall after ethanol limits",
+      "url": "https://www.chinimandi.com/sugar-stocks-fall-after-government-restricts-ethanol-diversion-for-2026-27/"
      }
     ]
    },
    {
     "name": "Fertiliser",
     "view": "neutral",
-    "why": "The winter subsidy was raised to ₹62,370 crore, but this covers higher global prices rather than adding clear profit.",
+    "why": "The winter subsidy of ₹62,370 crore dates from November. It mainly covers higher global prices rather than adding clear profit.",
     "sources": [
-     {
-      "title": "PIB: fertiliser subsidy rates for rabi 2026-27",
-      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2334972&reg=48&lang=2"
-     },
      {
       "title": "BW Businessworld: rabi fertiliser subsidy",
       "url": "https://www.businessworld.in/article/cabinet-clears-rs-62-370-cr-rabi-fertiliser-subsidy-keeps-dap-at-rs-1-350-633122"
      }
     ]
-   },
-   {
-    "name": "Shipping",
-    "view": "neutral",
-    "why": "Two tankers were reportedly hit near the Strait of Hormuz on Monday. The effect on Indian shipping firms is not yet clear.",
-    "sources": [
-     {
-      "title": "News24: Sensex, Nifty open nearly flat, 29 Dec",
-      "url": "https://news24online.com/business/stock-market-today-sensex-nifty-open-nearly-flat-as-crude-crosses-91-fii-buying-offers-support/966839"
-     }
-    ]
    }
   ],
   "stocks": {
-   "SHREEJISPG": {
-    "call": "avoid",
-    "why": "Fell about 10% on 28 December with no company explanation. September quarter profit was down 14% despite higher sales, the price is near 95 times earnings, and a large ship-related lawsuit is still open.",
-    "sources": [
-     {
-      "title": "Univest: price fall, 28 Dec",
-      "url": "https://univest.in/blogs/why-shreeji-shipping-global-share-price-fall-today-2026"
-     },
-     {
-      "title": "Univest: Q2 profit and risks",
-      "url": "https://univest.in/blogs/shreeji-shipping-global-share-analyst-review-2026"
-     }
-    ]
-   },
    "SBC": {
     "call": "neutral",
-    "why": "No major news found in the last week. September quarter profit was ₹11.4 crore. A share-issue disclosure dated 16 December is listed, but its details could not be checked.",
+    "why": "No news found in the last week. The board was due to discuss raising funds on 16 December, but the outcome could not be confirmed.",
     "sources": [
      {
-      "title": "Arthneeti: SBC Exports Q2 FY27",
-      "url": "https://www.arthneeti.com/news/sbc-exports-reports-q2-fy27-net-profit-of-1138-crore"
+      "title": "Groww: SBC Exports news",
+      "url": "https://groww.in/stocks/sbc-exports-ltd/market-news"
      }
     ]
    },
    "GCSL": {
     "call": "avoid",
-    "why": "Fell 20% to its lower limit on 28 December and no company reason was found. It trades at a high price against earnings. SEBI also barred it from new merchant banking work for 21 days in late 2025, now over.",
+    "why": "Fell 20% to its lower limit again on 29 December, about 36% in two days, with sellers but no buyers. No company reason was found, so this is not a news-based sell. The app's stop loss is already waiting to sell it.",
     "sources": [
      {
-      "title": "Univest: lower circuit, 28 Dec",
-      "url": "https://univest.in/blogs/why-gcsl-share-price-lower-circuit-today-2026"
+      "title": "Multibagg: top losers, 29 Dec",
+      "url": "https://www.multibagg.ai/market-pulse/articles/top-losers-india-today-2026-12-29"
      },
      {
-      "title": "Daijiworld: SEBI 21-day ban, Oct 2025",
-      "url": "https://www.daijiworld.com/index.php/news/newsDisplay?newsID=1296593"
+      "title": "Dhan: Gretex price and news",
+      "url": "https://dhan.co/stocks/gretex-corporate-services-ltd-news/"
      }
     ]
    },
    "LAURUSLABS": {
     "call": "neutral",
-    "why": "The recent rise to a record high followed a broker upgrade on 22 December, not new company results or orders. No bad news found.",
+    "why": "The rise last week followed a broker upgrade on 22 December, not new company news. The price is near 149 times earnings. No bad news found.",
     "sources": [
      {
-      "title": "Business Standard: Laurus and Sai Life at new highs",
-      "url": "https://www.business-standard.com/amp/markets/news/laurus-labs-sai-life-hit-new-highs-in-weak-market-zoom-up-to-163-ytd-126122400270_1.html"
+      "title": "JM Financial: Laurus upgrade, 22 Dec",
+      "url": "https://www.jmfinancialservices.in/market-news-and-insights/1755302"
+     },
+     {
+      "title": "JM Financial: Laurus price, 24 Dec",
+      "url": "https://www.jmfinancialservices.in/market-news-and-insights/1755629"
      }
     ]
    },
    "SANSERA": {
     "call": "avoid",
-    "why": "Six promoter-group holders sold 4.9% of the company on 16 December for about ₹1,660 crore. Large Indian funds bought the shares and nothing is wrong in the business, but it is heavy insider selling after a big rise.",
+    "why": "Promoters sold 4.9% of the company in a block deal on 16 December, cutting their holding to 24.1%. No problem in the business was found, but it is heavy insider selling only two weeks old.",
     "sources": [
      {
-      "title": "Multibagg: Sansera promoter block deal",
-      "url": "https://www.multibagg.ai/market-pulse/articles/sansera-promoters-block-deal-sale"
+      "title": "Multibagg: Sansera promoter stake",
+      "url": "https://www.multibagg.ai/market-pulse/articles/sansera-engineering-promoter-stake-sale-announcement"
      }
     ]
    },
    "MBAPL": {
     "call": "neutral",
-    "why": "No company news found in the last week. The government raised phosphate subsidy for this winter season in November, while global raw material prices are also higher.",
+    "why": "No company news found in the last week. The higher phosphate subsidy for this winter season dates from November and mainly covers costlier raw materials.",
     "sources": [
-     {
-      "title": "PIB: fertiliser subsidy rates for rabi 2026-27",
-      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2334972&reg=48&lang=2"
-     },
      {
       "title": "BW Businessworld: rabi fertiliser subsidy",
       "url": "https://www.businessworld.in/article/cabinet-clears-rs-62-370-cr-rabi-fertiliser-subsidy-keeps-dap-at-rs-1-350-633122"
@@ -1940,12 +2079,8 @@
    },
    "KRISHANA": {
     "call": "neutral",
-    "why": "No company news found in the last week. The government raised phosphate subsidy for this winter season in November, while global raw material prices are also higher.",
+    "why": "No company news found in the last week. The higher phosphate subsidy for this winter season dates from November and mainly covers costlier raw materials.",
     "sources": [
-     {
-      "title": "PIB: fertiliser subsidy rates for rabi 2026-27",
-      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2334972&reg=48&lang=2"
-     },
      {
       "title": "BW Businessworld: rabi fertiliser subsidy",
       "url": "https://www.businessworld.in/article/cabinet-clears-rs-62-370-cr-rabi-fertiliser-subsidy-keeps-dap-at-rs-1-350-633122"
@@ -1954,27 +2089,27 @@
    },
    "SAILIFE": {
     "call": "neutral",
-    "why": "New production block has been running since 1 December and the credit rating rose in November. Both are older than a week. A tax demand of about ₹8 crore was also reported and looks small.",
+    "why": "No company news found in the last week. The share has more than doubled in a year and trades above 110 times earnings, so good news is already in the price.",
     "sources": [
      {
-      "title": "Business Standard: Laurus and Sai Life at new highs",
-      "url": "https://www.business-standard.com/amp/markets/news/laurus-labs-sai-life-hit-new-highs-in-weak-market-zoom-up-to-163-ytd-126122400270_1.html"
+      "title": "JM Financial: Sai Life, 8 Dec",
+      "url": "https://www.jmfinancialservices.in/market-news-and-insights/1753711"
      }
     ]
    },
    "DIACABS": {
     "call": "neutral",
-    "why": "Signed a ₹2,314 crore conductor supply agreement with Adani Energy Solutions on 2 December. It is good but nearly a month old, and orders come in stages. Nothing new found this week.",
+    "why": "Won a data centre cable order of about ₹571 crore including tax on 18 December, due by August 2027. This is good, but it is over a week old and nothing newer was found.",
     "sources": [
      {
-      "title": "Multibagg: Diamond Power and Adani agreement",
-      "url": "https://www.multibagg.ai/market-pulse/articles/diamond-power-adani-conductor-mou-announcement-cmx5usfrp00072nmt5sz814yd"
+      "title": "Ventura: Diamond Power order, 21 Dec",
+      "url": "https://www.venturasecurities.com/news/stocks/diamond-power-wins-571-crore-cable-supply-order-for-three-navi-mumbai-data-centres/"
      }
     ]
    },
    "SKYGOLD": {
     "call": "neutral",
-    "why": "Raised ₹1,701 crore on 8 December by selling new shares to funds at ₹846. This adds cash but increases the share count by about 13%. Nothing new found this week.",
+    "why": "Nothing new found this week. It raised ₹1,701 crore earlier this month by selling new shares at ₹846, which adds cash but also adds to the share count.",
     "sources": [
      {
       "title": "Multibagg: Sky Gold share issue",
@@ -1984,17 +2119,12 @@
    },
    "FILATEX": {
     "call": "neutral",
-    "why": "No news found in the last week. September quarter sales rose 21% and profit about 10%, but margins slipped. Costlier crude can raise its raw material costs.",
-    "sources": [
-     {
-      "title": "Univest: Filatex Q2 and margins",
-      "url": "https://univest.in/blogs/filatex-india-share-price-analysis"
-     }
-    ]
+    "why": "No company news found in the last week.",
+    "sources": []
    },
    "WELCORP": {
     "call": "neutral",
-    "why": "Won a ₹2,200 crore US pipe order on 17 December, taking its order book to a record. The work falls in the year to March 2030, so it does not help near-term results. Nothing new this week.",
+    "why": "Nothing new found this week. The ₹2,200 crore US pipe order dates from 17 December.",
     "sources": [
      {
       "title": "Business Today: Welspun Corp order",
@@ -2004,147 +2134,169 @@
    },
    "SHILPAMED": {
     "call": "neutral",
-    "why": "No confirmed news in the last week. One headline mentions a promoter group sale of 28.84 lakh shares, but the page would not open, so its date and size could not be checked.",
-    "sources": []
+    "why": "Now confirmed: the promoter group sold 1.48% on 8 December and holds 38.65%. That is fairly small and three weeks old, and promoters also released pledged shares on 18 December. No drug regulator news was found.",
+    "sources": [
+     {
+      "title": "Multibagg: Shilpa promoter sale",
+      "url": "https://www.multibagg.ai/market-pulse/articles/shilpa-medicare-limited-promoter-sale-announcement-cmxftadlz000i2crxddv30u7v"
+     },
+     {
+      "title": "Trendlyne: Shilpa Medicare filings",
+      "url": "https://trendlyne.com/latest-news/all/1218/SHILPAMED/shilpa-medicare-ltd/"
+     }
+    ]
    },
    "AVADHSUGAR": {
     "call": "avoid",
-    "why": "The current government ethanol tender excludes cane juice, sugar syrup and B-heavy molasses, which limits what sugar mills can earn from ethanol. The share also fell 13% in the week to 16 December with no confirmed reason.",
+    "why": "The government has restricted using sugarcane for ethanol in 2026-27, which limits a key income source for sugar mills. No fresh company news was found this week.",
     "sources": [
      {
-      "title": "Oneindia: India's ethanol policy shift",
-      "url": "https://www.oneindia.com/india/sugar-prices-surge-stocks-fall-why-india-is-shifting-its-ethanol-policy-8239759.html"
+      "title": "ChiniMandi: sugar stocks fall after ethanol limits",
+      "url": "https://www.chinimandi.com/sugar-stocks-fall-after-government-restricts-ethanol-diversion-for-2026-27/"
      },
      {
-      "title": "Univest: Avadh Sugar review",
-      "url": "https://univest.in/blogs/avadh-sugar-and-energy-stock-signals-investors-are-watching"
+      "title": "Trendlyne: Avadh Sugar filings",
+      "url": "https://trendlyne.com/latest-news/61540/AVADHSUGAR/avadh-sugar-energy-ltd"
      }
     ]
    },
    "ROSSTECH": {
     "call": "neutral",
-    "why": "Won a wiring order worth over $6.7 million from an overseas chip-industry customer on 10 December. It is a modest order and nothing new was found this week.",
+    "why": "No news found in the last week. The latest order report opened today was from 20 November.",
     "sources": [
      {
-      "title": "Multibagg: Rossell Techsys order",
-      "url": "https://www.multibagg.ai/market-pulse/articles/rossell-techsys-semiconductor-order-cmxhmosnv000n2gnyqb8j3exx"
+      "title": "DSIJ: Rossell space order, 20 Nov",
+      "url": "https://insights.dsij.in/dsijarticledetail/rossell-techsys-wins-repeat-overseas-space-order-for-wire-harnesses-60538"
      }
     ]
    },
    "ICIL": {
     "call": "neutral",
-    "why": "No company news found this week. A proposed 17% US tariff on Indian textiles, lower than the industry feared, is helpful but dates from mid-December.",
+    "why": "No company news found this week. Lower US tariffs and longer duty-free cotton imports help textile makers in general.",
     "sources": [
      {
-      "title": "Goodreturns: textile stocks after the US trade deal",
-      "url": "https://www.goodreturns.in/news/textile-stocks-today-gokaldas-welspun-living-kpr-mill-vardhman-textiles-rise-after-india-us-trade-de-1553945.html"
+      "title": "Trendlyne: textile sector news",
+      "url": "https://trendlyne.com/latest-news/only-news/1641/SECTEXTILE/textiles-apparels-acc"
+     },
+     {
+      "title": "Multibagg: 17% US tariff puts exporters in focus",
+      "url": "https://www.multibagg.ai/market-pulse/articles/india-us-trade-exporters-focus"
+     }
+    ]
+   },
+   "SHREEJISPG": {
+    "call": "avoid",
+    "why": "Fell 10% on both 28 and 29 December, the second time on more than four times normal volume. No company reason was found. September quarter profit was also lower than a year earlier.",
+    "sources": [
+     {
+      "title": "Multibagg: top losers, 29 Dec",
+      "url": "https://www.multibagg.ai/market-pulse/articles/top-losers-india-today-2026-12-29"
+     },
+     {
+      "title": "Univest: price fall, 28 Dec",
+      "url": "https://univest.in/blogs/why-shreeji-shipping-global-share-price-fall-today-2026"
+     },
+     {
+      "title": "Trendlyne: Shreeji Shipping filings",
+      "url": "https://trendlyne.com/latest-news/3214018/SHREEJISPG/shreeji-shipping-global-ltd"
      }
     ]
    },
    "RUBICON": {
     "call": "neutral",
-    "why": "No news found in the last week. A foreign promoter sold 8.4% in August, which is no longer recent.",
-    "sources": [
-     {
-      "title": "Univest: General Atlantic stake sale",
-      "url": "https://univest.in/blogs/rubicon-research-share-price-general-atlantic-stake-sale-2026"
-     }
-    ]
+    "why": "No company news found in the last week.",
+    "sources": []
    },
    "DIVISLAB": {
     "call": "neutral",
-    "why": "No company news found in the last week. Early December coverage was about the share price rising.",
+    "why": "No company news found in the last week. Coverage was about the drug sector's strong 2026 and its high prices.",
     "sources": [
      {
-      "title": "Business Standard: Divi's Labs, 4 Dec",
-      "url": "https://www.business-standard.com/markets/news/divi-s-labs-trades-higher-for-fifth-straight-day-surges-12-in-one-week-126120400314_1.html"
+      "title": "CNBC TV18: pharma rally and rich prices, 29 Dec",
+      "url": "https://www.tradingview.com/news/cnbctv:dfc5e6033094b:0/"
      }
     ]
    },
    "SUDEEPPHRM": {
     "call": "support",
-    "why": "On 28 December a subsidiary signed a binding outline agreement to supply battery material worth about $300-400 million over 2028-2030. The customer is unnamed and sales start only in 2028.",
+    "why": "On 28 December a subsidiary signed a supply agreement with a South Korean battery materials maker, worth about $300-400 million over 2028-2030. Sales are two years away and the plant must first start and pass customer checks.",
     "sources": [
      {
-      "title": "Multibagg: Sudeep Pharma agreement",
-      "url": "https://multibagg.ai/market-pulse/articles/sudeep-pharma-limited-phosphate-hoa-announcement"
-     },
-     {
-      "title": "DSIJ: Sudeep Pharma supply pact",
+      "title": "DSIJ: Sudeep Pharma supply pact, 28 Dec",
       "url": "https://insights.dsij.in/dsijarticledetail/sudeep-pharma-arm-signs-usd-300-400-million-battery-materials-supply-pact-shares-gain-nearly-7-per-cent"
      }
     ]
    },
    "UNIMECH": {
     "call": "neutral",
-    "why": "Started work on a ₹320 crore chip-equipment parts plant in mid-December. This is future spending, not new sales. Nothing new found this week.",
+    "why": "Nothing new found this week. The ₹320 crore chip-equipment parts plant and the broker report date from 17 December.",
     "sources": [
      {
-      "title": "Business Standard: Unimech facility",
-      "url": "https://www.business-standard.com/markets/news/unimech-aerospace-shares-jump-9-on-320-crore-semiconductor-facility-126121700278_1.html"
+      "title": "JM Financial: Unimech, 17 Dec",
+      "url": "https://www.jmfinancialservices.in/market-news-and-insights/1754856"
      }
     ]
    },
    "WELSPUNLIV": {
     "call": "neutral",
-    "why": "No company news found this week. A proposed 17% US tariff on Indian textiles, lower than the industry feared, is helpful but dates from mid-December.",
+    "why": "No company news found this week. Lower US tariffs and longer duty-free cotton imports help textile makers in general.",
     "sources": [
      {
-      "title": "Goodreturns: textile stocks after the US trade deal",
-      "url": "https://www.goodreturns.in/news/textile-stocks-today-gokaldas-welspun-living-kpr-mill-vardhman-textiles-rise-after-india-us-trade-de-1553945.html"
+      "title": "Trendlyne: textile sector news",
+      "url": "https://trendlyne.com/latest-news/only-news/1641/SECTEXTILE/textiles-apparels-acc"
+     },
+     {
+      "title": "Multibagg: 17% US tariff puts exporters in focus",
+      "url": "https://www.multibagg.ai/market-pulse/articles/india-us-trade-exporters-focus"
      }
     ]
    },
    "AETHER": {
     "call": "neutral",
-    "why": "Agreed a joint venture with BASF on 4 December, with production expected in 2028. Nothing new found this week.",
+    "why": "Only routine investor meetings were found for the last week. The joint venture with BASF dates from early December and should start production by 2028.",
     "sources": [
      {
-      "title": "Angel One: Aether and BASF",
-      "url": "https://www.angelone.in/news/stocks/aether-industries-share-price-in-focus-enters-jv-with-basf-for-gujarat-plant"
+      "title": "Groww: Aether news",
+      "url": "https://groww.in/stocks/aether-industries-ltd/market-news"
      }
     ]
    },
    "RPEL": {
     "call": "avoid",
-    "why": "Six promoters together sold 3.24% of the company on 23 December. No reason, price or buyer was given, and the share was near a record high earlier this month.",
+    "why": "Six promoters sold about 3.2% for ₹255 crore on 23 December. Strong funds such as Tata AIA and Abu Dhabi's bought it, but the share then jumped 15% in a day with no company news, so the price looks stretched.",
     "sources": [
      {
-      "title": "Multibagg: promoters sell 3.24%",
-      "url": "https://www.multibagg.ai/market-pulse/articles/raghav-productivity-enhancers-limited-promoters-announcement"
-     },
-     {
-      "title": "Multibagg: Sanjay Kabra sale",
-      "url": "https://multibagg.ai/market-pulse/articles/raghav-productivity-enhancers-kabra-block-deal-announcement"
+      "title": "Ventura: who bought Raghav shares, 24 Dec",
+      "url": "https://www.venturasecurities.com/news/stocks/fundamental-stock-analysis/raghav-productivity-share-price-jumped-15-as-promoters-sold-a-3-23-stake-for-255-crore-who-bought-the-shares/"
      }
     ]
    },
    "PGIL": {
     "call": "neutral",
-    "why": "No company news found this week beyond investor meetings. The proposed 17% US tariff on Indian garments helps exporters but dates from mid-December.",
+    "why": "No company news found this week. A lower US tariff helps garment exporters in general.",
     "sources": [
      {
-      "title": "Goodreturns: textile stocks after the US trade deal",
-      "url": "https://www.goodreturns.in/news/textile-stocks-today-gokaldas-welspun-living-kpr-mill-vardhman-textiles-rise-after-india-us-trade-de-1553945.html"
+      "title": "Multibagg: 17% US tariff puts exporters in focus",
+      "url": "https://www.multibagg.ai/market-pulse/articles/india-us-trade-exporters-focus"
      }
     ]
    },
    "CNL": {
     "call": "neutral",
-    "why": "No important news found in the last week. September quarter profit rose about 37%, though margins are thin.",
+    "why": "On 21 December it said a pricing rule does not apply to its small ₹25.5 crore share swap for a software business. Nothing else was found.",
     "sources": [
      {
-      "title": "Univest: Creative Newtech results and risks",
-      "url": "https://univest.in/blogs/creative-newtech-share-price-target-2026-2"
+      "title": "Multibagg: Creative Newtech clarification",
+      "url": "https://www.multibagg.ai/market-pulse/articles/creative-newtech-166a-clarification"
      }
     ]
    }
   }
  },
- "peak_value": 9996000.0,
+ "peak_value": 9992001.6,
  "mood": {
   "calm": false,
-  "drop": -0.0313,
+  "drop": -0.0307,
   "why": "42% of stocks are above their 200-day average and the portfolio is 3.1% below its peak",
   "text": "Shaky market: 42% of stocks are above their 200-day average and the portfolio is 3.1% below its peak. The Hedger gets the final word."
  },
@@ -2157,6 +2309,85 @@
    "hedger": "Use 5.8%: its price swings 52% a year.",
    "manager": "Buy with 5.8%. The market is shaky, so the safer size stands.",
    "winner": "Hedger"
+  },
+  {
+   "t": "2026-12-30T09:21+05:30",
+   "sym": "ICIL",
+   "name": "Indo Count Industries Limited",
+   "scout": "Hold. It is still climbing.",
+   "hedger": "Sell. We hold 3 Textiles stocks and this is the weakest.",
+   "manager": "Sold. The Hedger leads the rebalance this week.",
+   "winner": "Hedger"
+  },
+  {
+   "t": "2026-12-30T09:21+05:30",
+   "sym": "SAILIFE",
+   "name": "Sai Life Sciences Limited",
+   "scout": "Hold. It is still climbing.",
+   "hedger": "Sell. We hold 3 Pharma & health stocks and this is the weakest.",
+   "manager": "Sold. The Hedger leads the rebalance this week.",
+   "winner": "Hedger"
+  },
+  {
+   "t": "2026-12-30T09:21+05:30",
+   "sym": "DIACABS",
+   "name": "Diamond Power Infrastructure Limited",
+   "scout": "Agreed. Put more into the strongest stocks.",
+   "hedger": "Raise it from 7.0% to about 10%.",
+   "manager": "Approved as one of this week's bold bets.",
+   "winner": "Agreed"
+  },
+  {
+   "t": "2026-12-30T09:21+05:30",
+   "sym": "LAURUSLABS",
+   "name": "Laurus Labs Limited",
+   "scout": "Agreed. Put more into the strongest stocks.",
+   "hedger": "Raise it from 6.7% to about 10%.",
+   "manager": "Approved as one of this week's bold bets.",
+   "winner": "Agreed"
+  },
+  {
+   "t": "2026-12-30T09:21+05:30",
+   "sym": "SKYGOLD",
+   "name": "SKY GOLD AND DIAMONDS LIMITED",
+   "scout": "Agreed. Put more into the strongest stocks.",
+   "hedger": "Raise it from 6.9% to about 10%.",
+   "manager": "Approved as one of this week's bold bets.",
+   "winner": "Agreed"
+  },
+  {
+   "t": "2026-12-30T09:21+05:30",
+   "sym": "MACPOWER",
+   "name": "Macpower CNC Machines Limited",
+   "scout": "Buy with 6.7% of the portfolio. No. 12 on the list, +99% in 6 months.",
+   "hedger": "Use 5.1%: its price swings 59% a year.",
+   "manager": "Buy with 5.1%. The Hedger has the final word this week.",
+   "winner": "Hedger"
+  },
+  {
+   "t": "2026-12-30T09:21+05:30",
+   "sym": "UNIMECH",
+   "name": "Unimech Aerospace and Manufacturing Limited",
+   "scout": "Buy with 6.7% of the portfolio. No. 21 on the list, +71% in 6 months.",
+   "hedger": "Use 5.9%: its price swings 51% a year.",
+   "manager": "Buy with 2.8%. The Hedger has the final word this week.",
+   "winner": "Hedger"
   }
+ ],
+ "mandate": {
+  "start": "2026-12-30",
+  "until": "2027-01-01",
+  "max_per_sector": 2,
+  "bold_bets": 3,
+  "bold_size": 0.1,
+  "bold_from_top": 20,
+  "switch_below": 0.9,
+  "max_moves_a_day": 4,
+  "bold_min_traded_cr": 10
+ },
+ "bold": [
+  "DIACABS",
+  "LAURUSLABS",
+  "SKYGOLD"
  ]
 }
