@@ -1,120 +1,80 @@
 {
- "date": "2026-12-30",
- "at": "09:10",
- "summary": "Indian shares look set to open a little higher after Tuesday's 0.5% fall. Foreign investors bought ₹4,731 crore on Tuesday and Brent crude has eased to about $86. In our list, Gretex and Shreeji Shipping fell sharply again with no explanation, while Sudeep Pharma has a large new supply agreement.",
+ "date": "2026-12-31",
+ "at": "09:07",
+ "summary": "Indian shares may open slightly higher after Wednesday's 0.8% fall, though US shares fell overnight and smaller stocks are weak. Tanker attacks near Iran are the main risk to watch. In our list, Laurus Labs is under an exchange trading curb, and SBC Exports, Shreeji Shipping and Gretex fell sharply without a clear reason.",
  "market": {
   "view": "normal",
-  "why": "GIFT Nifty was up about 63 points at 8:31 am, foreign investors were strong buyers on Tuesday and crude eased. US shares slipped slightly and the rupee opened a little weaker at 93.64. Attacks in West Asia remain a risk, but there is no specific serious threat today.",
+  "why": "GIFT Nifty near 25,190 is above Wednesday's Nifty close of 25,079. Foreign investors sold a modest ₹369 crore. Brent is about $87 and the rupee opened weaker at 93.84. The Fed hinted at more rate rises and tensions with Iran are high, but no specific serious blow to Indian shares was found.",
   "sources": [
    {
-    "title": "Business Standard: market live, 30 Dec",
-    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-30-nse-bse-sensex-today-nifty50-gift-nifty-sagar-defence-engineering-share-price-ipo-today-126123000078_1.html"
+    "title": "Business Standard: market live, 31 Dec",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-31-nse-bse-sensex-today-nifty50-gift-nifty-cupid-share-price-ipo-today-126123100071_1.html"
    },
    {
-    "title": "DSIJ: pre-market update, 30 Dec",
-    "url": "https://insights.dsij.in/dsijarticledetail/pre-market-update-gift-nifty-signals-positive-start-7-stocks-enter-fo-segment-61270"
+    "title": "Upstox: GIFT Nifty and crude, 31 Dec",
+    "url": "https://upstox.com/news/market-news/stocks/gift-nifty-futures-signal-positive-open-for-final-day-of-2026-on-dec-31-amid-a-4-4-pullback-in-crude-oil-prices/article-205850/"
+   },
+   {
+    "title": "DSIJ: pre-market update, 31 Dec",
+    "url": "https://insights.dsij.in/dsijarticledetail/pre-market-update-gift-nifty-signals-positive-start-hawkish-fed-minutes-and-rising-crude-oil-in-focus-61294"
    }
   ]
  },
  "sectors": [
   {
-   "name": "Pharma",
-   "view": "neutral",
-   "why": "The sector index is up about 38% in 2026, but shares now trade near 44 times expected earnings. No fresh policy or regulator shock was found.",
-   "sources": [
-    {
-     "title": "CNBC TV18: pharma rally and rich prices, 29 Dec",
-     "url": "https://www.tradingview.com/news/cnbctv:dfc5e6033094b:0/"
-    }
-   ]
-  },
-  {
-   "name": "Textiles",
-   "view": "good",
-   "why": "A 17% US tariff is seen as helpful for Indian exporters, and the government has moved to extend duty-free cotton imports.",
-   "sources": [
-    {
-     "title": "Multibagg: 17% US tariff puts exporters in focus",
-     "url": "https://www.multibagg.ai/market-pulse/articles/india-us-trade-exporters-focus"
-    },
-    {
-     "title": "Trendlyne: textile sector news",
-     "url": "https://trendlyne.com/latest-news/only-news/1641/SECTEXTILE/textiles-apparels-acc"
-    }
-   ]
-  },
-  {
    "name": "Sugar",
    "view": "bad",
-   "why": "The government has restricted the use of sugarcane for ethanol in 2026-27, which cuts a key income source for mills.",
+   "why": "Limits on using sugarcane for ethanol in 2026-27 remain, and the government extended its cap on sugar stocks held by big buyers to 31 March 2027.",
    "sources": [
     {
      "title": "ChiniMandi: sugar stocks fall after ethanol limits",
      "url": "https://www.chinimandi.com/sugar-stocks-fall-after-government-restricts-ethanol-diversion-for-2026-27/"
+    },
+    {
+     "title": "Free Press Journal: sugar stock cap extended, 30 Dec",
+     "url": "https://www.freepressjournal.in/business/centre-tightens-grip-on-sugar-stocks-15-day-inventory-cap-stays-till-march-2027"
     }
    ]
   },
   {
-   "name": "Fertiliser",
+   "name": "Pharma",
    "view": "neutral",
-   "why": "The winter subsidy of ₹62,370 crore dates from November. It mainly covers higher global prices rather than adding clear profit.",
+   "why": "The sector is up about 39% in 2026 and slipped on Wednesday. No new shock for the whole sector was found.",
    "sources": [
     {
-     "title": "BW Businessworld: rabi fertiliser subsidy",
-     "url": "https://www.businessworld.in/article/cabinet-clears-rs-62-370-cr-rabi-fertiliser-subsidy-keeps-dap-at-rs-1-350-633122"
+     "title": "Univest: Nifty Pharma in 2026",
+     "url": "https://univest.in/blogs/nifty-pharma-2026-return-best-performing-sector-up-39-percent-as-nifty-50-ends-year-lower-30-december-2026"
+    },
+    {
+     "title": "Multibagg: top losers, 30 Dec",
+     "url": "https://www.multibagg.ai/market-pulse/articles/top-losers-india-today-2026-12-30"
     }
    ]
   }
  ],
  "stocks": [
   {
-   "sym": "SBC",
-   "call": "neutral",
-   "why": "No news found in the last week. The board was due to discuss raising funds on 16 December, but the outcome could not be confirmed.",
-   "sources": [
-    {
-     "title": "Groww: SBC Exports news",
-     "url": "https://groww.in/stocks/sbc-exports-ltd/market-news"
-    }
-   ]
-  },
-  {
-   "sym": "GCSL",
-   "call": "avoid",
-   "why": "Fell 20% to its lower limit again on 29 December, about 36% in two days, with sellers but no buyers. No company reason was found, so this is not a news-based sell. The app's stop loss is already waiting to sell it.",
-   "sources": [
-    {
-     "title": "Multibagg: top losers, 29 Dec",
-     "url": "https://www.multibagg.ai/market-pulse/articles/top-losers-india-today-2026-12-29"
-    },
-    {
-     "title": "Dhan: Gretex price and news",
-     "url": "https://dhan.co/stocks/gretex-corporate-services-ltd-news/"
-    }
-   ]
-  },
-  {
    "sym": "LAURUSLABS",
-   "call": "neutral",
-   "why": "The rise last week followed a broker upgrade on 22 December, not new company news. The price is near 149 times earnings. No bad news found.",
+   "call": "avoid",
+   "why": "Exchanges put it on their long-term watch list, which means full upfront payment to trade it. It closed down 6.6% on 30 December after its huge rise this year. This is a trading curb, not a finding of wrongdoing, so it is not a sell.",
    "sources": [
     {
-     "title": "JM Financial: Laurus upgrade, 22 Dec",
-     "url": "https://www.jmfinancialservices.in/market-news-and-insights/1755302"
+     "title": "NewsBytes: Laurus under exchange watch, 30 Dec",
+     "url": "https://www.newsbytesapp.com/news/business/laurus-labs-shares-fall-8-after-stage-i-asm-inclusion/tldr"
     },
     {
-     "title": "JM Financial: Laurus price, 24 Dec",
-     "url": "https://www.jmfinancialservices.in/market-news-and-insights/1755629"
+     "title": "Multibagg: top losers, 30 Dec",
+     "url": "https://www.multibagg.ai/market-pulse/articles/top-losers-india-today-2026-12-30"
     }
    ]
   },
   {
    "sym": "SANSERA",
    "call": "avoid",
-   "why": "Promoters sold 4.9% of the company in a block deal on 16 December, cutting their holding to 24.1%. No problem in the business was found, but it is heavy insider selling only two weeks old.",
+   "why": "Promoters sold 4.9% of the company in a block deal on 16 December, cutting their holding to 24.1%. No business problem was found, but this is heavy insider selling only two weeks old.",
    "sources": [
     {
-     "title": "Multibagg: Sansera promoter stake",
+     "title": "Multibagg: Sansera promoter stake, 18 Dec",
      "url": "https://www.multibagg.ai/market-pulse/articles/sansera-engineering-promoter-stake-sale-announcement"
     }
    ]
@@ -122,43 +82,22 @@
   {
    "sym": "MBAPL",
    "call": "neutral",
-   "why": "No company news found in the last week. The higher phosphate subsidy for this winter season dates from November and mainly covers costlier raw materials.",
-   "sources": [
-    {
-     "title": "BW Businessworld: rabi fertiliser subsidy",
-     "url": "https://www.businessworld.in/article/cabinet-clears-rs-62-370-cr-rabi-fertiliser-subsidy-keeps-dap-at-rs-1-350-633122"
-    }
-   ]
+   "why": "No company news found in the last week.",
+   "sources": []
   },
   {
    "sym": "KRISHANA",
    "call": "neutral",
-   "why": "No company news found in the last week. The higher phosphate subsidy for this winter season dates from November and mainly covers costlier raw materials.",
-   "sources": [
-    {
-     "title": "BW Businessworld: rabi fertiliser subsidy",
-     "url": "https://www.businessworld.in/article/cabinet-clears-rs-62-370-cr-rabi-fertiliser-subsidy-keeps-dap-at-rs-1-350-633122"
-    }
-   ]
-  },
-  {
-   "sym": "SAILIFE",
-   "call": "neutral",
-   "why": "No company news found in the last week. The share has more than doubled in a year and trades above 110 times earnings, so good news is already in the price.",
-   "sources": [
-    {
-     "title": "JM Financial: Sai Life, 8 Dec",
-     "url": "https://www.jmfinancialservices.in/market-news-and-insights/1753711"
-    }
-   ]
+   "why": "No company news found in the last week.",
+   "sources": []
   },
   {
    "sym": "DIACABS",
    "call": "neutral",
-   "why": "Won a data centre cable order of about ₹571 crore including tax on 18 December, due by August 2027. This is good, but it is over a week old and nothing newer was found.",
+   "why": "Nothing new found this week. The ₹571 crore data centre cable order was already known before this week.",
    "sources": [
     {
-     "title": "Ventura: Diamond Power order, 21 Dec",
+     "title": "Ventura: Diamond Power order",
      "url": "https://www.venturasecurities.com/news/stocks/diamond-power-wins-571-crore-cable-supply-order-for-three-navi-mumbai-data-centres/"
     }
    ]
@@ -166,127 +105,155 @@
   {
    "sym": "SKYGOLD",
    "call": "neutral",
-   "why": "Nothing new found this week. It raised ₹1,701 crore earlier this month by selling new shares at ₹846, which adds cash but also adds to the share count.",
-   "sources": [
-    {
-     "title": "Multibagg: Sky Gold share issue",
-     "url": "https://www.multibagg.ai/market-pulse/articles/sky-gold-and-diamonds-qip-announcement-cmxexhwg0000b2xp4vgo9h9qd"
-    }
-   ]
-  },
-  {
-   "sym": "FILATEX",
-   "call": "neutral",
    "why": "No company news found in the last week.",
    "sources": []
   },
   {
-   "sym": "WELCORP",
+   "sym": "FILATEX",
    "call": "neutral",
-   "why": "Nothing new found this week. The ₹2,200 crore US pipe order dates from 17 December.",
+   "why": "Nothing new this week. It started 63,000 tonnes a year of extra polyester yarn capacity at Dahej on 21 December, a few months later than planned.",
    "sources": [
     {
-     "title": "Business Today: Welspun Corp order",
-     "url": "https://www.businesstoday.in/markets/stocks/story/welspun-corp-wins-rs-2200-crore-order-global-order-book-hits-record-high-573876-2026-12-17"
+     "title": "Textile Industry Report: Filatex Dahej, 21 Dec",
+     "url": "https://textile.industry-report.net/2026/12/21/filatex-dahej-63000-tonnes-polyester-yarn-expansion-commercial-production/"
+    }
+   ]
+  },
+  {
+   "sym": "WELCORP",
+   "call": "neutral",
+   "why": "A group service company reported a server breach on 22 December, mainly involving staff data. The company says operations were not affected. The size of the leak is still being checked.",
+   "sources": [
+    {
+     "title": "Business Today: Welspun cyber incident, 22 Dec",
+     "url": "https://www.businesstoday.in/markets/stocks/story/welspun-living-welspun-corp-shares-fall-up-to-5-after-cybersecurity-incident-575029-2026-12-22"
     }
    ]
   },
   {
    "sym": "SHILPAMED",
    "call": "neutral",
-   "why": "Now confirmed: the promoter group sold 1.48% on 8 December and holds 38.65%. That is fairly small and three weeks old, and promoters also released pledged shares on 18 December. No drug regulator news was found.",
-   "sources": [
-    {
-     "title": "Multibagg: Shilpa promoter sale",
-     "url": "https://www.multibagg.ai/market-pulse/articles/shilpa-medicare-limited-promoter-sale-announcement-cmxftadlz000i2crxddv30u7v"
-    },
-    {
-     "title": "Trendlyne: Shilpa Medicare filings",
-     "url": "https://trendlyne.com/latest-news/all/1218/SHILPAMED/shilpa-medicare-ltd/"
-    }
-   ]
+   "why": "No company news found in the last week.",
+   "sources": []
   },
   {
    "sym": "AVADHSUGAR",
    "call": "avoid",
-   "why": "The government has restricted using sugarcane for ethanol in 2026-27, which limits a key income source for sugar mills. No fresh company news was found this week.",
+   "why": "Government limits on making ethanol from sugarcane in 2026-27 still hold back a key income source for mills. A cap on sugar stocks held by big buyers was also extended to March. No fresh company news was found.",
    "sources": [
     {
      "title": "ChiniMandi: sugar stocks fall after ethanol limits",
      "url": "https://www.chinimandi.com/sugar-stocks-fall-after-government-restricts-ethanol-diversion-for-2026-27/"
     },
     {
-     "title": "Trendlyne: Avadh Sugar filings",
-     "url": "https://trendlyne.com/latest-news/61540/AVADHSUGAR/avadh-sugar-energy-ltd"
+     "title": "Free Press Journal: sugar stock cap extended, 30 Dec",
+     "url": "https://www.freepressjournal.in/business/centre-tightens-grip-on-sugar-stocks-15-day-inventory-cap-stays-till-march-2027"
     }
    ]
   },
   {
    "sym": "ROSSTECH",
    "call": "neutral",
-   "why": "No news found in the last week. The latest order report opened today was from 20 November.",
+   "why": "Nothing new found this week. Its $6.7 million order from an overseas chip-industry customer dates from about 10 December.",
    "sources": [
     {
-     "title": "DSIJ: Rossell space order, 20 Nov",
-     "url": "https://insights.dsij.in/dsijarticledetail/rossell-techsys-wins-repeat-overseas-space-order-for-wire-harnesses-60538"
+     "title": "Equity Bulls: Rossell order, 11 Dec",
+     "url": "https://www.equitybulls.com/news/380480/rossell-techsys-ltd-secures-order-6-7-mn"
     }
    ]
   },
   {
-   "sym": "ICIL",
+   "sym": "MACPOWER",
    "call": "neutral",
-   "why": "No company news found this week. Lower US tariffs and longer duty-free cotton imports help textile makers in general.",
+   "why": "No company news found in the last week, only routine investor meetings earlier in December.",
    "sources": [
     {
-     "title": "Trendlyne: textile sector news",
-     "url": "https://trendlyne.com/latest-news/only-news/1641/SECTEXTILE/textiles-apparels-acc"
-    },
+     "title": "Tulsian: Macpower analyst meeting",
+     "url": "https://news.tulsian.ai/news/company-news/macpower-cnc-announces-december-22-analyst-meet.html"
+    }
+   ]
+  },
+  {
+   "sym": "UNIMECH",
+   "call": "neutral",
+   "why": "Nothing new found this week. Work on its ₹320 crore chip-equipment parts plant was announced earlier in December.",
+   "sources": [
     {
-     "title": "Multibagg: 17% US tariff puts exporters in focus",
-     "url": "https://www.multibagg.ai/market-pulse/articles/india-us-trade-exporters-focus"
+     "title": "HDFC Sky: Unimech project",
+     "url": "https://hdfcsky.com/news/unimech-aerospace-320-crore-semiconductor-manufacturing-centre"
+    }
+   ]
+  },
+  {
+   "sym": "WELSPUNLIV",
+   "call": "neutral",
+   "why": "A group service company reported a server breach on 22 December, mainly involving staff data. The company says operations were not affected. The size of the leak is still being checked.",
+   "sources": [
+    {
+     "title": "Business Today: Welspun cyber incident, 22 Dec",
+     "url": "https://www.businesstoday.in/markets/stocks/story/welspun-living-welspun-corp-shares-fall-up-to-5-after-cybersecurity-incident-575029-2026-12-22"
     }
    ]
   },
   {
    "sym": "SHREEJISPG",
    "call": "avoid",
-   "why": "Fell 10% on both 28 and 29 December, the second time on more than four times normal volume. No company reason was found. September quarter profit was also lower than a year earlier.",
+   "why": "Hit its lower limit again on 30 December after falling 10% on both 28 and 29 December, with no reason given. A court claim that the other side wants raised to ₹629 crore is also open; the court had not accepted the increase as of September.",
    "sources": [
     {
-     "title": "Multibagg: top losers, 29 Dec",
-     "url": "https://www.multibagg.ai/market-pulse/articles/top-losers-india-today-2026-12-29"
+     "title": "Business Standard: lower circuits, 30 Dec",
+     "url": "https://www.business-standard.com/markets/news/lower-circuits-hfcl-sterlite-tfcil-sri-lotus-hubtown-tank-up-to-20-126123000339_1.html"
     },
     {
-     "title": "Univest: price fall, 28 Dec",
-     "url": "https://univest.in/blogs/why-shreeji-shipping-global-share-price-fall-today-2026"
+     "title": "DSIJ: 10 stocks in repeated lower circuits, 30 Dec",
+     "url": "https://insights.dsij.in/dsijarticledetail/10-stocks-hit-back-to-back-lower-circuits-61291"
     },
     {
-     "title": "Trendlyne: Shreeji Shipping filings",
-     "url": "https://trendlyne.com/latest-news/3214018/SHREEJISPG/shreeji-shipping-global-ltd"
+     "title": "Multibagg: Shreeji court claim, 14 Nov",
+     "url": "https://www.multibagg.ai/market-pulse/articles/shreeji-shipping-vessel-claim-announcement-cmwgifyow007c2rpbgp5yhke3"
     }
    ]
   },
   {
-   "sym": "RUBICON",
+   "sym": "SBC",
+   "call": "avoid",
+   "why": "Fell about 17% on 30 December on three times normal volume, with no reason found. On 16 December its board approved raising ₹99 crore through warrants at ₹72, above the latest price; shareholders vote on 9 January.",
+   "sources": [
+    {
+     "title": "MunafaSutra: SBC price and news, 30 Dec",
+     "url": "https://munafasutra.com/nse/stockNEWS/SBC"
+    },
+    {
+     "title": "Multibagg: SBC warrants, 16 Dec",
+     "url": "https://www.multibagg.ai/market-pulse/articles/sbc-exports-warrant-issue-approved"
+    }
+   ]
+  },
+  {
+   "sym": "GCSL",
+   "call": "avoid",
+   "why": "Locked at its lower limit again early on 30 December, down another 10%, after a fall of about 36% over the two days before. No company reason was found.",
+   "sources": [
+    {
+     "title": "Univest: Gretex lower circuit, 30 Dec",
+     "url": "https://univest.in/blogs/why-gcsl-share-price-lower-circuit-today-2026"
+    },
+    {
+     "title": "DSIJ: 10 stocks in repeated lower circuits, 30 Dec",
+     "url": "https://insights.dsij.in/dsijarticledetail/10-stocks-hit-back-to-back-lower-circuits-61291"
+    }
+   ]
+  },
+  {
+   "sym": "SAILIFE",
    "call": "neutral",
    "why": "No company news found in the last week.",
    "sources": []
   },
   {
-   "sym": "DIVISLAB",
-   "call": "neutral",
-   "why": "No company news found in the last week. Coverage was about the drug sector's strong 2026 and its high prices.",
-   "sources": [
-    {
-     "title": "CNBC TV18: pharma rally and rich prices, 29 Dec",
-     "url": "https://www.tradingview.com/news/cnbctv:dfc5e6033094b:0/"
-    }
-   ]
-  },
-  {
    "sym": "SUDEEPPHRM",
    "call": "support",
-   "why": "On 28 December a subsidiary signed a supply agreement with a South Korean battery materials maker, worth about $300-400 million over 2028-2030. Sales are two years away and the plant must first start and pass customer checks.",
+   "why": "On 28 December a subsidiary signed a binding outline agreement to supply a South Korean battery materials maker, worth about $300-400 million over 2028-2030. Sales are far off, and the plant is not due to start until April 2027.",
    "sources": [
     {
      "title": "DSIJ: Sudeep Pharma supply pact, 28 Dec",
@@ -295,72 +262,55 @@
    ]
   },
   {
-   "sym": "UNIMECH",
+   "sym": "RUBICON",
    "call": "neutral",
-   "why": "Nothing new found this week. The ₹320 crore chip-equipment parts plant and the broker report date from 17 December.",
+   "why": "Nothing new this week. US drug regulator inspections of its Satara and Pithampur plants were closed around 11 December, which is good but no longer fresh.",
    "sources": [
     {
-     "title": "JM Financial: Unimech, 17 Dec",
-     "url": "https://www.jmfinancialservices.in/market-news-and-insights/1754856"
-    }
-   ]
-  },
-  {
-   "sym": "WELSPUNLIV",
-   "call": "neutral",
-   "why": "No company news found this week. Lower US tariffs and longer duty-free cotton imports help textile makers in general.",
-   "sources": [
-    {
-     "title": "Trendlyne: textile sector news",
-     "url": "https://trendlyne.com/latest-news/only-news/1641/SECTEXTILE/textiles-apparels-acc"
+     "title": "Equity Bulls: Rubicon Satara, 11 Dec",
+     "url": "https://www.equitybulls.com/news/380536/rubicon-research-ltd-receives-eir-usfda-midc-satara"
     },
     {
-     "title": "Multibagg: 17% US tariff puts exporters in focus",
-     "url": "https://www.multibagg.ai/market-pulse/articles/india-us-trade-exporters-focus"
+     "title": "eHealth: Rubicon Pithampur, 13 Dec",
+     "url": "https://ehealth.eletsonline.com/2026/12/rubicon-research-usfda-eir-pithampur/"
     }
    ]
   },
   {
-   "sym": "AETHER",
+   "sym": "DIVISLAB",
    "call": "neutral",
-   "why": "Only routine investor meetings were found for the last week. The joint venture with BASF dates from early December and should start production by 2028.",
-   "sources": [
-    {
-     "title": "Groww: Aether news",
-     "url": "https://groww.in/stocks/aether-industries-ltd/market-news"
-    }
-   ]
+   "why": "No company news found in the last week.",
+   "sources": []
   },
   {
    "sym": "RPEL",
    "call": "avoid",
-   "why": "Six promoters sold about 3.2% for ₹255 crore on 23 December. Strong funds such as Tata AIA and Abu Dhabi's bought it, but the share then jumped 15% in a day with no company news, so the price looks stretched.",
+   "why": "Promoters sold shares in block deals on 23 December. One of them, Rajesh Kabra, alone sold 0.95% and now holds 20.5%. It is recent insider selling after a strong price rise.",
    "sources": [
     {
-     "title": "Ventura: who bought Raghav shares, 24 Dec",
+     "title": "Multibagg: Raghav promoter stake, 26 Dec",
+     "url": "https://www.multibagg.ai/market-pulse/articles/raghav-productivity-promoter-stake-sale-announcement"
+    },
+    {
+     "title": "Ventura: who bought Raghav shares",
      "url": "https://www.venturasecurities.com/news/stocks/fundamental-stock-analysis/raghav-productivity-share-price-jumped-15-as-promoters-sold-a-3-23-stake-for-255-crore-who-bought-the-shares/"
     }
    ]
   },
   {
-   "sym": "PGIL",
+   "sym": "ICIL",
    "call": "neutral",
-   "why": "No company news found this week. A lower US tariff helps garment exporters in general.",
-   "sources": [
-    {
-     "title": "Multibagg: 17% US tariff puts exporters in focus",
-     "url": "https://www.multibagg.ai/market-pulse/articles/india-us-trade-exporters-focus"
-    }
-   ]
+   "why": "No company news found in the last week.",
+   "sources": []
   },
   {
-   "sym": "CNL",
+   "sym": "GREAVESCOT",
    "call": "neutral",
-   "why": "On 21 December it said a pricing rule does not apply to its small ₹25.5 crore share swap for a software business. Nothing else was found.",
+   "why": "No important news this week, only a scooter record press release on 29 December. September quarter sales rose 22% but profit fell about 21% from a year earlier.",
    "sources": [
     {
-     "title": "Multibagg: Creative Newtech clarification",
-     "url": "https://www.multibagg.ai/market-pulse/articles/creative-newtech-166a-clarification"
+     "title": "Trendlyne: Greaves Cotton",
+     "url": "https://trendlyne.com/equity/492/GREAVESCOT/greaves-cotton-ltd/"
     }
    ]
   }
