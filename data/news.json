@@ -1,22 +1,26 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "at": "09:07",
- "summary": "Indian shares may open slightly higher after Wednesday's 0.8% fall, though US shares fell overnight and smaller stocks are weak. Tanker attacks near Iran are the main risk to watch. In our list, Laurus Labs is under an exchange trading curb, and SBC Exports, Shreeji Shipping and Gretex fell sharply without a clear reason.",
+ "summary": "Shares may open a little lower after Thursday's 0.9% rise. Oil jumped 7% to about $90 on reports that the US is weighing new strikes on Iran; nothing is decided, but this is the main risk today. In our list, Tourism Finance fell 20% for a second day and SBC Exports kept sliding.",
  "market": {
   "view": "normal",
-  "why": "GIFT Nifty near 25,190 is above Wednesday's Nifty close of 25,079. Foreign investors sold a modest ₹369 crore. Brent is about $87 and the rupee opened weaker at 93.84. The Fed hinted at more rate rises and tensions with Iran are high, but no specific serious blow to Indian shares was found.",
+  "why": "Brent rose 7% to about $90 as the US weighs strikes on Iran, and US shares fell 0.9%. But Trump says nothing is imminent, GIFT Nifty points to only a small dip of about 0.4%, and foreign investors bought ₹1,493 crore on Thursday. A decision to strike would change this view.",
   "sources": [
    {
-    "title": "Business Standard: market live, 31 Dec",
-    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-31-nse-bse-sensex-today-nifty50-gift-nifty-cupid-share-price-ipo-today-126123100071_1.html"
+    "title": "DSIJ: pre-market update, 1 Jan",
+    "url": "https://insights.dsij.in/dsijarticledetail/pre-market-update-gift-nifty-signals-weak-start-brent-crude-surges-71-above-90-61318"
    },
    {
-    "title": "Upstox: GIFT Nifty and crude, 31 Dec",
-    "url": "https://upstox.com/news/market-news/stocks/gift-nifty-futures-signal-positive-open-for-final-day-of-2026-on-dec-31-amid-a-4-4-pullback-in-crude-oil-prices/article-205850/"
+    "title": "Marketcalls: pre-market report, 1 Jan",
+    "url": "https://www.marketcalls.in/futures-and-options/pre-market-report-1-january-2027.html"
    },
    {
-    "title": "DSIJ: pre-market update, 31 Dec",
-    "url": "https://insights.dsij.in/dsijarticledetail/pre-market-update-gift-nifty-signals-positive-start-hawkish-fed-minutes-and-rising-crude-oil-in-focus-61294"
+    "title": "Kashmir Observer: Trump weighs Iran strikes, 1 Jan",
+    "url": "https://kashmirobserver.net/2027/01/01/iran-warns-of-unlimited-response-as-trump-mulls-strikes/"
+   },
+   {
+    "title": "The Nation: oil jumps 7%, 1 Jan",
+    "url": "https://www.nationthailand.com/news/world/40075289"
    }
   ]
  },
@@ -39,15 +43,41 @@
   {
    "name": "Pharma",
    "view": "neutral",
-   "why": "The sector is up about 39% in 2026 and slipped on Wednesday. No new shock for the whole sector was found.",
+   "why": "The sector fell about 1% on Thursday, the only major group to drop. Reports put it down to profit-taking after a very strong 2026, not new bad news.",
    "sources": [
     {
-     "title": "Univest: Nifty Pharma in 2026",
-     "url": "https://univest.in/blogs/nifty-pharma-2026-return-best-performing-sector-up-39-percent-as-nifty-50-ends-year-lower-30-december-2026"
+     "title": "Business Standard: pharma shares fall, 31 Dec",
+     "url": "https://www.business-standard.com/markets/news/nifty-pharma-index-slips-3-wockhardt-biocon-sun-glenmark-fall-up-to-5-126123100420_1.html"
     },
     {
-     "title": "Multibagg: top losers, 30 Dec",
-     "url": "https://www.multibagg.ai/market-pulse/articles/top-losers-india-today-2026-12-30"
+     "title": "Marketcalls: pre-market report, 1 Jan",
+     "url": "https://www.marketcalls.in/futures-and-options/pre-market-report-1-january-2027.html"
+    }
+   ]
+  },
+  {
+   "name": "Jewellery",
+   "view": "neutral",
+   "why": "Jewellery shares fell on Thursday as gold prices swung and US rate-rise fears grew. No new tax or rule change was found.",
+   "sources": [
+    {
+     "title": "Business Today: jewellery shares fall, 31 Dec",
+     "url": "https://www.businesstoday.in/markets/stocks/story/kalyan-jewellers-slides-9-titan-falls-3-as-gold-correction-rattles-jewellery-stocks-576623-2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "Textiles",
+   "view": "neutral",
+   "why": "Duty-free cotton imports were extended to 30 June 2027, a mild help. Higher oil can raise costs for polyester yarn makers.",
+   "sources": [
+    {
+     "title": "Marketcalls: pre-market report, 1 Jan",
+     "url": "https://www.marketcalls.in/futures-and-options/pre-market-report-1-january-2027.html"
+    },
+    {
+     "title": "The Nation: oil jumps 7%, 1 Jan",
+     "url": "https://www.nationthailand.com/news/world/40075289"
     }
    ]
   }
@@ -56,7 +86,7 @@
   {
    "sym": "LAURUSLABS",
    "call": "avoid",
-   "why": "Exchanges put it on their long-term watch list, which means full upfront payment to trade it. It closed down 6.6% on 30 December after its huge rise this year. This is a trading curb, not a finding of wrongdoing, so it is not a sell.",
+   "why": "Exchanges put it on their long-term watch list this week, so trades need full upfront payment. It fell sharply on 30 December and the whole pharma sector slipped again on the 31st. This is a trading curb, not a finding of wrongdoing, so it is not a sell.",
    "sources": [
     {
      "title": "NewsBytes: Laurus under exchange watch, 30 Dec",
@@ -105,8 +135,17 @@
   {
    "sym": "SKYGOLD",
    "call": "neutral",
-   "why": "No company news found in the last week.",
-   "sources": []
+   "why": "No company news this week. It was down about 3% on Thursday afternoon as jewellery shares fell on swings in the gold price.",
+   "sources": [
+    {
+     "title": "Business Today: jewellery shares fall, 31 Dec",
+     "url": "https://www.businesstoday.in/markets/stocks/story/kalyan-jewellers-slides-9-titan-falls-3-as-gold-correction-rattles-jewellery-stocks-576623-2026-12-31"
+    },
+    {
+     "title": "Trendlyne: Sky Gold",
+     "url": "https://trendlyne.com/equity/109637/SKYGOLD/sky-gold-and-diamonds-ltd/"
+    }
+   ]
   },
   {
    "sym": "FILATEX",
@@ -133,8 +172,17 @@
   {
    "sym": "SHILPAMED",
    "call": "neutral",
-   "why": "No company news found in the last week.",
-   "sources": []
+   "why": "Nothing new this week. Members of the promoter group sold about 1.5% of the company on 8 December, leaving the group with 38.7%. That is over three weeks old; large funds bought shares in block deals the same day.",
+   "sources": [
+    {
+     "title": "Kalkine: Shilpa promoter sale, 9 Dec",
+     "url": "https://www.kalkine.co.in/article/announcements/shilpa-medicare-nseshilpamed-did-promoter-group-pare-stake-via-open-market-sale"
+    },
+    {
+     "title": "Sahi: Shilpa pledge release and fund buying, 18 Dec",
+     "url": "https://www.sahi.com/news/shilpa-medicare-promoter-group-releases-pledge-on-38-50-000-shares-between-dec-15-and-dec-17"
+    }
+   ]
   },
   {
    "sym": "AVADHSUGAR",
@@ -196,13 +244,43 @@
    ]
   },
   {
-   "sym": "SHREEJISPG",
+   "sym": "TFCILTD",
    "call": "avoid",
-   "why": "Hit its lower limit again on 30 December after falling 10% on both 28 and 29 December, with no reason given. A court claim that the other side wants raised to ₹629 crore is also open; the court had not accepted the increase as of September.",
+   "why": "Fell about 20% on both 30 and 31 December and is on the exchanges' watch list. The slide follows a crash in Cupid, whose head is a TFCI director and shareholder. No company explanation was found.",
    "sources": [
     {
-     "title": "Business Standard: lower circuits, 30 Dec",
-     "url": "https://www.business-standard.com/markets/news/lower-circuits-hfcl-sterlite-tfcil-sri-lotus-hubtown-tank-up-to-20-126123000339_1.html"
+     "title": "Business Today: TFCI and Cupid link, 31 Dec",
+     "url": "https://www.businesstoday.in/markets/stocks/story/tfci-baazar-style-retail-shares-slide-further-what-is-their-cupid-connection-576544-2026-12-31"
+    },
+    {
+     "title": "DSIJ: Cupid-linked shares, 31 Dec",
+     "url": "https://insights.dsij.in/dsijarticledetail/cupid-crashes-another-20-check-performance-of-other-portfolio-stocks-of-aditya-halwasiya-and-key-reason-behind-the-fall-61302"
+    }
+   ]
+  },
+  {
+   "sym": "SBC",
+   "call": "avoid",
+   "why": "Down another 12% or so during trading on 31 December, after about 17% the day before, with no company reason found. Shareholders vote on 9 January on raising ₹99 crore at ₹72 a share, well above the latest price.",
+   "sources": [
+    {
+     "title": "Univest: SBC falls again, 31 Dec",
+     "url": "https://univest.in/blogs/why-sbc-exports-share-consecutive-price-fall-2026"
+    },
+    {
+     "title": "Multibagg: SBC warrants, 16 Dec",
+     "url": "https://www.multibagg.ai/market-pulse/articles/sbc-exports-warrant-issue-approved"
+    }
+   ]
+  },
+  {
+   "sym": "SHREEJISPG",
+   "call": "avoid",
+   "why": "Fell about 23% over three days to 30 December with no reason given. A court claim that the other side wants raised to ₹629 crore is also open; the court had not accepted the increase as of September.",
+   "sources": [
+    {
+     "title": "Univest: Shreeji fall, 30 Dec",
+     "url": "https://univest.in/blogs/why-shreeji-shipping-global-share-price-fall-today-2026"
     },
     {
      "title": "DSIJ: 10 stocks in repeated lower circuits, 30 Dec",
@@ -215,49 +293,13 @@
    ]
   },
   {
-   "sym": "SBC",
-   "call": "avoid",
-   "why": "Fell about 17% on 30 December on three times normal volume, with no reason found. On 16 December its board approved raising ₹99 crore through warrants at ₹72, above the latest price; shareholders vote on 9 January.",
-   "sources": [
-    {
-     "title": "MunafaSutra: SBC price and news, 30 Dec",
-     "url": "https://munafasutra.com/nse/stockNEWS/SBC"
-    },
-    {
-     "title": "Multibagg: SBC warrants, 16 Dec",
-     "url": "https://www.multibagg.ai/market-pulse/articles/sbc-exports-warrant-issue-approved"
-    }
-   ]
-  },
-  {
-   "sym": "GCSL",
-   "call": "avoid",
-   "why": "Locked at its lower limit again early on 30 December, down another 10%, after a fall of about 36% over the two days before. No company reason was found.",
-   "sources": [
-    {
-     "title": "Univest: Gretex lower circuit, 30 Dec",
-     "url": "https://univest.in/blogs/why-gcsl-share-price-lower-circuit-today-2026"
-    },
-    {
-     "title": "DSIJ: 10 stocks in repeated lower circuits, 30 Dec",
-     "url": "https://insights.dsij.in/dsijarticledetail/10-stocks-hit-back-to-back-lower-circuits-61291"
-    }
-   ]
-  },
-  {
    "sym": "SAILIFE",
    "call": "neutral",
-   "why": "No company news found in the last week.",
-   "sources": []
-  },
-  {
-   "sym": "SUDEEPPHRM",
-   "call": "support",
-   "why": "On 28 December a subsidiary signed a binding outline agreement to supply a South Korean battery materials maker, worth about $300-400 million over 2028-2030. Sales are far off, and the plant is not due to start until April 2027.",
+   "why": "No company news this week. It fell about 4% during Thursday's trading along with other drug makers, which was put down to profit-taking after a strong year.",
    "sources": [
     {
-     "title": "DSIJ: Sudeep Pharma supply pact, 28 Dec",
-     "url": "https://insights.dsij.in/dsijarticledetail/sudeep-pharma-arm-signs-usd-300-400-million-battery-materials-supply-pact-shares-gain-nearly-7-per-cent"
+     "title": "Business Standard: pharma shares fall, 31 Dec",
+     "url": "https://www.business-standard.com/markets/news/nifty-pharma-index-slips-3-wockhardt-biocon-sun-glenmark-fall-up-to-5-126123100420_1.html"
     }
    ]
   },
@@ -277,19 +319,13 @@
    ]
   },
   {
-   "sym": "DIVISLAB",
-   "call": "neutral",
-   "why": "No company news found in the last week.",
-   "sources": []
-  },
-  {
    "sym": "RPEL",
    "call": "avoid",
-   "why": "Promoters sold shares in block deals on 23 December. One of them, Rajesh Kabra, alone sold 0.95% and now holds 20.5%. It is recent insider selling after a strong price rise.",
+   "why": "Six promoter family members and entities together sold about 3.2% of the company in block deals on 23 December. That is recent, heavy insider selling after a strong price rise.",
    "sources": [
     {
-     "title": "Multibagg: Raghav promoter stake, 26 Dec",
-     "url": "https://www.multibagg.ai/market-pulse/articles/raghav-productivity-promoter-stake-sale-announcement"
+     "title": "Multibagg: Raghav promoter sale, 28 Dec",
+     "url": "https://www.multibagg.ai/market-pulse/articles/sanjay-kabra-promoter-share-sale"
     },
     {
      "title": "Ventura: who bought Raghav shares",
@@ -298,19 +334,50 @@
    ]
   },
   {
-   "sym": "ICIL",
-   "call": "neutral",
-   "why": "No company news found in the last week.",
-   "sources": []
-  },
-  {
-   "sym": "GREAVESCOT",
-   "call": "neutral",
-   "why": "No important news this week, only a scooter record press release on 29 December. September quarter sales rose 22% but profit fell about 21% from a year earlier.",
+   "sym": "SUDEEPPHRM",
+   "call": "support",
+   "why": "On 28 December a subsidiary signed a binding outline agreement to supply a South Korean battery materials maker, worth about $300-400 million over 2028-2030. Sales are far off, and the plant is not due to start until April 2027.",
    "sources": [
     {
-     "title": "Trendlyne: Greaves Cotton",
-     "url": "https://trendlyne.com/equity/492/GREAVESCOT/greaves-cotton-ltd/"
+     "title": "DSIJ: Sudeep Pharma supply pact, 28 Dec",
+     "url": "https://insights.dsij.in/dsijarticledetail/sudeep-pharma-arm-signs-usd-300-400-million-battery-materials-supply-pact-shares-gain-nearly-7-per-cent"
+    }
+   ]
+  },
+  {
+   "sym": "ICIL",
+   "call": "neutral",
+   "why": "No company news found in the last week. India extended duty-free cotton imports to 30 June 2027, a small help to textile makers.",
+   "sources": [
+    {
+     "title": "Marketcalls: pre-market report, 1 Jan",
+     "url": "https://www.marketcalls.in/futures-and-options/pre-market-report-1-january-2027.html"
+    }
+   ]
+  },
+  {
+   "sym": "DIVISLAB",
+   "call": "neutral",
+   "why": "No company news this week. It slipped 1.6% on Thursday with the rest of the pharma sector.",
+   "sources": [
+    {
+     "title": "Business Standard: pharma shares fall, 31 Dec",
+     "url": "https://www.business-standard.com/markets/news/nifty-pharma-index-slips-3-wockhardt-biocon-sun-glenmark-fall-up-to-5-126123100420_1.html"
+    },
+    {
+     "title": "Multibagg: top losers, 31 Dec",
+     "url": "https://www.multibagg.ai/market-pulse/articles/top-losers-india-today-2026-12-31"
+    }
+   ]
+  },
+  {
+   "sym": "MARINE",
+   "call": "neutral",
+   "why": "Nothing new this week. Its last reported win, about ₹26 crore of data centre and shipyard work, dates from 10 December.",
+   "sources": [
+    {
+     "title": "HDFC Sky: Marine Electricals orders, 10 Dec",
+     "url": "https://hdfcsky.com/news/marine-electricals-25-crore-orders-adaniconnex-cochin-shipyard"
     }
    ]
   }
